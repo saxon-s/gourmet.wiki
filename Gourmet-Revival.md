@@ -16,7 +16,7 @@ Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
 
 Use SQLAlchemy ORM [(#712)](https://github.com/thinkle/gourmet/issues/712)
 
-Code Clean-Up
+# Code Clean-Up
 ## Static Analysis
 
 * [pyflakes](https://pypi.org/project/pyflakes/) - A simple program which checks Python source files for errors.
