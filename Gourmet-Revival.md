@@ -64,6 +64,6 @@ pep8radius --diff --in-place
 pep8radius 98f51f --diff
 ```
 
-## Test Suite
+# Test Suite
 
 The [pytest](https://pypi.org/project/pytest/) framework makes it easy to write small tests, yet scales to support complex functional testing for applications and libraries.
