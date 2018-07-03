@@ -1,0 +1,69 @@
+Welcome to the Gourmet Revival wiki!
+
+Call for more Gourmet developers and maintainers [(#897)](https://github.com/thinkle/gourmet/issues/897)
+
+# GTK3 Migration
+Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gourmet/issues/696))
+
+[PyGObject](https://wiki.gnome.org/Projects/PyGObject)
+
+[PyGObject POrting](https://wiki.gnome.org/action/show/Projects/PyGObject/IntrospectionPorting?action=show&redirect=PyGObject%2FIntrospectionPorting)
+
+# Python 3 Migration
+Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
+
+# SQLAlchemy ORM Migration
+
+Use SQLAlchemy ORM [(#712)](https://github.com/thinkle/gourmet/issues/712)
+
+Code Clean-Up
+## Static Analysis
+
+* [pyflakes](https://pypi.org/project/pyflakes/) - A simple program which checks Python source files for errors.
+* [pylint](https://www.pylint.org/) - Pylint is a Python source code analyzer which looks for programming errors, helps enforcing a coding standard and sniffs for some code smells (as defined in Martin Fowler’s Refactoring book).
+* [pychecker](https://pypi.org/project/PyChecker/) - PyChecker is a tool for finding bugs in python source code. 
+* [CloneDigger](https://pypi.org/project/clonedigger/) - Clone Digger is the tool for finding software clones.
+
+## PEP8 Update
+
+[pep8radius](https://pypi.org/project/pep8radius/) - PEP8 clean only the parts of the files touched since the last commit, a previous commit or (the merge-base of) a branch.
+
+The code should adhere to PEP8. Doing a pep8 storming of the entire project should be avoided as it has a couple negative side effects:
+ 
+* Produces lots of merge-conflicts
+* Breaks git blame
+* Makes code reviews difficult
+
+Instead, only new or modified code should be updated to pep8. Only once the Gourmet code base has been stabilized, updated, tagged and released should pep8 storming of the entire project be considered.
+
+Andy Hayden, the author of pep8radius summarizes it's usage as - _Basically leaving the project a little better than you found it_.
+
+### Installation:
+`pip install pep8radius`
+
+### Usage:
+Suppose you've done your work off of master and are ready to commit:
+
+```
+# be somewhere in your project directory
+# see the diff with pep, see the changes you've made since master
+pep8radius master --diff
+# make those changes
+pep8radius master --diff --in-place
+```
+
+Or to clean the new lines you've commited since the last commit:
+
+```
+pep8radius --diff
+pep8radius --diff --in-place
+```
+
+```
+# the lines which changed since a specific commit `git diff 98f51f`
+pep8radius 98f51f --diff
+```
+
+## Test Suite
+
+The [pytest](https://pypi.org/project/pytest/) framework makes it easy to write small tests, yet scales to support complex functional testing for applications and libraries.
