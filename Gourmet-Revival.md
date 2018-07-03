@@ -13,19 +13,21 @@ Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gou
 Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
 
 # SQLAlchemy ORM Migration
-
 Use SQLAlchemy ORM [(#712)](https://github.com/thinkle/gourmet/issues/712)
+
+# Printing
+Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/909)
+
+Printing and exporting as PDF does not work [(#906)](https://github.com/thinkle/gourmet/issues/906)
 
 # Code Clean-Up
 ## Static Analysis
-
 * [pyflakes](https://pypi.org/project/pyflakes/) - A simple program which checks Python source files for errors.
 * [pylint](https://www.pylint.org/) - Pylint is a Python source code analyzer which looks for programming errors, helps enforcing a coding standard and sniffs for some code smells (as defined in Martin Fowler’s Refactoring book).
 * [pychecker](https://pypi.org/project/PyChecker/) - PyChecker is a tool for finding bugs in python source code. 
 * [CloneDigger](https://pypi.org/project/clonedigger/) - Clone Digger is the tool for finding software clones.
 
 ## PEP8 Update
-
 [pep8radius](https://pypi.org/project/pep8radius/) - PEP8 clean only the parts of the files touched since the last commit, a previous commit or (the merge-base of) a branch.
 
 The code should adhere to PEP8. Doing a pep8 storming of the entire project should be avoided as it has a couple negative side effects:
@@ -65,5 +67,6 @@ pep8radius 98f51f --diff
 ```
 
 # Test Suite
-
 The [pytest](https://pypi.org/project/pytest/) framework makes it easy to write small tests, yet scales to support complex functional testing for applications and libraries.
+
+# Bug Fixes
