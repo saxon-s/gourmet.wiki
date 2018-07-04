@@ -49,7 +49,7 @@ Switch printing from reportlab+poppler to cairo #708
 ## BeautifulSoup 4
 Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkle/gourmet/issues/707)
 
-# Update/Replace Obsolete Packages
+# Update/Replace Deprecated Packages
 
 
 ## Printing
@@ -60,7 +60,7 @@ Printing and exporting as PDF does not work [(#906)](https://github.com/thinkle/
 Windows printing - Switch printing from reportlab+poppler to cairo [(#708)](https://github.com/thinkle/gourmet/issues/708)
 
 # Code Clean-Up
-## Dead and Experimental Code
+## Removed Dead, Deprecated and Experimental Code
 * Remove commented-out code
 * Remove modules that are not being used any more
 * Remove experimental and debug code
