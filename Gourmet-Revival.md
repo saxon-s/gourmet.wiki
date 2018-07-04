@@ -35,7 +35,18 @@ Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/90
 
 Printing and exporting as PDF does not work [(#906)](https://github.com/thinkle/gourmet/issues/906)
 
+Windows printing - Switch printing from reportlab+poppler to cairo [(#708)](https://github.com/thinkle/gourmet/issues/708)
+
 # Code Clean-Up
+## Dead Code
+Remove commented-out code
+Remove modules that are not being used any more
+Remove old logo images, file duplicates, obsolete plugins, etc.
+
+# Naming 
+* Clean up files names which currently are a mixture of camelCaps and under_scores, plus some rather obscure abbreviations.
+* Improve source code documenation 
+
 ## Static Analysis
 * [pyflakes](https://pypi.org/project/pyflakes/) - A simple program which checks Python source files for errors.
 * [pylint](https://www.pylint.org/) - Pylint is a Python source code analyzer which looks for programming errors, helps enforcing a coding standard and sniffs for some code smells (as defined in Martin Fowler’s Refactoring book).
