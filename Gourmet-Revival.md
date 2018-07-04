@@ -2,7 +2,8 @@ Welcome to the Gourmet Revival wiki!
 
 Call for more Gourmet developers and maintainers [(#897)](https://github.com/thinkle/gourmet/issues/897)
 
-# GTK3 Migration
+# Modernization
+## GTK3 Migration
 Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gourmet/issues/696))
 
 [Migrating from GTK+ 2.x to GTK+ 3](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
@@ -21,18 +22,29 @@ Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gou
 
 Use [cairo](http://pygobject.readthedocs.io/en/latest/guide/cairo_integration.html) instead of PIL [(#706)](https://github.com/thinkle/gourmet/issues/706)
 
-# Python 3 Migration
+## Python 3 Migration
 Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
 
 Py2 to Py2/3 [(futurize)](http://python-future.org/futurize.html)
 
-# SQLAlchemy ORM Migration
+## Unicode
+Use Unicode everywhere [(#736)](https://github.com/thinkle/gourmet/issues/736)
+
+## SQLAlchemy ORM Migration
 Use SQLAlchemy ORM [(#712)](https://github.com/thinkle/gourmet/issues/712)
+
+Use alembic for database version migrations. [(#686)](https://github.com/thinkle/gourmet/issues/686)
+
+Use SQLAlchemy's Declarative system [(#685)]https://github.com/thinkle/gourmet/issues/685
+
+## Printing
+Switch printing from reportlab+poppler to cairo #708
+
+## BeautifulSoup 4
+Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkle/gourmet/issues/707)
 
 # Update/Replace Obsolete Packages
 
-# BeautifulSoup 4
-Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkle/gourmet/issues/707)
 
 ## Printing
 Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/909)
