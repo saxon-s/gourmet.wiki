@@ -29,7 +29,11 @@ Py2 to Py2/3 [(futurize)](http://python-future.org/futurize.html)
 # SQLAlchemy ORM Migration
 Use SQLAlchemy ORM [(#712)](https://github.com/thinkle/gourmet/issues/712)
 
-# Update/Replace Obsolete Packages 
+# Update/Replace Obsolete Packages
+
+# BeautifulSoup 4
+Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkle/gourmet/issues/707)
+
 ## Printing
 Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/909)
 
