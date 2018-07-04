@@ -15,7 +15,7 @@ Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
 # SQLAlchemy ORM Migration
 Use SQLAlchemy ORM [(#712)](https://github.com/thinkle/gourmet/issues/712)
 
-#Update/Replace Obsolete Packages 
+# Update/Replace Obsolete Packages 
 ## Printing
 Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/909)
 
