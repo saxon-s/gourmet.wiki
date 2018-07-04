@@ -9,8 +9,18 @@ Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gou
 
 [PyGObject POrting](https://wiki.gnome.org/action/show/Projects/PyGObject/IntrospectionPorting?action=show&redirect=PyGObject%2FIntrospectionPorting)
 
+[The Python GTK+ 3 Tutorial](https://python-gtk-3-tutorial.readthedocs.io/en/latest/index.html)
+
+[GSettings](https://developer.gnome.org/gio/stable/GSettings.html)
+
+[PyGObject](https://pygobject.readthedocs.io/en/latest/)
+
+Use cairo instead of PIL [(#706)](https://github.com/thinkle/gourmet/issues/706)
+
 # Python 3 Migration
 Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
+
+Py2 to Py2/3 [(futurize)](http://python-future.org/futurize.html)
 
 # SQLAlchemy ORM Migration
 Use SQLAlchemy ORM [(#712)](https://github.com/thinkle/gourmet/issues/712)
