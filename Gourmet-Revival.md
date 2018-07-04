@@ -27,6 +27,12 @@ Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
 
 Py2 to Py2/3 [(futurize)](http://python-future.org/futurize.html)
 
+[Online Python 2 to 3 Converter](http://www.pythonconverter.com/)
+
+Automated Python 2 to 3 code translation - [2to3](https://docs.python.org/2/library/2to3.html)
+
+Supporting Python 3 - [2to3](http://python3porting.com/2to3.html)
+
 ## Unicode
 Use Unicode everywhere [(#736)](https://github.com/thinkle/gourmet/issues/736)
 
@@ -54,12 +60,13 @@ Printing and exporting as PDF does not work [(#906)](https://github.com/thinkle/
 Windows printing - Switch printing from reportlab+poppler to cairo [(#708)](https://github.com/thinkle/gourmet/issues/708)
 
 # Code Clean-Up
-## Dead Code
-Remove commented-out code
-Remove modules that are not being used any more
-Remove old logo images, file duplicates, obsolete plugins, etc.
+## Dead and Experimental Code
+* Remove commented-out code
+* Remove modules that are not being used any more
+* Remove experimental and debug code
+* Remove old logo images, file duplicates, obsolete plugins, etc.
 
-# Naming 
+## Improve Code Readability
 * Clean up files names which currently are a mixture of camelCaps and under_scores, plus some rather obscure abbreviations.
 * Improve source code documenation 
 
