@@ -20,7 +20,7 @@ Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gou
 
 [PyGObject](https://pygobject.readthedocs.io/en/latest/)
 
-Use [cairo](http://pygobject.readthedocs.io/en/latest/guide/cairo_integration.html) instead of PIL [(#706)](https://github.com/thinkle/gourmet/issues/706)
+Use [cairo](http://pygobject.readthedocs.io/en/latest/guide/cairo_integration.html) instead of [PIL](http://www.pythonware.com/products/pil/) [(#706)](https://github.com/thinkle/gourmet/issues/706)
 
 ## Python 3 Migration
 Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
