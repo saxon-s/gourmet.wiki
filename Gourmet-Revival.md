@@ -5,9 +5,13 @@ Call for more Gourmet developers and maintainers [(#897)](https://github.com/thi
 # GTK3 Migration
 Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gourmet/issues/696))
 
+[Migrating from GTK+ 2.x to GTK+ 3](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
+
+[Some notes on porting from PyGTK to PyGObject](http://dumbmatter.com/2012/02/some-notes-on-porting-from-pygtk-to-pygobject/)
+
 [PyGObject](https://wiki.gnome.org/Projects/PyGObject)
 
-[PyGObject POrting](https://wiki.gnome.org/action/show/Projects/PyGObject/IntrospectionPorting?action=show&redirect=PyGObject%2FIntrospectionPorting)
+[PyGObject Introspection Porting](https://wiki.gnome.org/action/show/Projects/PyGObject/IntrospectionPorting?action=show&redirect=PyGObject%2FIntrospectionPorting)
 
 [The Python GTK+ 3 Tutorial](https://python-gtk-3-tutorial.readthedocs.io/en/latest/index.html)
 
@@ -15,7 +19,7 @@ Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gou
 
 [PyGObject](https://pygobject.readthedocs.io/en/latest/)
 
-Use cairo instead of PIL [(#706)](https://github.com/thinkle/gourmet/issues/706)
+Use [cairo](http://pygobject.readthedocs.io/en/latest/guide/cairo_integration.html) instead of PIL [(#706)](https://github.com/thinkle/gourmet/issues/706)
 
 # Python 3 Migration
 Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
