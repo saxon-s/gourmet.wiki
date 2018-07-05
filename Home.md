@@ -3,7 +3,7 @@ Welcome to the Gourmet Revival wiki!
 Call for more Gourmet developers and maintainers [(#897)](https://github.com/thinkle/gourmet/issues/897)
 
 # Modernization
-## GTK3 Migration
+## PyGObject + GTK+3 Migration
 Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gourmet/issues/696))
 
 [Migrating from GTK+ 2.x to GTK+ 3](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
