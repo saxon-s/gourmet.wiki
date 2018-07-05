@@ -3,24 +3,20 @@ Welcome to the Gourmet Revival wiki!
 Call for more Gourmet developers and maintainers [(#897)](https://github.com/thinkle/gourmet/issues/897)
 
 # Modernization
-## PyGObject + GTK+3 Migration
-Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gourmet/issues/696))
+## PyGObject + GTK+ 3 Migration
+PyGTK will be phased out with the transition to GTK+ version 3 and be replaced with PyGObject,[4][5] which uses GObject Introspection to generate bindings for Python and other languages on the fly. This is expected to eliminate the delay between GTK updates and corresponding language binding updates, as well as reduce maintenance burden on the developers
 
-[Migrating from GTK+ 2.x to GTK+ 3](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
+PyGObject provides a wrapper for use in Python programs when accessing GObject libraries. GObject is an object system used by GTK+, GLib, GObject, GIO, GStreamer and other libraries.
 
-[Some notes on porting from PyGTK to PyGObject](http://dumbmatter.com/2012/02/some-notes-on-porting-from-pygtk-to-pygobject/)
-
-[PyGObject](https://wiki.gnome.org/Projects/PyGObject)
-
-[PyGObject Introspection Porting](https://wiki.gnome.org/action/show/Projects/PyGObject/IntrospectionPorting?action=show&redirect=PyGObject%2FIntrospectionPorting)
-
-[The Python GTK+ 3 Tutorial](https://python-gtk-3-tutorial.readthedocs.io/en/latest/index.html)
-
-[GSettings](https://developer.gnome.org/gio/stable/GSettings.html)
-
-[PyGObject](https://pygobject.readthedocs.io/en/latest/)
-
-Use [cairo](http://pygobject.readthedocs.io/en/latest/guide/cairo_integration.html) instead of [PIL](http://www.pythonware.com/products/pil/) [(#706)](https://github.com/thinkle/gourmet/issues/706)
+* Migrate from PyGTK to PyGObject and GTK+3 ([#696](https://github.com/thinkle/gourmet/issues/696))
+* [Migrating from GTK+ 2.x to GTK+ 3](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
+* [Some notes on porting from PyGTK to PyGObject](http://dumbmatter.com/2012/02/some-notes-on-porting-from-pygtk-to-pygobject/)
+* [PyGObject](https://wiki.gnome.org/Projects/PyGObject)
+* [PyGObject Introspection Porting](https://wiki.gnome.org/action/show/Projects/PyGObject/IntrospectionPorting?action=show&redirect=PyGObject%2FIntrospectionPorting)
+* [The Python GTK+ 3 Tutorial](https://python-gtk-3-tutorial.readthedocs.io/en/latest/index.html)
+* [GSettings](https://developer.gnome.org/gio/stable/GSettings.html)
+* [PyGObject](https://pygobject.readthedocs.io/en/latest/)
+* Use [cairo](http://pygobject.readthedocs.io/en/latest/guide/cairo_integration.html) instead of [PIL](http://www.pythonware.com/products/pil/) [(#706)](https://github.com/thinkle/gourmet/issues/706)
 
 ## Python 3 Migration
 Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
