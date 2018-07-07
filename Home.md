@@ -46,7 +46,7 @@ Switch printing from reportlab+poppler to cairo #708
 Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkle/gourmet/issues/707)
 
 # Update/Replace Deprecated Packages
-
+`psyco` module is deprecated
 
 ## Printing
 Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/909)
