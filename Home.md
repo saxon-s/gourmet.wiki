@@ -130,14 +130,13 @@ located in: `gourmet/gourmet/test`
 
 ## Test Frameworks
 ### Python Unit Test Framework
-The Gourmet Test Suite is currently implemented using Python [unittest](https://docs.python.org/2/library/unittest.html). The Python unit testing framework, sometimes referred to as “PyUnit,” is a Python language version of JUnit, by Kent Beck and Erich Gamma. JUnit is, in turn, a Java version of Kent’s Smalltalk testing framework. Each is the de facto standard unit testing framework for its respective language.
+The Gourmet Test Suite is implemented using Python [unittest](https://docs.python.org/2/library/unittest.html). The Python unit testing framework, sometimes referred to as “PyUnit,” is a Python language version of JUnit, by Kent Beck and Erich Gamma. JUnit is, in turn, a Java version of Kent’s Smalltalk testing framework. Each is the de facto standard unit testing framework for its respective language.
 
 ### Pytest Framework
 The [pytest](https://pypi.org/project/pytest/) framework makes it easy to write small tests, yet scales to support complex functional testing for applications and libraries.
 
 ### Dogtail Framework
-
-[dogtail](https://pypi.org/project/dogtail/) is a GUI test tool and automation framework written in Python. It uses Accessibility (a11y) technologies to communicate with desktop applications. dogtail scripts are written in Python and executed like any other Python program. 
+The Gourmet GUI test is implemented using dogtail. [dogtail](https://pypi.org/project/dogtail/) is a GUI test tool and automation framework written in Python. It uses Accessibility (a11y) technologies to communicate with desktop applications. dogtail scripts are written in Python and executed like any other Python program. 
 [dogtail](https://gitlab.com/dogtail/dogtail/tree/master) project repository is located on gitlab.
 
 # Bug Fixes
