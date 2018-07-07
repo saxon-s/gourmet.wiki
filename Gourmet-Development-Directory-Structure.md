@@ -6,7 +6,7 @@ gourmet
 ├── bin
 ├── build
 │   ├── bdist.linux-x86_64
-│   ├── lib.linux-x86_64-2.7
+│   └── lib.linux-x86_64-2.7
 │
 ├── data
 │   ├── icons
