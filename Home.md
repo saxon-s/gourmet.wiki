@@ -111,7 +111,7 @@ pep8radius --diff --in-place
 pep8radius 98f51f --diff
 ```
 
-# Test Suite
+# Automated Tests
 The current Gourmet test suite mainly tests import/export, which often break with updates to code. The test suite is mainly high-level tests. The test suite is lacking in lower-level such as numeric manipulations,  conversion to/from fractions, etc
 
 ## Gourmet Test Suite
