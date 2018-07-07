@@ -130,7 +130,7 @@ located in: `gourmet/gourmet/test`
 
 ## Test Frameworks
 ### Python Unit Test Framework
-The Gourmet Test Suite is currently implemented using Python [unittest].(https://docs.python.org/2/library/unittest.html). The Python unit testing framework, sometimes referred to as “PyUnit,” is a Python language version of JUnit, by Kent Beck and Erich Gamma. JUnit is, in turn, a Java version of Kent’s Smalltalk testing framework. Each is the de facto standard unit testing framework for its respective language.
+The Gourmet Test Suite is currently implemented using Python [unittest](https://docs.python.org/2/library/unittest.html). The Python unit testing framework, sometimes referred to as “PyUnit,” is a Python language version of JUnit, by Kent Beck and Erich Gamma. JUnit is, in turn, a Java version of Kent’s Smalltalk testing framework. Each is the de facto standard unit testing framework for its respective language.
 
 ### Pytest Framework
 The [pytest](https://pypi.org/project/pytest/) framework makes it easy to write small tests, yet scales to support complex functional testing for applications and libraries.
