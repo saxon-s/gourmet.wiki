@@ -135,7 +135,7 @@ The Gourmet Test Suite is currently implemented using Python [unittest].(https:/
 ### Pytest Framework
 The [pytest](https://pypi.org/project/pytest/) framework makes it easy to write small tests, yet scales to support complex functional testing for applications and libraries.
 
-### Dogtail 
+### Dogtail Framework
 
 [dogtail](https://pypi.org/project/dogtail/) is a GUI test tool and automation framework written in Python. It uses Accessibility (a11y) technologies to communicate with desktop applications. dogtail scripts are written in Python and executed like any other Python program. 
 [dogtail](https://gitlab.com/dogtail/dogtail/tree/master) project repository is located on gitlab.
