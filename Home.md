@@ -151,5 +151,4 @@ The Gourmet GUI test is implemented using dogtail. [dogtail](https://pypi.org/pr
 [dogtail](https://gitlab.com/dogtail/dogtail/tree/master) project repository is located on gitlab.
 
 # Bug Fixes and Improvements
-**Gourmet needs to look like a human when it visits webpages** [(885)](https://github.com/thinkle/gourmet/issues/885)
-Website assume that Gourmet is a bot and not a browser grabbing the page and denying access on that basis.
+**Gourmet needs to look like a human when it visits webpages** [(#885)](https://github.com/thinkle/gourmet/issues/885) - Website assume that Gourmet is a bot and not a browser grabbing the page and denying access on that basis.
