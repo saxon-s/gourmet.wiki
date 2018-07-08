@@ -42,9 +42,6 @@ Use alembic for database version migrations. [(#686)](https://github.com/thinkle
 
 Use SQLAlchemy's Declarative system [(#685)]https://github.com/thinkle/gourmet/issues/685
 
-## Printing
-Switch printing from reportlab+poppler to cairo #708
-
 ## BeautifulSoup 4
 Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkle/gourmet/issues/707)
 
@@ -64,7 +61,10 @@ Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/90
 
 Printing and exporting as PDF does not work [(#906)](https://github.com/thinkle/gourmet/issues/906)
 
-Windows printing - Switch printing from reportlab+poppler to cairo [(#708)](https://github.com/thinkle/gourmet/issues/708)
+Switch printing from reportlab+poppler to cairo [(#708)](https://github.com/thinkle/gourmet/issues/708)
+
+`ImportError: No module named poppler
+WARNING: Failed to load plugin pdf_plugin`
 
 # Code Clean-Up
 ## Removed Dead, Deprecated and Experimental Code
