@@ -32,6 +32,9 @@ Supporting Python 3 - [2to3](http://python3porting.com/2to3.html)
 ## Unicode
 Use Unicode everywhere [(#736)](https://github.com/thinkle/gourmet/issues/736)
 
+[Handle unicode file names](https://github.com/jdunmire/gourmet/commit/77d5165fe7df1f791f2582c82c9544878167fa78)
+ fix for issue: [(#863)](https://github.com/thinkle/gourmet/issues/863)
+
 ## SQLAlchemy ORM Migration
 Use SQLAlchemy ORM [(#712)](https://github.com/thinkle/gourmet/issues/712)
 
@@ -54,9 +57,7 @@ Resolution: Migrate to [`PyPy`](http://pypy.org/)
 ### gtkspell
 `gtkspell` was renamed to [`pygtkspellcheck`](https://pypi.org/project/pygtkspellcheck/).
 
-Resolution: Change import statement `import gtkspell`in plugin file: `./gourmet/plugins/spellcheck/reccard_spellcheck_plugin.py` to [allow gtkspellcheck as an alternative to gtkspell](https://github.com/jdunmire/gourmet/commit/ca89d3386c050bfbe50272774d837fcd700f3403)
-
-Resolves issue: [#860](https://github.com/thinkle/gourmet/issues/860)
+Resolution: Change import statement `import gtkspell`in plugin file: `./gourmet/plugins/spellcheck/reccard_spellcheck_plugin.py` to [allow gtkspellcheck as an alternative to gtkspell](https://github.com/jdunmire/gourmet/commit/ca89d3386c050bfbe50272774d837fcd700f3403) fixes issue: [#860](https://github.com/thinkle/gourmet/issues/860)
 
 ## Printing
 Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/909)
