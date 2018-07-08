@@ -150,4 +150,7 @@ The [pytest](https://pypi.org/project/pytest/) framework makes it easy to write 
 The Gourmet GUI test is implemented using dogtail. [dogtail](https://pypi.org/project/dogtail/) is a GUI test tool and automation framework written in Python. It uses Accessibility (a11y) technologies to communicate with desktop applications. dogtail scripts are written in Python and executed like any other Python program. 
 [dogtail](https://gitlab.com/dogtail/dogtail/tree/master) project repository is located on gitlab.
 
-# Bug Fixes
+# Bug Fixes and Improvements
+**Gourmet needs to look like a human when it visits webpages** [(885)}(https://github.com/thinkle/gourmet/issues/885)
+
+Website assume that Gourmet is a bot and not a browser grabbing the page and denying access on that basis.
