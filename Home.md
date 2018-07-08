@@ -4,7 +4,7 @@ Call for more Gourmet developers and maintainers [(#897)](https://github.com/thi
 
 # Modernization
 ## PyGObject + GTK+ 3 Migration
-PyGTK will be phased out with the transition to GTK+ version 3 and be replaced with PyGObject,[4][5] which uses GObject Introspection to generate bindings for Python and other languages on the fly. This is expected to eliminate the delay between GTK updates and corresponding language binding updates, as well as reduce maintenance burden on the developers
+PyGTK will be phased out with the transition to GTK+ version 3 and be replaced with PyGObject, which uses GObject Introspection to generate bindings for Python and other languages on the fly. This is expected to eliminate the delay between GTK updates and corresponding language binding updates, as well as reduce maintenance burden on the developers
 
 PyGObject provides a wrapper for use in Python programs when accessing GObject libraries. GObject is an object system used by GTK+, GLib, GObject, GIO, GStreamer and other libraries.
 
@@ -42,10 +42,17 @@ Use alembic for database version migrations. [(#686)](https://github.com/thinkle
 
 Use SQLAlchemy's Declarative system [(#685)]https://github.com/thinkle/gourmet/issues/685
 
-## BeautifulSoup 4
-Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkle/gourmet/issues/707)
+## Printing
+Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/909)
 
-# Update/Replace Deprecated Packages
+Printing and exporting as PDF does not work [(#906)](https://github.com/thinkle/gourmet/issues/906)
+
+Switch printing from reportlab+poppler to cairo [(#708)](https://github.com/thinkle/gourmet/issues/708)
+
+`ImportError: No module named poppler
+WARNING: Failed to load plugin pdf_plugin`
+
+## Update/Replace Deprecated Packages
 ### psyco
 `psyco` module is not longer maintained and dead.
 
@@ -56,15 +63,8 @@ Resolution: Migrate to [`PyPy`](http://pypy.org/)
 
 Resolution: Change import statement `import gtkspell`in plugin file: `./gourmet/plugins/spellcheck/reccard_spellcheck_plugin.py` to [allow gtkspellcheck as an alternative to gtkspell](https://github.com/jdunmire/gourmet/commit/ca89d3386c050bfbe50272774d837fcd700f3403) fixes issue: [#860](https://github.com/thinkle/gourmet/issues/860)
 
-## Printing
-Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/909)
-
-Printing and exporting as PDF does not work [(#906)](https://github.com/thinkle/gourmet/issues/906)
-
-Switch printing from reportlab+poppler to cairo [(#708)](https://github.com/thinkle/gourmet/issues/708)
-
-`ImportError: No module named poppler
-WARNING: Failed to load plugin pdf_plugin`
+### BeautifulSoup 4
+Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkle/gourmet/issues/707)
 
 # Code Clean-Up
 ## Removed Dead, Deprecated and Experimental Code
