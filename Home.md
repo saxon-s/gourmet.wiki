@@ -46,7 +46,15 @@ Switch printing from reportlab+poppler to cairo #708
 Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkle/gourmet/issues/707)
 
 # Update/Replace Deprecated Packages
-`psyco` module is deprecated
+### psyco
+`psyco` module is not longer maintained and dead.
+
+Resolution: Migrate to [`PyPy`](http://pypy.org/)
+
+### gtkspell
+`gtkspell` was renamed to [`pygtkspellcheck`](https://pypi.org/project/pygtkspellcheck/).
+
+Resolution: Changed import statement `import gtkspell`in plugin file: `./gourmet/plugins/spellcheck/reccard_spellcheck_plugin.py` to `import pygtkspellcheck`
 
 ## Printing
 Printing on Ubuntu removed [(#909)](https://github.com/thinkle/gourmet/issues/909)
