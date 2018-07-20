@@ -1,7 +1,21 @@
 # Porting in progress ...
 
+## Links
+* [PyGObject Read The Docs](https://pygobject.readthedocs.io/en/latest/)
+* [PyGObject Gitlab Project](https://gitlab.gnome.org/GNOME/pygobject/tree/master)
+* [PyGObject Introspection Porting](https://wiki.gnome.org/Projects/PyGObject/IntrospectionPorting)
+* [The Python for GTK+ 3 tutorial](https://python-gtk-3-tutorial.readthedocs.io/en/latest/introduction.html)
+* [Python GTK+ 3 Symbol Mapping](https://lazka.github.io/pgi-docs/#Gtk-3.0)
+* [Migrating from GTK+ 2.x to GTK+ 3 Guide](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
+
+## Step 0: Create development environment
+1. Create development branch `pygobject`
+1. Execute:
+* `sudo apt install python-gi python-gi-cairo python3-gi python3-gi-cairo gir1.2-gtk-3.0`
+* `pip install pyflake`
+* `pip install isort`
+
 ## Step 1: Clean up imports
-1. Create dev branch `pygobject`
 1. Ensure there is a newline after the shebang line `#!/usr/bin/env python`
 1. Split multiple imports on one line to multiple line imports (`autoflake`)
 1. Remove unused imports (`autoflake`)
@@ -11,19 +25,38 @@
 1. commit changes
 
 ## Step 2: Run pygi-convert Script
-1. run PyGi Convert script from gourmet root directory`./pygi-convert.sh *`
+Before PyGObject 3, bindings where not generated automatically through gobject introspection and where provided
+as separate Python libraries like pygobject, pygtk, pygst etc. They are called static bindings.
+1. run the PyGi Convert script from gourmet root directory`./pygi-convert.sh *`
 1. Check/Verify the changes made (e.g. using `git diff`)
-1. remove any `gtk`,`gdk`, etc static bindings
+1. Remove or replace any remaining static bindings, i.e. `import gtk`, `import gdk`, `import glib`, `import gobject` (`git grep -w gtk`)
 1. Clean up imports (isort)
 1. Check/Verify the changes made (e.g. using `git diff`)
-1. attempt to run Gourmet
+1. Try to run Gourmet
+1. Review and fix errors
+1. Rinse and repeat
 1. Continue porting by hand
 
-## Step 3: Update GTK Library Constants
-There are a bunch of changes in the structure of the library. Most constants like `gtk.CONSTANT_NAME` have changed to something like `Gtk.SubLibrary.NAME`. For instance, `gtk.gdk.LEAVE_NOTIFY_MASK` is now `Gdk.EventMask.LEAVE_NOTIFY_MASK`; `gtk.STATE_NORMAL` is `Gtk.StateFlags.NORMAL`; and `gtk.EXPAND` is `Gtk.AttachOptions.EXPAND`.
+## Step 3: Update GTK Library Constants, APIs and Default Settings
+There are a bunch of changes in the structure of the library. Most constants like `gtk.CONSTANT_NAME` have changed to something like `Gtk.SubLibrary.NAME`.
 
-## Step 4: Update APIs
 But last thing is that the library has a bunch of changes in the API. Classes, methods, properties, arguments and return values have all changed. So expect the unexpected!
 
-## Step 5: Replace Deprecated Modules
+manually set the "Show text" parameter of 'Gtk.ProgressBar' to "Yes" in Glade to get text to display on top of 'Gtk.ProgressBar'. Default setting changed?
 
+If `Gtk.ListStore` is manually set to take an `int`, it will only take an `int`. 
+
+Gtk.TreeViewColumn.set_cell_data_func
+
+## Step 5: Migrate 
+1. expose-event
+2. widgets that have been killed and replaced.
+
+
+## Step 6: Replace Deprecated Modules
+1. 'gtk.Tooltips' --> 'Gtk.Tooltip'
+1. 'gtk.ComboBox.get_active_text' --> 'Gtk.ComboBoxText.get_active_text'
+
+
+## Step 7: Update window themes
+1. The themes changed completely between GTK+ 2 and GTK+ 3. GTK+ 3 uses CSS engine
