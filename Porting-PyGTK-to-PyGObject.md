@@ -10,7 +10,7 @@
 1. run Gourmet and perform a sanity test
 1. commit changes
 
-## step 2: Run pygi-convert Script
+## Step 2: Run pygi-convert Script
 1. run PyGi Convert script from gourmet root directory`./pygi-convert.sh *`
 1. Check/Verify the changes made (e.g. using `git diff`)
 1. remove any `gtk`,`gdk`, etc static bindings
