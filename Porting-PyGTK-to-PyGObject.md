@@ -1,4 +1,4 @@
-# Porting in progress ...
+# rough to do list ... work in progress ...
 
 ## Links
 * [PyGObject Read The Docs](https://pygobject.readthedocs.io/en/latest/)
@@ -12,10 +12,12 @@
 1. Create development branch `pygobject`
 1. Execute:
 * `sudo apt install python-gi python-gi-cairo python3-gi python3-gi-cairo gir1.2-gtk-3.0`
-* `pip install pyflake`
+* `pip install pyflakes`
+* `pip install autoflake`
 * `pip install isort`
 
-## Step 1: Clean up imports
+## Step 1: Clean-up Code
+1. run `pyflakes`
 1. Ensure there is a newline after the shebang line `#!/usr/bin/env python`
 1. Split multiple imports on one line to multiple line imports (`autoflake`)
 1. Remove unused imports (`autoflake`)
