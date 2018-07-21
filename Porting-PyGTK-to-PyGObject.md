@@ -19,6 +19,7 @@
 ## Step 1: Clean-up Code
 1. run `pyflakes`
 1. Ensure there is a newline after the shebang line `#!/usr/bin/env python`
+* `grep -rl '\#!\/usr\/bin\/env python' gourmet | xargs sed -i 's/\#!\/usr\/bin\/env python/\#!\/usr\/bin\/env python\n/g'`
 1. Split multiple imports on one line to multiple line imports (`autoflake`)
 1. Remove unused imports (`autoflake`)
 1. Clean up imports (`isort`)
