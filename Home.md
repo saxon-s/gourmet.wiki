@@ -80,7 +80,7 @@ Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkl
 ## Static Analysis
 * [pyflakes](https://pypi.org/project/pyflakes/) - A simple program which checks Python source files for errors.
 * [pylint](https://www.pylint.org/) - Pylint is a Python source code analyzer which looks for programming errors, helps enforcing a coding standard and sniffs for some code smells (as defined in Martin Fowler’s Refactoring book).
-* [PyChecker](https://pypi.org/project/PyChecker/) [Sourceforge](http://pychecker.sourceforge.net/)- PyChecker is a tool for finding bugs in python source code. 
+* [PyChecker](https://pypi.org/project/PyChecker/)- PyChecker is a tool for finding bugs in python source code. 
 * [CloneDigger](https://pypi.org/project/clonedigger/) - Clone Digger is the tool for finding software clones.
 * [pep8](https://pypi.org/project/pep8/) - pep8 is a tool to check your Python code against some of the style conventions in PEP 8.
 [flake8](https://pypi.org/project/flake8/)
