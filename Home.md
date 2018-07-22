@@ -70,7 +70,7 @@ Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkl
 ## Removed Dead, Deprecated and Experimental Code
 * Remove commented-out code
 * Remove any modules that are not being used any more
-* Remove unused imports, variables, attributes, functions, classes
+* Remove unused imports, variables, attributes, functions, classes and methods
 * Remove experimental and debug code
 * Remove old logo images, file duplicates, obsolete plugins, etc.
 * Refactor the the `debug` levels, i.e. reduce the debug levels from 10 to 5
