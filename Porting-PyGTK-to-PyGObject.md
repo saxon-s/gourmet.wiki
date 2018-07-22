@@ -35,7 +35,7 @@
 ## Step 2: Run pygi-convert Script
 Before PyGObject 3, bindings where not generated automatically through gobject introspection and where provided
 as separate Python libraries like pygobject, pygtk, pygst etc. They are called static bindings.
-1. Run the PyGi convert script to covert naming differences between pygtk static and pygobject dynamic bindings. Execute from `./pygi-convert.sh *` gourmet root directory.
+1. Run the PyGi convert script to covert naming differences between pygtk static and pygobject dynamic bindings. Execute `./pygi-convert.sh *` from gourmet root directory.
 1. Check/Verify the changes made (e.g. using `git diff`)
 1. Remove or replace any remaining static bindings, i.e. `import gtk`, `import gdk`, `import glib`, `import gobject` (`git grep -w gtk`)
 1. Clean up imports (isort)
