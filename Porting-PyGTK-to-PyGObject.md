@@ -10,11 +10,16 @@
 
 ## Step 0: Create development environment
 1. Create development branch `pygobject`
-1. Execute:
+1. Dependencies
+* Execute:
 * `sudo apt install python-gi python-gi-cairo python3-gi python3-gi-cairo gir1.2-gtk-3.0`
-* `pip install pyflakes`
-* `pip install autoflake`
-* `pip install isort`
+3. Tools used:
+* `vulture`
+* `pyflakes`
+* `autoflake`
+* `isort`
+* `pep8radius`
+* `pygi-convert.sh`
 
 ## Step 1: Clean-up Code
 1. run `pyflakes` and fix issues
