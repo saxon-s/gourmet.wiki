@@ -78,7 +78,7 @@ Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkl
 
 ## Improve Code Readability
 * Clean up files names which currently are a mixture of camelCaps and under_scores, plus some rather obscure abbreviations.
-* Add a [docstring](https://www.python.org/dev/peps/pep-0257/) and [also see]( https://www.pythonforbeginners.com/basics/python-docstrings) for each module and improve functions', classes', and methods' documentation 
+* Add a [docstring](https://www.python.org/dev/peps/pep-0257/) (and [also see]( https://www.pythonforbeginners.com/basics/python-docstrings)) for each module and improve functions', classes', and methods' documentation 
 
 ## Static Analysis
 * [vulture](https://pypi.org/project/vulture/) - Vulture finds unused code in Python programs.
