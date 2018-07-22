@@ -78,10 +78,10 @@ Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkl
 
 ## Improve Code Readability
 * Clean up files names which currently are a mixture of camelCaps and under_scores, plus some rather obscure abbreviations.
-* Add a [docstring](https://www.python.org/dev/peps/pep-0257/) [also see]( https://www.pythonforbeginners.com/basics/python-docstrings) for each module and improve functions', classes', and methods' documentation 
+* Add a [docstring](https://www.python.org/dev/peps/pep-0257/) and [also see]( https://www.pythonforbeginners.com/basics/python-docstrings) for each module and improve functions', classes', and methods' documentation 
 
 ## Static Analysis
-* [vulture](https://pypi.org/project/vulture/)
+* [vulture](https://pypi.org/project/vulture/) - Vulture finds unused code in Python programs.
 * [pyflakes](https://pypi.org/project/pyflakes/) - A simple program which checks Python source files for errors.
 * [pylint](https://www.pylint.org/) - Pylint is a Python source code analyzer which looks for programming errors, helps enforcing a coding standard and sniffs for some code smells (as defined in Martin Fowler’s Refactoring book).
 * [PyChecker](https://pypi.org/project/PyChecker/)- PyChecker is a tool for finding bugs in python source code. 
