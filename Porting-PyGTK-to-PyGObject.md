@@ -26,12 +26,19 @@
 * `grep -rl '\#!\/usr\/bin\/env python' gourmet | xargs sed -i 's/\#!\/usr\/bin\/env python/\#!\/usr\/bin\/env python\n/g'`
 2. Run `vulture` to detect dead code. Manually inspect code and remove dead code as needed.
 1. Run `pyflakes` to find unused imports and undefined variable. Manually inspect code and remove unused variables.
-* Module gourmet/GourmetRecipeManager
+### Module gourmet/GourmetRecipeManager
 * Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()`. These functions were defined in  `GourmetThreads` and `GourmetFauxThreads` modules. They are not defined in the current `threadManager` module.
 * Commented out unused functions: `reset_prog_thr` and `reset_prog_thr`
-* Module gourmet/reccard
+* Added `use_threads` to `from gglobals import`
+### Module gourmet/reccard
 * Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()` in function `offer_url`
 * argument `from_thread` in `offer_url` does not appear to be used and should be removed
+### Module gourmet/gglobals
+* The following comment should be removed as FauxThreads was removed a long time ago and `use_threads = False` by default
+```
+# Uncomment the below to test FauxThreads
+#use_threads = False
+```
 1. Run `autoflake` to automatically remove unused imports and split single line multiple imports in to multiple line imports. This improves the conversion success of `pygi-convert.sh`
 1. Run `isort` to clean up imports
 1. Check/Verify the changes made (e.g. using `git diff`)
