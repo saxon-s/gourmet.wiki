@@ -62,15 +62,15 @@ If `Gtk.ListStore` is manually set to take an `int`, it will only take an `int`.
 
 Gtk.TreeViewColumn.set_cell_data_func
 
-## Step 5: Migrate 
+# Step 5: Migrate 
 1. expose-event
 2. widgets that have been killed and replaced.
 
 
-## Step 6: Replace Deprecated Modules
+# Step 6: Replace Deprecated Modules
 1. 'gtk.Tooltips' --> 'Gtk.Tooltip'
 1. 'gtk.ComboBox.get_active_text' --> 'Gtk.ComboBoxText.get_active_text'
 
 
-## Step 7: Update window themes
+# Step 7: Update window themes
 1. The themes changed completely between GTK+ 2 and GTK+ 3. GTK+ 3 uses CSS engine
