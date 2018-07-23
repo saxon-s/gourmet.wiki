@@ -30,7 +30,7 @@
 * Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()`. These functions were defined in  `GourmetThreads` and `GourmetFauxThreads` modules. They are not defined in the current `threadManager` module.
 * Commented out unused functions: `reset_prog_thr` and `reset_prog_thr`
 * Module gourmet/reccard
-* Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()`
+* Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()` in function `offer_url`
 * argument `from_thread` in `offer_url` does not appear to be used and should be removed
 1. Run `autoflake` to automatically remove unused imports and split single line multiple imports in to multiple line imports. This improves the conversion success of `pygi-convert.sh`
 1. Run `isort` to clean up imports
