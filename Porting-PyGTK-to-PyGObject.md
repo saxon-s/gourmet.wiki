@@ -22,12 +22,12 @@
 * `pygi-convert.sh`
 
 ## Step 1: Clean-up Code
-1. run `pyflakes` and fix issues
 1. Ensure there is a newline after the shebang line `#!/usr/bin/env python`
 * `grep -rl '\#!\/usr\/bin\/env python' gourmet | xargs sed -i 's/\#!\/usr\/bin\/env python/\#!\/usr\/bin\/env python\n/g'`
-1. Split multiple imports on one line to multiple line imports (`autoflake`)
-1. Remove unused imports (`autoflake`)
-1. Clean up imports (`isort`)
+2. Run `vulture` to find dead code. Manually inspect code and remove dead code.
+1. Run `pyflakes` to find unused imports and undefined variable. Manually inspect code and remove unused variables.
+1. Run `autoflake` to automatically remove unused imports and split single line multiple imports to multiple line imports. This improves the conversion success of pygi-convert.sh
+1. Run `isort` to clean up imports
 1. Check/Verify the changes made (e.g. using `git diff`)
 1. run Gourmet and perform a sanity test
 1. commit changes
