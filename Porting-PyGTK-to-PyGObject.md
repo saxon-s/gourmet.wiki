@@ -31,7 +31,6 @@
 1. Run `pyflakes` to find unused imports and undefined variable. Manually inspect code and remove unused PyGTK variables or arguments.
 ### Module gourmet/GourmetRecipeManager
 * Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()`. These functions were defined in  `GourmetThreads` and `GourmetFauxThreads` modules. They are not defined in the current `threadManager` module.
-* Commented out unused functions: `reset_prog_thr` and `reset_prog_thr`
 * Added `use_threads` to `from gglobals import`
 ### Module gourmet/reccard
 * Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()` in function `offer_url`
