@@ -84,4 +84,21 @@ Gtk.TreeViewColumn.set_cell_data_func
 
 # Step 7: Update window themes
 1. The themes changed completely between GTK+ 2 and GTK+ 3. GTK+ 3 uses CSS engine
+1. Method override_font is deprecated, CSS should be used as described here --> [gtk_widget_override_font ()](https://developer.gnome.org/gtk3/stable/GtkWidget.html#gtk-widget-override-font)
 
+* Here's a method to do it.
+```
+def set_global_styles(self, editor_widget):
+    pango_context = editor_widget.create_pango_context()
+    font_description = pango_context.get_font_description()
+    increase = 14 #pt 14
+    font_size = 1024*increase
+    font_description.set_size(font_size)
+    editor_widget.override_font(font_description)
+```
+1. References
+* [Pango context set font description](http://www.pygtk.org/docs/pygtk/class-pangocontext.html#method-pangocontext--set-font-description)
+* [Pango font description](http://www.pygtk.org/docs/pygtk/class-pangofontdescription.html#method-pangofontdescription--set-size)
+* [Pango fonts in gtk](http://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-description-new())
+* [Pango layout](http://developer.gnome.org/pango/stable/pango-Layout-Objects.html#pango-layout-new)
+* [GtkWidget inherited by text editors](http://developer.gnome.org/gtk3/3.2/GtkWidget.html#gtk-widget-override-font)
