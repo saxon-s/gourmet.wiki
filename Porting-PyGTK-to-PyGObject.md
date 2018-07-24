@@ -14,6 +14,7 @@
 * Execute:
 * `sudo apt install python-gi python-gi-cairo python3-gi python3-gi-cairo gir1.2-gtk-3.0`
 3. Tools used:
+* `pychecker`
 * `vulture`
 * `pyflakes`
 * `autoflake`
@@ -24,9 +25,10 @@
 ## Step 1: Clean-up Code
 1. Ensure there is a newline after the shebang line `#!/usr/bin/env python`
 * `grep -rl '\#!\/usr\/bin\/env python' gourmet | xargs sed -i 's/\#!\/usr\/bin\/env python/\#!\/usr\/bin\/env python\n/g'`
+* Files changed: 
 `shopgui.py`, `recindex.py`, `reccard.py`, `prefs.py`, `Optionparser.py` and `GourmetRecipeManager.py`
-2. Run `vulture` to detect dead code. Manually inspect code and remove dead code as needed.
-1. Run `pyflakes` to find unused imports and undefined variable. Manually inspect code and remove unused variables.
+2. Run `vulture` to detect dead code. Manually inspect code and remove dead PyGTK code.
+1. Run `pyflakes` to find unused imports and undefined variable. Manually inspect code and remove unused PyGTK variables or arguments.
 ### Module gourmet/GourmetRecipeManager
 * Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()`. These functions were defined in  `GourmetThreads` and `GourmetFauxThreads` modules. They are not defined in the current `threadManager` module.
 * Commented out unused functions: `reset_prog_thr` and `reset_prog_thr`
