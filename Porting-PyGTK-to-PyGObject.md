@@ -102,4 +102,7 @@ def set_global_styles(self, editor_widget):
 * [Pango fonts in gtk](http://developer.gnome.org/pango/stable/pango-Fonts.html#pango-font-description-new())
 * [Pango layout](http://developer.gnome.org/pango/stable/pango-Layout-Objects.html#pango-layout-new)
 * [GtkWidget inherited by text editors](http://developer.gnome.org/gtk3/3.2/GtkWidget.html#gtk-widget-override-font)
+# Pango Test Scale Constants
+[Missing Pango text scale constants in PyGObject 3.0 (Ubuntu 11.10)](http://consciouslyusing.blogspot.com/2012/01/heads-up-missing-pango-text-scale.html)
+[Pango text scale constants](https://developer.gnome.org/pango/stable/pango-Text-Attributes.html#PANGO-SCALE-XX-SMALL:CAPS)
 
