@@ -65,7 +65,7 @@ The pygtkcompat module provides a PyGTK compatible API on top of gobject-introsp
 
 1. Port the application to using latest PyGTK API (version [2.24.2](https://pypi.org/project/PyGTK/)) for instance:
 
-`widget.window` should be `widget.get_window()`
+`widget.window` becomes `widget.get_window()`
 
 and so on.
 
@@ -86,13 +86,31 @@ import gtk
 That's it, if you're lucky enough and you're not using any strange/weird apis you should be able to run your application.
 
 ## Migrating PyGTK2 Code
+https://wiki.ubuntu.com/MeetingLogs/appdevweek1104/GObjectIntrospection
+
+https://wiki.ubuntu.com/MeetingLogs/appdevweek1104/PyGI
+
 The PyGTK vs. PyGI code for a "Hello" message box, are actually very similar in structure:
-
-`python -c 'from gi.repository import Gtk; Gtk.MessageDialog(None, 0, Gtk.MessageType.INFO, Gtk.ButtonsType.CLOSE, "Hello World").run()'`
-
-`python -c 'from gi.repository import Gtk; Gtk.MessageDialog(None, 0, Gtk.MessageType.INFO, Gtk.ButtonsType.CLOSE, "Hello World").run()'`
+* PyGTK:
+`$ python -c 'import gtk; gtk.MessageDialog(None, 0, gtk.MESSAGE_INFO, gtk.BUTTONS_CLOSE, "Hello World").run()'`
+* PyGI:
+`$ python -c 'from gi.repository import Gtk; Gtk.MessageDialog(None, 0, Gtk.MessageType.INFO, Gtk.ButtonsType.CLOSE, "Hello World").run()'`
 
 ## Step 2: The Great Renaming
+The biggest part in terms of volume of code changed is basically just a renaming exercise, e.g. `gtk.*` now becomes `Gtk.*`, and `gtk.MESSAGE_INFO` becomes `Gtk.MessageType.INFO`.
+
+Likewise, the imports need to be updated: `import gtk` becomes `from gi.repository import Gtk`.
+
+Fortunately this is is a mechanical task which can be automated. The pygobject git tree has a script `pygi-conver.sh` which is a long list of `perl -pe 's/old/new/'` string replacements. The script is available from from http://git.gnome.org/browse/pygobject/tree/pygi-convert.sh.
+
+The script is brute force, but surprisingly effective, and for small applications chances are that it will already produce something which actually runs.
+
+Note that this script is in no way finished, and should be considered a collaborative effort amongst porters. So if you have something which should be added there, please don't hesitate to open a bug or ping me or someone else on IRC (see below). We pygobject devs will be happy to improve the script.
+
+When you just run pygi-convert.sh in your project tree, it will work on all *.py files.
+
+If you have other Python code there which is named differently (such as bin/myprogram), you should run it once more with all these file names as argument.
+
 Before PyGObject 3, bindings where not generated automatically through gobject introspection and where provided
 as separate Python libraries like pygobject, pygtk, pygst etc. They are called static bindings.
 1. Run the PyGi convert script to covert naming differences between pygtk static and pygobject dynamic bindings. Execute `./pygi-convert.sh *` from gourmet root directory.
