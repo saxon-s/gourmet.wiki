@@ -5,6 +5,7 @@
 * [PyGObject Gitlab Project](https://gitlab.gnome.org/GNOME/pygobject/tree/master)
 * [PyGObject Introspection Porting](https://wiki.gnome.org/Projects/PyGObject/IntrospectionPorting)
 * [PyGTKCompat](https://wiki.gnome.org/Projects/PyGObject/PyGTKCompat)
+* [PyGI the new PyGTK](http://mindbending.org/en/pygi-the-new-pygtk)
 * [The Python for GTK+ 3 tutorial](https://python-gtk-3-tutorial.readthedocs.io/en/latest/introduction.html)
 * [Python GTK+ 3 Symbol Mapping](https://lazka.github.io/pgi-docs/#Gtk-3.0)
 * [Migrating from GTK+ 2.x to GTK+ 3 Guide](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
@@ -59,29 +60,16 @@ gourmet/reccard.py
 1. Run Gourmet and perform a sanity test
 1. Commit changes
 
-## Step 2: Run pygi-convert Script
-Before PyGObject 3, bindings where not generated automatically through gobject introspection and where provided
-as separate Python libraries like pygobject, pygtk, pygst etc. They are called static bindings.
-1. Run the PyGi convert script to covert naming differences between pygtk static and pygobject dynamic bindings. Execute `./pygi-convert.sh *` from gourmet root directory.
-1. Check/Verify the changes made (e.g. using `git diff`)
-1. Remove or replace any remaining static bindings, i.e. `import gtk`, `import gdk`, `import glib`, `import gobject` (`git grep -w gtk`)
-1. Clean up imports (isort)
-1. Check/Verify the changes made (e.g. using `git diff`)
-1. Try to run Gourmet
-1. Review and fix errors
-1. Rinse and repeat
-1. Continue porting by hand
+## Step 2: PyGTKCompat
+The pygtkcompat module provides a PyGTK compatible API on top of gobject-introspection which makes it possible to run the application on top of both PyGTK and gobject-introspection at the same time.
 
-## PyGTKCompat
-The pygtkcompat module provides a PyGTK compatible API on top of gobject-introspection which makes it possible to run your application on top of both PyGTK and gobject-introspection at the same time.
+1. Port the application to using latest PyGTK API (version [2.24.2](https://pypi.org/project/PyGTK/)) for instance:
 
-Before using it you should port your application to using latest API, available 2.24, for instance:
-
-`widget.window should be widget.get_window()`
+`widget.window` should be `widget.get_window()`
 
 and so on.
 
-Once an application has been updated to the latest PyGTK API, you can then import pygtkcompat and enable the parts you need. For instance, to enable PyGTK compatible API on top of the Gtk 3.0 typelib and compatible with both PyGTK and PyGI, use the following:
+1. Once the application has been updated to the latest PyGTK API, you can then import pygtkcompat and enable the parts you need. For instance, to enable PyGTK compatible API on top of the Gtk 3.0 typelib and compatible with both PyGTK and [PyGI](http://mindbending.org/en/pygi-the-new-pygtk), use the following:
 
 ```
 try:
@@ -97,6 +85,21 @@ import gtk
 ```
 
 That's it, if you're lucky enough and you're not using any strange/weird apis you should be able to run your application. 
+
+
+## Step 2: pygi-convert Script
+Before PyGObject 3, bindings where not generated automatically through gobject introspection and where provided
+as separate Python libraries like pygobject, pygtk, pygst etc. They are called static bindings.
+1. Run the PyGi convert script to covert naming differences between pygtk static and pygobject dynamic bindings. Execute `./pygi-convert.sh *` from gourmet root directory.
+1. Check/Verify the changes made (e.g. using `git diff`)
+1. Remove or replace any remaining static bindings, i.e. `import gtk`, `import gdk`, `import glib`, `import gobject` (`git grep -w gtk`)
+1. Clean up imports (isort)
+1. Check/Verify the changes made (e.g. using `git diff`)
+1. Try to run Gourmet
+1. Review and fix errors
+1. Rinse and repeat
+1. Continue porting by hand
+
 
 ## Install Dependencies
 * `sudo apt install python-gi python-gi-cairo python3-gi python3-gi-cairo gir1.2-gtk-3.0`
