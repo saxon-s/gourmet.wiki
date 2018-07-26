@@ -21,7 +21,7 @@
 * `pygi-convert.sh`
 
 ## Step 1: Clean-up Code
-1. Add a newline between the hashbang line `#!/usr/bin/env python` and the `import` statements:  
+1. Add a newline between the hashbang line `#!/usr/bin/env python` and the `import` statements to aid conversion scrips:
 * `grep -rl '\#!\/usr\/bin\/env python' gourmet | xargs sed -i 's/\#!\/usr\/bin\/env python/\#!\/usr\/bin\/env python\n/g'`
 * Files Modified:
 ```
@@ -53,7 +53,7 @@ gourmet/reccard.py
 # Uncomment the below to test FauxThreads
 #use_threads = False
 ```
-1. Run `autoflake` to automatically remove unused imports and split single line multiple imports in to multiple line imports. This improves the conversion success of `pygi-convert.sh`
+1. Run `autoflake` to automatically remove unused imports and split multiple imports on one line on to multiple lines. This is help improve the conversion success of `pygi-convert.sh`
 1. Run `isort` to clean up imports
 1. Check/Verify the changes made (e.g. using `git diff`)
 1. Run Gourmet and perform a sanity test
