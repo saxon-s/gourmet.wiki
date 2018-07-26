@@ -4,16 +4,14 @@
 * [PyGObject Read The Docs](https://pygobject.readthedocs.io/en/latest/)
 * [PyGObject Gitlab Project](https://gitlab.gnome.org/GNOME/pygobject/tree/master)
 * [PyGObject Introspection Porting](https://wiki.gnome.org/Projects/PyGObject/IntrospectionPorting)
+* [PyGTKCompat](https://wiki.gnome.org/Projects/PyGObject/PyGTKCompat)
 * [The Python for GTK+ 3 tutorial](https://python-gtk-3-tutorial.readthedocs.io/en/latest/introduction.html)
 * [Python GTK+ 3 Symbol Mapping](https://lazka.github.io/pgi-docs/#Gtk-3.0)
 * [Migrating from GTK+ 2.x to GTK+ 3 Guide](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
 
 ## Step 0: Create development environment
 1. Create development branch `pygobject`
-1. Dependencies
-* Execute:
-* `sudo apt install python-gi python-gi-cairo python3-gi python3-gi-cairo gir1.2-gtk-3.0`
-3. Tools used:
+1. Tools used:
 * `pychecker`
 * `vulture`
 * `pyflakes`
@@ -59,6 +57,35 @@ as separate Python libraries like pygobject, pygtk, pygst etc. They are called s
 1. Review and fix errors
 1. Rinse and repeat
 1. Continue porting by hand
+
+## PyGTKCompat
+1. The pygtkcompat module provides a PyGTK compatible API on top of gobject-introspection which makes it possible to run your application on top of both PyGTK and gobject-introspection at the same time.
+
+Before using it you should port your application to using latest API, available 2.24, for instance:
+
+`widget.window should be widget.get_window()`
+
+and so on.
+
+Once an application has been updated to the latest PyGTK API, you can then import pygtkcompat and enable the parts you need. For instance, to enable PyGTK compatible API on top of the Gtk 3.0 typelib and compatible with both PyGTK and PyGI, use the following:
+
+```
+try:
+    from gi import pygtkcompat
+except ImportError:
+    pygtkcompat = None
+
+if pygtkcompat is not None:
+    pygtkcompat.enable() 
+    pygtkcompat.enable_gtk(version='3.0')
+
+import gtk
+```
+
+That's it, if you're lucky enough and you're not using any strange/weird apis you should be able to run your application. 
+
+## Install Dependencies
+* `sudo apt install python-gi python-gi-cairo python3-gi python3-gi-cairo gir1.2-gtk-3.0`
 
 ## Step 3: Update GTK Library Constants, APIs and Default Settings
 There are a bunch of changes in the structure of the library. Most constants like `gtk.CONSTANT_NAME` have changed to something like `Gtk.SubLibrary.NAME`.
