@@ -23,8 +23,22 @@
 ## Step 1: Clean-up Code
 1. Ensure there is a newline after the hashbang line `#!/usr/bin/env python`
 * `grep -rl '\#!\/usr\/bin\/env python' gourmet | xargs sed -i 's/\#!\/usr\/bin\/env python/\#!\/usr\/bin\/env python\n/g'`
-* Files changed: 
-`shopgui.py`, `recindex.py`, `reccard.py`, `prefs.py`, `Optionparser.py` and `GourmetRecipeManager.py`
+* Files Modified:
+```
+gourmet/prefs.py
+gourmet/exporters/recipe_emailer.py
+gourmet/plugins/web_plugin/manage.py
+gourmet/shopgui.py
+gourmet/gtk_extras/WidgetSaver.py
+gourmet/gtk_extras/optionTable.py
+gourmet/gtk_extras/dialog_extras.py
+gourmet/test/test_gourmet.py
+gourmet/GourmetRecipeManager.py
+gourmet/recindex.py
+gourmet/OptionParser.py
+gourmet/reccard.py
+```
+
 2. Run `vulture` to detect dead code. Manually inspect code and remove dead PyGTK code.
 1. Run `pyflakes` to find unused imports and undefined variable. Manually inspect code and remove unused PyGTK variables or arguments.
 ### Module gourmet/GourmetRecipeManager
