@@ -59,7 +59,7 @@ as separate Python libraries like pygobject, pygtk, pygst etc. They are called s
 1. Continue porting by hand
 
 ## PyGTKCompat
-1. The pygtkcompat module provides a PyGTK compatible API on top of gobject-introspection which makes it possible to run your application on top of both PyGTK and gobject-introspection at the same time.
+The pygtkcompat module provides a PyGTK compatible API on top of gobject-introspection which makes it possible to run your application on top of both PyGTK and gobject-introspection at the same time.
 
 Before using it you should port your application to using latest API, available 2.24, for instance:
 
