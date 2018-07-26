@@ -5,7 +5,6 @@
 * [PyGObject Gitlab Project](https://gitlab.gnome.org/GNOME/pygobject/tree/master)
 * [PyGObject Introspection Porting](https://wiki.gnome.org/Projects/PyGObject/IntrospectionPorting)
 * [PyGTKCompat](https://wiki.gnome.org/Projects/PyGObject/PyGTKCompat)
-* [PyGI the new PyGTK](http://mindbending.org/en/pygi-the-new-pygtk)
 * [The Python for GTK+ 3 tutorial](https://python-gtk-3-tutorial.readthedocs.io/en/latest/introduction.html)
 * [Python GTK+ 3 Symbol Mapping](https://lazka.github.io/pgi-docs/#Gtk-3.0)
 * [Migrating from GTK+ 2.x to GTK+ 3 Guide](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
@@ -60,6 +59,7 @@ gourmet/reccard.py
 1. Run Gourmet and perform a sanity test
 1. Commit changes
 
+
 ## Step 2: PyGTKCompat
 The pygtkcompat module provides a PyGTK compatible API on top of gobject-introspection which makes it possible to run the application on top of both PyGTK and gobject-introspection at the same time.
 
@@ -83,11 +83,16 @@ if pygtkcompat is not None:
 
 import gtk
 ```
+That's it, if you're lucky enough and you're not using any strange/weird apis you should be able to run your application.
 
-That's it, if you're lucky enough and you're not using any strange/weird apis you should be able to run your application. 
+## Migrating PyGTK2 Code
+The PyGTK vs. PyGI code for a "Hello" message box, are actually very similar in structure:
 
+`python -c 'from gi.repository import Gtk; Gtk.MessageDialog(None, 0, Gtk.MessageType.INFO, Gtk.ButtonsType.CLOSE, "Hello World").run()'`
 
-## Step 2: pygi-convert Script
+`python -c 'from gi.repository import Gtk; Gtk.MessageDialog(None, 0, Gtk.MessageType.INFO, Gtk.ButtonsType.CLOSE, "Hello World").run()'`
+
+## Step 2: The Great Renaming
 Before PyGObject 3, bindings where not generated automatically through gobject introspection and where provided
 as separate Python libraries like pygobject, pygtk, pygst etc. They are called static bindings.
 1. Run the PyGi convert script to covert naming differences between pygtk static and pygobject dynamic bindings. Execute `./pygi-convert.sh *` from gourmet root directory.
@@ -97,7 +102,9 @@ as separate Python libraries like pygobject, pygtk, pygst etc. They are called s
 1. Check/Verify the changes made (e.g. using `git diff`)
 1. Try to run Gourmet
 1. Review and fix errors
-1. Rinse and repeat
+
+## Step 3: Wash, Rinse, Repeat
+
 1. Continue porting by hand
 
 
