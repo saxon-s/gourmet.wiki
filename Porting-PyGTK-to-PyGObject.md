@@ -21,7 +21,7 @@
 * `pygi-convert.sh`
 
 ## Step 1: Clean-up Code
-1. Ensure there is a newline after the hashbang line `#!/usr/bin/env python`
+1. Add a newline between the hashbang line `#!/usr/bin/env python` and the `import` statements:  
 * `grep -rl '\#!\/usr\/bin\/env python' gourmet | xargs sed -i 's/\#!\/usr\/bin\/env python/\#!\/usr\/bin\/env python\n/g'`
 * Files Modified:
 ```
