@@ -40,7 +40,7 @@ gourmet/reccard.py
 ```
 
 2. Run `vulture` to detect dead code. Manually inspect code and remove dead PyGTK code.
-1. Run `pyflakes` to find unused imports and undefined variable. Manually inspect code and remove unused PyGTK variables or arguments.
+1. Run `pyflakes` to find unused imports and undefined variables. Manually inspect code and remove unused PyGTK variables or arguments.
 ### Module gourmet/GourmetRecipeManager
 * Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()`. These functions were defined in  `GourmetThreads` and `GourmetFauxThreads` modules. They are not defined in the current `threadManager` module.
 * Added `use_threads` to `from gglobals import`
