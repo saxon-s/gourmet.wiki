@@ -93,7 +93,7 @@ Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkl
 ## PEP8 Update
 
 ### PEP 0008
-[Naming Conventions](https://www.python.org/dev/peps/pep-0008/#Prescriptive:%20Naming%20Conventions)
+[Naming Conventions](https://www.python.org/dev/peps/pep-0008/#naming-conventions)
 * **Packages** (directories) should have short, all-lowercase names, preferably without underscores;
 * **Modules** (filenames) should have short, all-lowercase names, and they may contain underscores;
 * **Classes** should use the CapWords convention.
