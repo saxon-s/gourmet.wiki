@@ -94,9 +94,9 @@ Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkl
 
 ### PEP 0008
 [Naming Conventions](https://www.python.org/dev/peps/pep-0008/#Prescriptive:%20Naming%20Conventions)
-Packages (directories) should have short, all-lowercase names, preferably without underscores;
-Modules (filenames) should have short, all-lowercase names, and they can contain underscores;
-Classes should use the CapWords convention.
+* **Packages** (directories) should have short, all-lowercase names, preferably without underscores;
+* **Modules** (filenames) should have short, all-lowercase names, and they can contain underscores;
+* **Classes** should use the CapWords convention.
 
 ### pep8radius
 [pep8radius](https://pypi.org/project/pep8radius/) - PEP8 clean only the parts of the files touched since the last commit, a previous commit or (the merge-base of) a branch.
