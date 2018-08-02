@@ -175,3 +175,9 @@ def set_global_styles(self, editor_widget):
 [Missing Pango text scale constants in PyGObject 3.0 (Ubuntu 11.10)](http://consciouslyusing.blogspot.com/2012/01/heads-up-missing-pango-text-scale.html)
 [Pango text scale constants](https://developer.gnome.org/pango/stable/pango-Text-Attributes.html#PANGO-SCALE-XX-SMALL:CAPS)
 
+```
+import gi
+gi.require_version('Gtk', '3.0')
+from gi.repository import Gtk
+```
+
