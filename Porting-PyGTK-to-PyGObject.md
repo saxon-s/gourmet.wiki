@@ -181,3 +181,17 @@ gi.require_version('Gtk', '3.0')
 from gi.repository import Gtk
 ```
 
+Importing gtk had the side effect of changing the default Python encoding from ASCII to UTF-8 (check sys.
+getdefaultencoding()) and that no longer happens with PyGObject. Since text with pygtk is returned as utf-8
+encoded str, your code is likely depending auto-decoding in many places and you can change it manually by doing:
+
+```
+# Python 2 only
+import sys
+reload(sys)
+sys.setdefaultencoding("utf-8")
+# see if auto decoding works:
+assert '\xc3\xb6' + u'' == u'\xf6'
+```
+
+While this is not officially supported by Python I don’t know of any downsides. Once you are sure that you explicitly decode in all places or you move to Python 3 where things are unicode by default you can remove this again.
