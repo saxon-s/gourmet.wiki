@@ -181,6 +181,27 @@ gi.require_version('Gtk', '3.0')
 from gi.repository import Gtk
 ```
 
+The following is copied from [Porting from Static Bindings}]
+(http://pygobject.readthedocs.io/en/latest/guide/porting.html)
+# Porting Tips for GTK+
+While PyGObject theoretically supports GTK+ 2.0 it is not really usable. It will be easier to port to GTK+ 3.0 right away.
+
+For some general advice regarding the migration from GTK+ 2.0 to 3.0 see the offical migration guide. If you need to know how a C symbol is exposed in Python have a look at the symbol mapping listing.
+
+Using the pygtkcompat Compatibility Layer
+PyGObject ships a compatibility layer for pygtk which partially emulates the old interfaces:
+```
+from gi import pygtkcompat
+pygtkcompat.enable()
+pygtkcompat.enable_gtk(version='3.0')
+
+import gtk
+```
+enable() has to be called once before the first gtk import.
+
+Note that pygtkcompat is just for helping you through the transition by allowing you to port one module at a time. Only a limited subset of the interfaces are emulated correctly and you should try to get rid of it in the end.
+
+## Default Encoding Changes
 Importing gtk had the side effect of changing the default Python encoding from ASCII to UTF-8 (check sys.
 getdefaultencoding()) and that no longer happens with PyGObject. Since text with pygtk is returned as utf-8
 encoded str, your code is likely depending auto-decoding in many places and you can change it manually by doing:
