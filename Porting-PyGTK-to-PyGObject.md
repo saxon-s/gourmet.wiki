@@ -181,8 +181,7 @@ gi.require_version('Gtk', '3.0')
 from gi.repository import Gtk
 ```
 
-The following is copied from [Porting from Static Bindings]
-(http://pygobject.readthedocs.io/en/latest/guide/porting.html)
+The following section is copied from [Porting from Static Bindings](http://pygobject.readthedocs.io/en/latest/guide/porting.html)
 # Porting Tips for GTK+
 While PyGObject theoretically supports GTK+ 2.0 it is not really usable. It will be easier to port to GTK+ 3.0 right away.
 
