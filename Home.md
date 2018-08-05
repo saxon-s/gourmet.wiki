@@ -26,7 +26,7 @@ Py2 to Py2/3 [(futurize)](http://python-future.org/futurize.html)
 [Online Python 2 to 3 Converter](http://www.pythonconverter.com/)
 
 [Cheat Sheet: Writing Python 2-3 compatible
-code](http://python-future.org/compatible_idioms.pdf)
+code](http://python-future.org/compatible_idioms.html?highlight=unicode)
 
 Automated Python 2 to 3 code translation - [2to3](https://docs.python.org/2/library/2to3.html)
 
