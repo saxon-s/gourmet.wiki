@@ -17,6 +17,7 @@
 * `pyflakes`
 * `autoflake`
 * `isort`
+* `importchecker`
 * `pep8radius`
 * `pygi-convert.sh`
 
