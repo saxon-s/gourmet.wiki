@@ -52,8 +52,10 @@ Printing and exporting as PDF does not work [(#906)](https://github.com/thinkle/
 
 Switch printing from reportlab+poppler to cairo [(#708)](https://github.com/thinkle/gourmet/issues/708)
 
-`ImportError: No module named poppler
-WARNING: Failed to load plugin pdf_plugin`
+```
+ImportError: No module named poppler
+WARNING: Failed to load plugin pdf_plugin
+```
 
 ## Update/Replace Deprecated Packages
 ### psyco
@@ -62,6 +64,11 @@ WARNING: Failed to load plugin pdf_plugin`
 Resolution: Migrate to [`PyPy`](http://pypy.org/)
 
 ### gtkspell
+```
+ImportError: No module named gtkspell
+WARNING: Failed to load plugin spellcheck
+```
+
 `gtkspell` was renamed to [`pygtkspellcheck`](https://pypi.org/project/pygtkspellcheck/).
 
 Resolution: Change import statement `import gtkspell`in plugin file: `./gourmet/plugins/spellcheck/reccard_spellcheck_plugin.py` to [allow gtkspellcheck as an alternative to gtkspell](https://github.com/jdunmire/gourmet/commit/ca89d3386c050bfbe50272774d837fcd700f3403) fixes issue: [#860](https://github.com/thinkle/gourmet/issues/860) and [#863](https://github.com/thinkle/gourmet/issues/863)
