@@ -64,7 +64,7 @@ Resolution: Migrate to [`PyPy`](http://pypy.org/)
 ### gtkspell
 `gtkspell` was renamed to [`pygtkspellcheck`](https://pypi.org/project/pygtkspellcheck/).
 
-Resolution: Change import statement `import gtkspell`in plugin file: `./gourmet/plugins/spellcheck/reccard_spellcheck_plugin.py` to [allow gtkspellcheck as an alternative to gtkspell](https://github.com/jdunmire/gourmet/commit/ca89d3386c050bfbe50272774d837fcd700f3403) fixes issue: [#860](https://github.com/thinkle/gourmet/issues/860) and [863](https://github.com/thinkle/gourmet/issues/863)
+Resolution: Change import statement `import gtkspell`in plugin file: `./gourmet/plugins/spellcheck/reccard_spellcheck_plugin.py` to [allow gtkspellcheck as an alternative to gtkspell](https://github.com/jdunmire/gourmet/commit/ca89d3386c050bfbe50272774d837fcd700f3403) fixes issue: [#860](https://github.com/thinkle/gourmet/issues/860) and [#863](https://github.com/thinkle/gourmet/issues/863)
 
 ### BeautifulSoup 4
 Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkle/gourmet/issues/707)
