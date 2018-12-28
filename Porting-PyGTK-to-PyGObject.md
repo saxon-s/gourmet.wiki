@@ -9,44 +9,7 @@
 * [Python GTK+ 3 Symbol Mapping](https://lazka.github.io/pgi-docs/#Gtk-3.0)
 * [Migrating from GTK+ 2.x to GTK+ 3 Guide](https://developer.gnome.org/gtk3/stable/gtk-migrating-2-to-3.html)
 
-## Step 0: Create development environment
-1. Create development branch `pygobject`
-1. Tools used:
-* `pychecker`
-* `vulture`
-* `pyflakes`
-* `autoflake`
-* `isort`
-* `importchecker`
-* `pep8radius`
-* `pygi-convert.sh`
-
-## Step 1: Clean-up Code
-1. Add a newline between the hashbang line `#!/usr/bin/env python` and the `import` statements to aid conversion scrips:
-* `grep -rl '\#!\/usr\/bin\/env python' gourmet | xargs sed -i 's/\#!\/usr\/bin\/env python/\#!\/usr\/bin\/env python\n/g'`
-
-2. Run `vulture` to detect dead code. Manually inspect code and remove dead PyGTK code.
-1. Run `pyflakes` to find unused imports and undefined variables. Manually inspect code and remove unused PyGTK variables or arguments.
-### Module gourmet/GourmetRecipeManager
-* Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()`. These functions were defined in  `GourmetThreads` and `GourmetFauxThreads` modules. They are not defined in the current `threadManager` module.
-* Added `use_threads` to `from gglobals import`
-### Module gourmet/reccard
-* Commented out undefined functions `gt.gtk_enter()` and ` gt.gtk_leave()` in function `offer_url`
-* argument `from_thread` in `offer_url` does not appear to be used and should be removed
-### Module gourmet/gglobals
-* The following comment should be removed as FauxThreads was removed a long time ago and `use_threads = False` by default
-```
-# Uncomment the below to test FauxThreads
-#use_threads = False
-```
-1. Run `autoflake` to automatically remove unused imports and split multiple imports on one line on to multiple lines. This is help improve the conversion success of `pygi-convert.sh`
-1. Run `isort` to clean up imports
-1. Check/Verify the changes made (e.g. using `git diff`)
-1. Run Gourmet and perform a sanity test
-1. Commit changes
-
-
-## Step 2: PyGTKCompat
+## Step 1: PyGTKCompat
 The pygtkcompat module provides a PyGTK compatible API on top of gobject-introspection which makes it possible to run the application on top of both PyGTK and gobject-introspection at the same time.
 
 1. Port the application to using latest PyGTK API (version [2.24.2](https://pypi.org/project/PyGTK/)) for instance:
@@ -115,7 +78,7 @@ as separate Python libraries like pygobject, pygtk, pygst etc. They are called s
 ## Install Dependencies
 * `sudo apt install python-gi python-gi-cairo python3-gi python3-gi-cairo gir1.2-gtk-3.0`
 
-## Step 3: Update GTK Library Constants, APIs and Default Settings
+## Step 4: Update GTK Library Constants, APIs and Default Settings
 There are a bunch of changes in the structure of the library. Most constants like `gtk.CONSTANT_NAME` have changed to something like `Gtk.SubLibrary.NAME`.
 
 But last thing is that the library has a bunch of changes in the API. Classes, methods, properties, arguments and return values have all changed. So expect the unexpected!
