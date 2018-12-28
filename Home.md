@@ -98,6 +98,7 @@ Upgrade BeautifulSoup dependency to version 4 [(#707)](https://github.com/thinkl
 * [CloneDigger](https://pypi.org/project/clonedigger/) - Clone Digger is the tool for finding software clones.
 * [pep8](https://pypi.org/project/pep8/) - pep8 is a tool to check your Python code against some of the style conventions in PEP 8.
 [flake8](https://pypi.org/project/flake8/)
+[snakefood](http://furius.ca/snakefood/)
 
 
 ## PEP8 Update
