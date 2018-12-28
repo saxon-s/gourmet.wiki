@@ -1,6 +1,6 @@
 ## Step 0: Create development environment
 1. Create development branch `code-clean-up`
-1. Tools used:
+1. Cleanup tools:
 * `pychecker`
 * `vulture`
 * `pyflakes`
