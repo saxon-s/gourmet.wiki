@@ -9,7 +9,9 @@
 * `importchecker`
 * `pep8radius`
 * `pygi-convert.sh`
-* `snakefood` - `pip install snakefood`
+* `snakefood`
+`pip install snakefood`
+`sfood gourmet/ | sfood-graph | dot -Tps | ps2pdf - | xargf acroread`
 
 ## Step 1: Cleanup Code
 1. Add a newline between the hashbang line `#!/usr/bin/env python` and the `import` statements to aid conversion scrips:
