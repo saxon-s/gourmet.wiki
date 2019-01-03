@@ -1,6 +1,6 @@
 Gourmet recipes have the following attributes:
 {| class="wikitable"
-!colspan="4"|Recipe Attributes
+!colspan="4"|RECIPE ATTRIBUTES
 |-
 | '''Column''' || '''Format''' || '''What it is''' || '''Notes'''
 |-
@@ -20,7 +20,9 @@ Gourmet recipes have the following attributes:
 |-
 | servings || float || The number of people the recipe is designed to serve || This may be replaced in the future with two columns for "yield" and "yield unit". If it is, all current columns would be converted (we'd simply set yield_unit to servings.
 |-
-|colspan="4"|FIELDS YOU PROBABLY SHOULDN'T MESS WITH
+!colspan="4"|FIELDS YOU PROBABLY SHOULDN'T MESS WITH
+|-
+| '''Column''' || '''Format''' || '''What it is''' || '''Notes'''
 |-
 | image || binary || An image of the recipe || basically, this is a jpeg file stored internally.
 |-
@@ -30,7 +32,9 @@ Gourmet recipes have the following attributes:
 |-
 | last_modified || int || a timestamp ||
 |-
-|colspan="4"|FIELDS YOU DEFINITELY SHOULDN'T MESS WITH
+!colspan="4"|FIELDS YOU DEFINITELY SHOULDN'T MESS WITH
+|-
+| '''Column''' || '''Format''' || '''What it is''' || '''Notes'''
 |-
 | id || int || &nbsp;  || The unique identifier for the recipe
 |-
@@ -40,7 +44,9 @@ Gourmet recipes have the following attributes:
 |-
 | last_modified ||  &nbsp; || &nbsp;  ||
 |-
-|colspan="4"|FIELDS DEFINED BUT NEVER USED
+!colspan="4"|FIELDS DEFINED BUT NEVER USED
+|-
+| '''Column''' || '''Format''' || '''What it is''' || '''Notes'''
 |-
 ||description||text|| &nbsp; ||Presumably I had originally thought we might want the interface to show an overall "description" of the recipe in addition to the instructions and the notes. Seems like a good idea, but not yet implemented.
 |}
