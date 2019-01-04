@@ -38,7 +38,7 @@ Authors=Thomas M. Hinkle <thomas_hinkle@sf.net></pre>
 '''_Name''' - the name of the plugin displayed under Setting -> Plugins,<br />
 '''_Comment''' - a brief description of the plugin shown under Setting -> Plugins,<br />
 '''_Category''' - the name of the tab where the plugin is located under Setting -> Plugins (i.e. Main, Tools, Importer/Exporter),<br />
-'''Authors''' - Author's name and contact information.<br />
+'''Authors''' - the plugin's author's name and contact information.<br />
 
 ===The module===
 
