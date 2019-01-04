@@ -25,21 +25,24 @@ Inevitably the best way to learn about plugins will be to find a plugin that doe
 ===The .gourmet-plugin file===
 Each plugin is described in a file that ends in a .gourmet-plugin suffix. Gourmet will search the default plugin directories for files with the .gourmet-plugin suffix to learn about plugins. The .gourmet-plugin file provides the info that will be provided to the user about the plugin and provides the name of the module that will be imported to initialize the plugin. Below are the contents of key_editor.gourmet-plugin (note -- actually we create a .in file with fields marked for translation which are then fed to intltool to generate the .gourmet-plugin file with proper translations).
 <pre>[Gourmet Plugin]
-Module = key_editor
-Version = 1.0
-API_Version = 1.0
-Name = Key Editor
-Comment = Assign and edit ingredient keys (unique identifiers for ingredients, used for consolidating items on shopping lists).
-Authors = Thomas M. Hinkle <thomas_hinkle@sf.net></pre>
-'''API_Version''' - The API_Version field is there as a precaution -- if the Gourmet plugin API develops in ways that aren't backward-compatible, we'll update that number and it will let us warn users about plugins that are no longer compatible. At present, we don't do anything with it.<br />
-'''Version''' - this is the version number for the plugin itself.<br />
-'''Comment''' - this is the sentence-or-two description the user sees of the plugin.<br />
-'''Name''' - this is the name of the plugin that the user sees<br />
-'''Module''' - this points us to our python code.
+Module=key_editor
+Version=1.0
+API_Version=1.0
+_Name=Key Editor
+_Comment=Assign and edit ingredient keys (unique identifiers for ingredients, used for consolidating items on shopping lists).
+_Category=Tools
+Authors=Thomas M. Hinkle <thomas_hinkle@sf.net></pre>
+'''Module''' - name of the python module to be imported,<br />
+'''Version''' - plugin version number,<br />
+'''API_Version''' - The API_Version field is there as a precaution -- if the Gourmet plugin API develops in ways that aren't backward-compatible, we'll update that number and it will let us warn users about plugins that are no longer compatible. At present, we don't do anything with it,<br />
+'''_Name''' - the name of the plugin displayed under Setting -> Plugins,<br />
+'''_Comment''' - a brief description of the plugin shown under Setting -> Plugins,<br />
+'''_Category''' - the name of the tab where the plugin is located under Setting -> Plugins (i.e. Main, Tools, Importer/Exporter),<br />
+'''Authors''' - Author's name and contact information.<br />
 
 ===The module===
 
-Gourmet will import the module named in the gourmet-plugin file (it should be in the same directory). The module needs to define one variable -- the plugins variable, which is a list of plugin classes that make up this plugin. As mentioned above, what the user experiences as a plugin may actually be more than one plugin. Let me give some examples.<br>
+Gourmet will import the module named in the .gourmet-plugin file (the module should be in the same directory). The module needs to define one variable -- the plugins variable, which is a list of plugin classes that make up this plugin. As mentioned above, what the user experiences as a plugin may actually be more than one plugin. Let me give some examples.<br>
 '''key_editor'''
 <pre>plugins = [KeyEditorPlugin]</pre>
 The key_editor module defines a plugins list with just one item -- KeyEditorPlugin. The KeyEditorPlugin class is a subclass of the ToolPlugin -- a plugin that is added to the Tools menu of the recipe card and recipe index views. In this case, the plugin simply provides a dialog that allows the user to edit ingredient keys en masse.
