@@ -34,6 +34,7 @@ _Comment=Email recipes from Gourmet
 _Category=Main
 Authors=Thomas M. Hinkle <thomas_hinkle@sf.net></pre>
 
+'''key_editor.gourmet-plugin.in'''
 <pre>[Gourmet Plugin]
 Module=key_editor
 Version=1.0
@@ -56,8 +57,15 @@ Gourmet will import the module named in the .gourmet-plugin file (the module sho
 '''email_plugin'''
 <pre>plugins = [emailer_plugin.EmailRecipePlugin]</pre>
 
-'''key_editor'''
-<pre>plugins = [KeyEditorPlugin]</pre>
+The email_plugin module defines a plugins list with just one item -- emailer_plugin. The emailer_plugin class is a subclass of the MainPlugin and UIPlugin -- 
+
+
+'''key_editor/__init__.py'''
+<pre>plugins = [keyEditorPlugin.KeyEditorPlugin,
+           recipeEditorPlugin.IngredientKeyEditorPlugin,
+           recipeEditorPlugin.KeyEditorIngredientControllerPlugin,
+           ]</pre>
+
 The key_editor module defines a plugins list with just one item -- KeyEditorPlugin. The KeyEditorPlugin class is a subclass of the ToolPlugin -- a plugin that is added to the Tools menu of the recipe card and recipe index views. In this case, the plugin simply provides a dialog that allows the user to edit ingredient keys en masse.
 
 '''nutritional information'''
