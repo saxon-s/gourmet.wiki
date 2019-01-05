@@ -23,7 +23,17 @@ Plugins that ship with Gourmet are all in the gourmet/plugins/ directory. If you
 Inevitably the best way to learn about plugins will be to find a plugin that does something similar to what you want to do, and read the code. However, it's also a good idea to read the below to get an overview of how it all works.
 
 ===The .gourmet-plugin file===
-Each plugin is described in a file that ends in a .gourmet-plugin suffix. Gourmet will search the default plugin directories for files with the .gourmet-plugin suffix to learn about plugins. The .gourmet-plugin file provides the info that will be provided to the user about the plugin and provides the name of the module that will be imported to initialize the plugin. Below are the contents of key_editor.gourmet-plugin (note -- actually we create a .in file with fields marked for translation which are then fed to intltool to generate the .gourmet-plugin file with proper translations).
+Each plugin is described in a file that ends in a .gourmet-plugin suffix. Gourmet will search the default plugin directories for files with the .gourmet-plugin suffix to learn about plugins. The .gourmet-plugin file provides the info that will be provided to the user about the plugin and provides the name of the module that will be imported to initialize the plugin. Below are the contents of key_editor.gourmet-plugin (note -- actually we create a .in file with fields marked for translation which are then fed to intltool to generate the .gourmet-plugin file with proper translations).<br />
+'''email.gourmet-plugin.in'''
+<pre>[Gourmet Plugin]
+Module=email_plugin
+Version=1.0
+API_Version=1.0
+_Name=Send to Email
+_Comment=Email recipes from Gourmet
+_Category=Main
+Authors=Thomas M. Hinkle <thomas_hinkle@sf.net></pre>
+
 <pre>[Gourmet Plugin]
 Module=key_editor
 Version=1.0
@@ -43,6 +53,9 @@ Authors=Thomas M. Hinkle <thomas_hinkle@sf.net></pre>
 ===The module===
 
 Gourmet will import the module named in the .gourmet-plugin file (the module should be in the same directory). The module needs to define one variable -- the plugins variable, which is a list of plugin classes that make up this plugin. As mentioned above, what the user experiences as a plugin may actually be more than one plugin. Let me give some examples.<br>
+'''email_plugin'''
+<pre>plugins = [emailer_plugin.EmailRecipePlugin]</pre>
+
 '''key_editor'''
 <pre>plugins = [KeyEditorPlugin]</pre>
 The key_editor module defines a plugins list with just one item -- KeyEditorPlugin. The KeyEditorPlugin class is a subclass of the ToolPlugin -- a plugin that is added to the Tools menu of the recipe card and recipe index views. In this case, the plugin simply provides a dialog that allows the user to edit ingredient keys en masse.
