@@ -26,7 +26,7 @@ Each commit message should consists of a header, a body and a footer:
 The header has a special format that includes a type and a subject:
 
 ```
-<type>: <subject> <(issue #)>
+<type>: <subject> <(issue#)>
 ```
 
 #### Type
@@ -43,7 +43,7 @@ _If applied, this commit will ..._
 
 The commit message is written in present tense. 
 
-#### Issue #
+#### Issue#
 
 #### Example Subject Lines
 
