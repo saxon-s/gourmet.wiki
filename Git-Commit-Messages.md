@@ -26,7 +26,7 @@ Each commit message should consists of a header, a body and a footer:
 The header has a special format that includes a type and a subject:
 
 ```
-<type>: <subject>
+<type>: <subject> <(issue id#)>
 ```
 
 #### Type
@@ -36,9 +36,20 @@ The commit type is one of the following four active verbs that describe the comm
 * Fix - functionality fixed e.g. issue, typo
 * Del - functionality deleted, e.g. feature, test, dependency
 
+#### Subject
 A properly formed Git commit subject line should always be able to complete the following sentence:
 
 _If applied, this commit will ..._
+
+#### Issue ID#
+
+#### Example Subject Lines
+
+* Add: 
+* Chg:
+* Del: removed deprecated methods in 
+* Fix: resolved (#123) 
+
 
 ### Body
 
