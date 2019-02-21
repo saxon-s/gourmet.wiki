@@ -41,6 +41,8 @@ A properly formed Git commit subject line should always be able to complete the 
 
 _If applied, this commit will ..._
 
+The commit message is written in present tense. 
+
 #### Issue ID#
 
 #### Example Subject Lines
@@ -66,17 +68,14 @@ The message body message should answer the following two questions:
 
 ### Footer
 
-The footer should provide information on the following: 
-* Side effects
-* Fixes issue #
-* BREAKING CHANGE
+The footer is optional and should provide the following information: 
+* What side effect does the commit have?
+* Which issue does the commit fix? (Include issue id#) 
+* Is this commit a Breaking Change
 
-
-A footer MAY be provided one blank line after the body (or after the description if body is missing). The footer SHOULD contain additional issue references about the code changes (such as the issues it fixes, e.g.,Fixes #13).
-Breaking changes MUST be indicated at the very beginning of the footer or body section of a commit. A breaking change MUST consist of the uppercase text BREAKING CHANGE, followed by a colon and a space.
-A description MUST be provided after the BREAKING CHANGE:, describing what has changed about the API, e.g., BREAKING CHANGE: environment variables now take precedence over config files.
-The footer MUST only contain BREAKING CHANGE, external links, issue references, and other meta-information.
-Types other than feat and fix MAY be used in your commit messages.
+#### Example
+Fixes issue #123
+BREAKING CHANGE: environment variables now take precedence over config files.
 
 ## Information to include in commit messages
 * Describe why a change is being made.
@@ -119,4 +118,6 @@ When we run git commit without the -m message flag, the editor will open with ou
 * [Angular vs React : text analysis of commit messages](https://medium.com/@sAbakumoff/angular-vs-react-text-analysis-of-commit-messages-1cda199f3bdb)
 * [Git Commit Good Practice](https://wiki.openstack.org/wiki/GitCommitMessages#Information_in_commit_messages)
 * [A Note About Git Commit Messages](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+* [How To Write Proper Git Commit Messages](https://medium.com/@steveamaza/how-to-write-a-proper-git-commit-message-e028865e5791)
+* [5 Useful Tips For A Better Commit Message](https://thoughtbot.com/blog/5-useful-tips-for-a-better-commit-message)
 * [gitchangelog](https://github.com/vaab/gitchangelog)
