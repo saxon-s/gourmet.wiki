@@ -10,10 +10,17 @@ Each commit message should consists of a header, a body and a footer:
 <BLANK LINE>
 <footer>
 ```
-
-* Start with an imperative present active verb: Add, Drop, Fix, Refactor, Optimize, etc.
-* Use up to 50 characters; this is the git official preference.
-* Finish without a sentence-ending period.
+## Rules of a great Git commit message
+1. Separate subject from body with a blank line
+1. Limit the subject line to 50 characters
+1. Capitalize the subject line
+1. Do not end the subject line with a period
+1. Use the imperative mood in the subject line
+1. Start subject line with a commit type 
+1. Wrap the body at 72 characters
+1. Use the body to explain what and why vs. how
+1. Separate the body and footer with a blank line 
+1. Use the Footer to include additional information about the change such as the issues it fixes, side effects, dependencies or breaking changes
 
 ### Header
 The header has a special format that includes a type and a subject:
@@ -22,11 +29,14 @@ The header has a special format that includes a type and a subject:
 <type>: <subject>
 ```
 
+If applied, this commit will <subject line>
+
 #### Type
-* Add - functionality added, e.g. feature, test, dependency
+The commit type is one of the following four active verbs that describe the commit:
+* Add - new functionality added, e.g. feature, test, dependency
 * Chg - a change that does not affect functionality, e.g. reformat, refactor, update, optimize
-* Fix - functionality e.g. issue, typo
-* Del | Cut - functionality removed, e.g. feature, test, dependency
+* Fix - functionality fixed e.g. issue, typo
+* Del - functionality deleted, e.g. feature, test, dependency
 
 ### Body
 
