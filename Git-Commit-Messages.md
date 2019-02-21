@@ -46,10 +46,9 @@ _If applied, this commit will ..._
 #### Example Subject Lines
 
 * Add: 
-* Chg:
-* Del: removed deprecated methods in 
-* Fix: resolved (#123) 
-
+* Chg: replace tabs with spaces
+* Del: remove deprecated methods in recipeManager
+* Fix: resolve Windows 10 import webpage issue (#915) 
 
 ### Body
 
