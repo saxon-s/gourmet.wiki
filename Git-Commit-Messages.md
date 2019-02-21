@@ -29,8 +29,6 @@ The header has a special format that includes a type and a subject:
 <type>: <subject>
 ```
 
-If applied, this commit will <subject line>
-
 #### Type
 The commit type is one of the following four active verbs that describe the commit:
 * Add - new functionality added, e.g. feature, test, dependency
@@ -38,16 +36,27 @@ The commit type is one of the following four active verbs that describe the comm
 * Fix - functionality fixed e.g. issue, typo
 * Del - functionality deleted, e.g. feature, test, dependency
 
+A properly formed Git commit subject line should always be able to complete the following sentence:
+
+_If applied, this commit will ..._
+
 ### Body
 
 Continue with a longer description a.k.a. message body:
 
 * Add a blank line after the summary line, then write as much as you want.
 * Use up to 72 characters per line for typical text for word wrap.
-* Use as many characters as needed for atypical text, such as URLs, terminal output, formatted messages, etc.
+* Use as many characters as needed for atypical text, such as URLs, terminal output, formatted messages, quoted text, etc.
 * Include any kind of notes, links, examples, etc. as you want.
 
+The message body message should answer the following two questions:
+
+* Why is this change necessary?
+* How does this change address the issue?
+
 ### Footer
+
+The footer should provide information on the following: 
 * Side effects
 * Fixes issue #
 * BREAKING CHANGE
@@ -58,3 +67,32 @@ Breaking changes MUST be indicated at the very beginning of the footer or body s
 A description MUST be provided after the BREAKING CHANGE:, describing what has changed about the API, e.g., BREAKING CHANGE: environment variables now take precedence over config files.
 The footer MUST only contain BREAKING CHANGE, external links, issue references, and other meta-information.
 Types other than feat and fix MAY be used in your commit messages.
+
+## Git Commit Template
+You can set up a commit message template by using the commit.template configuration value.
+
+To set it, configure Git to use a template file (for example, .gitmessage in your home directory), then create the template file with Vim:
+
+git config --global commit.template ~/.gitmessage
+vim ~/.gitmessage
+When we run git commit without the -m message flag, the editor will open with our helpful commit template ready to go. Here’s my commit message template:
+```
+# Header
+# If applied, this commit will...
+# [Add|Chg|Fix|Del]: [summary]
+
+# Body
+# Why is this change necessary? (Bug fix, feature, improvement?)
+*
+# How does the change address the issue? 
+*
+
+# Footer
+# What side effects does this change have?
+*
+```
+
+## References
+
+* [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+* [Git commit practices your future self will thank you for](https://vickylai.com/verbose/git-commit-practices-your-future-self-will-thank-you-for/)
