@@ -79,6 +79,17 @@ A description MUST be provided after the BREAKING CHANGE:, describing what has c
 The footer MUST only contain BREAKING CHANGE, external links, issue references, and other meta-information.
 Types other than feat and fix MAY be used in your commit messages.
 
+## Information to include in commit messages
+* Describe why a change is being made.
+* How does it address the issue?
+* What effects does the patch have?
+* Do not assume the reviewer understands what the original problem was.
+* Do not assume the code is self-evident/self-documenting.
+* Read the commit message to see if it hints at improved code structure.
+* The first commit line is the most important.
+* Describe any limitations of the current code.
+* Do not include patch set-specific comments
+
 ## Git Commit Template
 You can set up a commit message template by using the commit.template configuration value.
 
@@ -104,6 +115,9 @@ When we run git commit without the -m message flag, the editor will open with ou
 ```
 
 ## References
-
 * [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
 * [Git commit practices your future self will thank you for](https://vickylai.com/verbose/git-commit-practices-your-future-self-will-thank-you-for/)
+* [Angular vs React : text analysis of commit messages](https://medium.com/@sAbakumoff/angular-vs-react-text-analysis-of-commit-messages-1cda199f3bdb)
+* [Git Commit Good Practice](https://wiki.openstack.org/wiki/GitCommitMessages#Information_in_commit_messages)
+* [A Note About Git Commit Messages](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+* [gitchangelog](https://github.com/vaab/gitchangelog)
