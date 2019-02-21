@@ -26,7 +26,7 @@ Each commit message should consists of a header, a body and a footer:
 The header has a special format that includes a type and a subject:
 
 ```
-<type>: <subject> <(issue id#)>
+<type>: <subject> <(issue #)>
 ```
 
 #### Type
@@ -43,7 +43,7 @@ _If applied, this commit will ..._
 
 The commit message is written in present tense. 
 
-#### Issue ID#
+#### Issue #
 
 #### Example Subject Lines
 
@@ -98,7 +98,7 @@ vim ~/.gitmessage
 When we run git commit without the -m message flag, the editor will open with our helpful commit template ready to go. Here’s my commit message template:
 ```
 # Header
-# If applied, this commit will...
+# If applied, this commit will ...
 # [Add|Chg|Fix|Del]: [summary]
 
 # Body
