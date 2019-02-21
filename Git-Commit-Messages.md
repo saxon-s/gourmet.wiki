@@ -23,7 +23,7 @@ Each commit message should consists of a header, a body and a footer:
 1. Use the Footer to include additional information about the change such as the issues it fixes, side effects, dependencies or breaking changes
 
 ### Header
-The header has a special format that includes a type and a subject:
+The header has a special format that includes a type, a subject and an optional issue number:
 
 ```
 <type>: <subject> <(issue#)>
