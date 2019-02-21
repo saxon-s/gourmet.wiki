@@ -1,6 +1,6 @@
 # Git Commit Messages
 
-## Git Commit Message Format
+## Format
 Each commit message should consists of a header, a body and a footer:
 
 ```
