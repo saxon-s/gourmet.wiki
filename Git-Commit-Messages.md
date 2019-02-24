@@ -94,8 +94,6 @@ You can set up a commit message template by using the commit.template configurat
 To set it, configure Git to use a template file (for example, .gitmessage in your home directory), then create the template file with Vim:
 ```
 $ git config --global commit.template ~/.gitmessage
-```
-```
 $ vim ~/.gitmessage
 ```
 When we run git commit without the -m message flag, the editor will open with our helpful commit template ready to go. Here’s my commit message template:
