@@ -12,11 +12,12 @@ Each commit message should consists of a header, a body and a footer:
 ```
 ## Rules of a great Git commit message
 1. Separate subject from body with a blank line
-1. Limit the subject line to 50 characters
-1. Capitalize the subject line
+1. Try to keep subject line under 50 characters
+1. Use the imperative mood and present tense in the subject
+1. Start subject line with a commit type followed by a colon
+1. If the commit refers to an issue, add the issue number in parenthesis (#id) to end of the subject line
 1. Do not end the subject line with a period
-1. Use the imperative mood in the subject line
-1. Start subject line with a commit type 
+1. Capitalize the subject and each paragraph
 1. Wrap the body at 72 characters
 1. Use the body to explain what and why vs. how
 1. Separate the body and footer with a blank line 
@@ -26,7 +27,7 @@ Each commit message should consists of a header, a body and a footer:
 The header has a special format that includes a type, a subject and an optional issue number:
 
 ```
-<type>: <subject> <(issue#)>
+<type>: <subject> <(#id)>
 ```
 
 #### Type
@@ -100,7 +101,7 @@ When we run git commit without the -m message flag, the editor will open with ou
 ```
 # Header
 # If applied, this commit will ...
-# [Add|Chg|Fix|Del]: [summary]
+# [Add|Chg|Fix|Del]: [summary] (#id)
 
 # Body
 # Why is this change necessary? (Bug fix, feature, improvement?)
@@ -114,6 +115,25 @@ When we run git commit without the -m message flag, the editor will open with ou
 # Is this commit a Breaking Change?
 * References and side effects:
   *
+
+# Rules for a great git commit message style:
+# -------------------------------------------
+#  1. Separate subject from body with a blank line.
+#  2. Try to keep subject line under 50 characters.
+#  3. Capitalize the subject.
+#  4. Use the imperative mood and present tense in the subject.
+#  5. Start subject line with a commit type followed by a colon 
+#  5. If the commit refers to an issue, add the issue number in 
+#     parenthesis (#id) to end of the subject line.
+#  6. Do not end the subject line with a period.
+#  7. Capitalize the subject and each paragraph.
+#  8. Wrap the body at 72 characters.
+#  9. Use the body to explain what and why vs. how.
+# 10. Separate the body and footer with a blank line 
+# 11. Use the Footer to include additional information about the 
+#     change such as the issues it fixes, side effects, dependencies or 
+#     Breaking Changes
+
 ```
 
 ## References
