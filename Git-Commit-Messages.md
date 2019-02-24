@@ -69,8 +69,8 @@ The message body message should answer the following two questions:
 ### Footer
 
 The footer is optional and should provide the following information: 
+* Which issue does the commit fix? (Include issue #) 
 * What side effect does the commit have?
-* Which issue does the commit fix? (Include issue id#) 
 * Is this commit a Breaking Change
 
 #### Example
