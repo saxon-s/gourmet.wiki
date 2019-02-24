@@ -108,8 +108,11 @@ When we run git commit without the -m message flag, the editor will open with ou
 *
 
 # Footer
+# Which issue does the commit fix? (Include issue #)
 # What side effects does this change have?
-*
+# Is this commit a Breaking Change?
+* References and side effects:
+  *
 ```
 
 ## References
