@@ -73,11 +73,11 @@ The footer is optional and should provide the following information:
 * Which issue does the commit fix? (Include issue #) 
 * What side effect does the commit have?
 * Is this commit a Breaking Change
-* Mention the issue the commit is supposed to fix on the last line (like so: "Fixes #123."). In that way, the corresponding issue will get closed automatically when merging the commit.
+* Mention the issue the commit fixes on the last line (i.e. "Fixes #123"). In that way, the corresponding issue will get closed automatically when merging the commit.
 
 #### Example
-Fixes issue #123
 BREAKING CHANGE: environment variables now take precedence over config files.
+Fixes #123
 
 ## Information to include in commit messages
 * Describe why a change is being made.
@@ -113,7 +113,7 @@ When we run git commit without the -m message flag, the editor will open with ou
 # Footer
 # What side effects does this change have?
 # Is this commit a Breaking Change?
-# Which issue does the commit fix? (like so: "Fixes #123.")
+# Which issue does the commit fix? (i.e. "Fixes #123")
 * References and side effects:
   *
 
