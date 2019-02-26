@@ -73,6 +73,7 @@ The footer is optional and should provide the following information:
 * Which issue does the commit fix? (Include issue #) 
 * What side effect does the commit have?
 * Is this commit a Breaking Change
+* Mention the issue the commit is supposed to fix on the last line (like so: "Fixes #123."). In that way, the corresponding issue will get closed automatically when merging the commit.
 
 #### Example
 Fixes issue #123
@@ -110,9 +111,9 @@ When we run git commit without the -m message flag, the editor will open with ou
 *
 
 # Footer
-# Which issue does the commit fix? (Include issue #)
 # What side effects does this change have?
 # Is this commit a Breaking Change?
+# Which issue does the commit fix? (like so: "Fixes #123.")
 * References and side effects:
   *
 
@@ -131,8 +132,11 @@ When we run git commit without the -m message flag, the editor will open with ou
 #  9. Use the body to explain what and why vs. how.
 # 10. Separate the body and footer with a blank line 
 # 11. Use the Footer to include additional information about the 
-#     change such as the issues it fixes, side effects, dependencies or 
-#     Breaking Changes
+#     change, such as:
+#     side effects, 
+#     dependencies,
+#     Breaking Change,
+#     the issue the commit fixes.
 
 ```
 
