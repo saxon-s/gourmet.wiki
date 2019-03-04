@@ -14,7 +14,7 @@
   * Execute Snakefood: `sfood gourmet/ | sfood-graph | dot -Tps | ps2pdf - | xargf acroread`
 * [Coverage](https://coverage.readthedocs.io/en/v4.5.x/)
   * Install coverage: `$ pip install coverage`
-  * Execute coverage: `$ coverage run my_program.py arg1 arg2`
+  * Execute coverage: `$ coverage run bin/gourmet arg1`
   * View coverage report: `$ coverage report -m`
   * View html coverage report: `$ coverage html`
 
