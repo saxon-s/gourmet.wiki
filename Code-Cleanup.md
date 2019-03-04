@@ -10,20 +10,13 @@
 * `pep8radius`
 * `pygi-convert.sh`
 * [Snakefood](http://furius.ca/snakefood/)
-  * Install Snakefood
-    * `pip install snakefood`
-  * Execute Snakefood
-    * `sfood gourmet/ | sfood-graph | dot -Tps | ps2pdf - | xargf acroread`
+  * Install Snakefood: `pip install snakefood`
+  * Execute Snakefood: `sfood gourmet/ | sfood-graph | dot -Tps | ps2pdf - | xargf acroread`
 * [Coverage](https://coverage.readthedocs.io/en/v4.5.x/)
-  * Install coverage:
-    * `$ pip install coverage`
-  * Execute coverage:
-    * `$ coverage run my_program.py arg1 arg2`
-  * View coverage reprot
-    * `$ coverage report -m`
-  * View html coverage report
-    * `$ coverage html`
-
+  * Install coverage: `$ pip install coverage`
+  * Execute coverage: `$ coverage run my_program.py arg1 arg2`
+  * View coverage report: `$ coverage report -m`
+  * View html coverage report: `$ coverage html`
 
 ## Step 1: Cleanup Code
 1. Add a newline between the hashbang line `#!/usr/bin/env python` and the `import` statements to aid conversion scrips:
