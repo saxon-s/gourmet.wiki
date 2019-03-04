@@ -9,9 +9,11 @@
 * `importchecker`
 * `pep8radius`
 * `pygi-convert.sh`
-* `snakefood`
-`pip install snakefood`
-`sfood gourmet/ | sfood-graph | dot -Tps | ps2pdf - | xargf acroread`
+* [Snakefood](http://furius.ca/snakefood/)
+  * Install Snakefood
+    * `pip install snakefood`
+  * Execute Snakefood
+    * `sfood gourmet/ | sfood-graph | dot -Tps | ps2pdf - | xargf acroread`
 * [Coverage](https://coverage.readthedocs.io/en/v4.5.x/)
   * Install coverage:
     * `$ pip install coverage`
