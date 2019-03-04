@@ -17,6 +17,7 @@
   * Execute coverage: `$ coverage run bin/gourmet arg1`
   * View coverage report: `$ coverage report -m`
   * View html coverage report: `$ coverage html`
+    * visit `<project directory>/htmlcov/index.html` in your browser
 
 ## Step 1: Cleanup Code
 1. Add a newline between the hashbang line `#!/usr/bin/env python` and the `import` statements to aid conversion scrips:
