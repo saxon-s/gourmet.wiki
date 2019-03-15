@@ -84,10 +84,11 @@ The basics are as follows:<br>
 The plugin class is instantiated when the plugin is first activated.<br>
 For each pluggable the plugin plugs into, the activate() method is called with the pluggable as its argument -- this allows the plugin to access the pluggable and do things to it. This is called once per pluggable instance either when the plugin is activated by the user or when the pluggable is instantiated (if the pluggable is already turned on).
 
+====my_plugin.py====
 <pre>
-from gourmet.plugin import BaseClass
+from gourmet.plugin import BaseClassPlugin
 
-class MyPlugin(BaseClass)
+class MyPlugin(BaseClassPlugin)
 
     def activate(self, pluggable):
         # Activate plugin
