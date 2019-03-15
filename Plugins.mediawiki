@@ -60,7 +60,7 @@ Gourmet will import the module named in the .gourmet-plugin file (the module sho
 The email_plugin module defines a plugins list with just one item -- emailer_plugin. The emailer_plugin class is a subclass of the MainPlugin and UIPlugin -- 
 
 
-'''key_editor/__init__.py'''
+'''key_editor'''
 <pre>plugins = [keyEditorPlugin.KeyEditorPlugin,
            recipeEditorPlugin.IngredientKeyEditorPlugin,
            recipeEditorPlugin.KeyEditorIngredientControllerPlugin,
@@ -68,13 +68,14 @@ The email_plugin module defines a plugins list with just one item -- emailer_plu
 
 The key_editor module defines a plugins list with just one item -- KeyEditorPlugin. The KeyEditorPlugin class is a subclass of the ToolPlugin -- a plugin that is added to the Tools menu of the recipe card and recipe index views. In this case, the plugin simply provides a dialog that allows the user to edit ingredient keys en masse.
 
-'''nutritional information'''
-<pre>plugins = [
-    data_plugin.NutritionDataPlugin,
-    main_plugin.NutritionMainPlugin,
-    reccard_plugin.NutritionDisplayPlugin,
-    export_plugin.NutritionBaseExporterPlugin
-    ]</pre>
+'''nutritional_information'''
+<pre>plugins = [data_plugin.NutritionDataPlugin,
+           main_plugin.NutritionMainPlugin,
+           reccard_plugin.NutritionDisplayPlugin,
+           export_plugin.NutritionBaseExporterPlugin,
+           shopping_plugin.ShoppingNutritionalInfoPlugin,
+           nutPrefsPlugin.NutritionPrefs,
+           ]</pre>
 Adding nutritional information to Gourmet is a much more complicated matter. The data_plugin adds tables to the Gourmet database to handle nutritional information. The recipe card plugin adds nutritional information to the recipe card display. The export plugin writes nutritional information into all exports (so that nutritional information shows up in printouts, pdfs, etc), and so on.
 
 ===The plugin classes===
