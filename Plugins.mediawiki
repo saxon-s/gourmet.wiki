@@ -84,6 +84,15 @@ The basics are as follows:<br>
 The plugin class is instantiated when the plugin is first activated.<br>
 For each pluggable the plugin plugs into, the activate() method is called with the pluggable as its argument -- this allows the plugin to access the pluggable and do things to it. This is called once per pluggable instance either when the plugin is activated by the user or when the pluggable is instantiated (if the pluggable is already turned on).
 
+<pre>
+from gourmet.plugin import BaseClass
+
+class MyPlugin(BaseClass)
+
+    def activate(self, pluggable):
+        # Activate plugin
+</pre>
+
 Different plugin base classes provide convenience methods to make simple plugins easier to do. For example, for a number of classes you can use UIManager's convenience to add menu items and actions simply by creating the write XML string with the menu description and creating an ActionManager with the actions described.
 
 ===Example plugins===
@@ -98,7 +107,7 @@ If you are looking for examples, here are some pointers:
 
 # A simple plugin that provides a "tool" -- see "unit_converter" plugin.
 # A plugin that modifies every textbox in a recipe card -- see "spellcheck" plugin
-# <s>A plugin that provides print support - see "pdf_export" plugin</s>
-# A plugin that adds a tab to the main interface - see "browse_recipes" plugin
+# A plugin that provides print support -- see "import_export/pdf_plugin" plugin
+# A plugin that adds a tab to the main interface -- see "browse_recipes" plugin
 # A complex plugin that modifies nearly everything -- see "nutritional_information" plugin.
 
