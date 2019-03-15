@@ -96,8 +96,9 @@ Plugin base classes allow plugin writers to access virtually every aspect of the
 
 If you are looking for examples, here are some pointers:
 
-# A simple plugin that provides a "tool" -- see "Unit Converter" plugin.
-# A plugin that modifies every textbox in a recipe card -- see "Spellcheck" plugin
-# A plugin that provides print support - see pdf_export plugin
-# A plugin that adds a tab to the main interface - see recipe browser plugin
-# A complex plugin that modifies nearly everything -- see nutritional information plugin.
+# A simple plugin that provides a "tool" -- see "unit_converter" plugin.
+# A plugin that modifies every textbox in a recipe card -- see "spellcheck" plugin
+# <s>A plugin that provides print support - see "pdf_export" plugin</s>
+# A plugin that adds a tab to the main interface - see "browse_recipes" plugin
+# A complex plugin that modifies nearly everything -- see "nutritional_information" plugin.
+
