@@ -9,7 +9,7 @@
 * `importchecker`
 * `pep8radius`
 * `pygi-convert.sh`
-* [Snakefood](http://furius.ca/snakefood/)
+* [Snakefood](http://furius.ca/snakefood/) Generate dependency graphs from Python code.
   * Install Snakefood: `pip install snakefood`
   * Execute Snakefood: `sfood gourmet/ | sfood-graph | dot -Tps | ps2pdf - | xargf acroread`
 * [Coverage](https://coverage.readthedocs.io/en/v4.5.x/)
