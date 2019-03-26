@@ -9,7 +9,7 @@
 * `importchecker`
 * `pep8radius`
 * `pygi-convert.sh`
-* [Snakefood](http://furius.ca/snakefood/) Generate dependency graphs from Python code.
+* [Snakefood](http://furius.ca/snakefood/) - Generate dependency graphs from Python code.
   * Install Snakefood: `pip install snakefood`
   * Execute Snakefood: `sfood gourmet/ | sfood-graph | dot -Tps | ps2pdf - | xargf acroread`
 * [Coverage](https://coverage.readthedocs.io/en/v4.5.x/)
@@ -18,6 +18,9 @@
   * View coverage report: `$ coverage report -m`
   * View html coverage report: `$ coverage html`
     * visit `<project directory>/htmlcov/index.html` in your browser
+* [Trace](https://docs.python.org/2/library/trace.html) - The trace module allows you to trace program execution, generate annotated statement coverage listings, print caller/callee relationships and list functions executed during a program run. It can be used in another program or from the command line.
+  * `python -m trace --count -C cover/ bin/gourmet <arg>`
+
 
 ## Step 1: Cleanup Code
 1. Add a newline between the hashbang line `#!/usr/bin/env python` and the `import` statements to aid conversion scrips:
