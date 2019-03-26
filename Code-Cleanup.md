@@ -19,7 +19,7 @@
   * View html coverage report: `$ coverage html`
     * visit `<project directory>/htmlcov/index.html` in your browser
 * [Trace](https://docs.python.org/2/library/trace.html) - The trace module allows you to trace program execution, generate annotated statement coverage listings, print caller/callee relationships and list functions executed during a program run. It can be used in another program or from the command line.
-  * `python -m trace --count -C cover/ bin/gourmet <arg>`
+  * `python -m trace --count -C trace/ bin/gourmet <arg>`
 
 
 ## Step 1: Cleanup Code
