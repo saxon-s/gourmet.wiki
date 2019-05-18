@@ -5,7 +5,7 @@ If you would like to contribute, the Gourment project is following the establish
 1. Add a [Git remote](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#remote) path for Gourmet repo to the local repo
 1. Pick an [issue](https://github.com/saxon-s/gourmet/issues) or topic to work on
 1. Post a comment to the issue expressing your intent and to make sure nobody else is already working on it
-1. Create a new local [topic branch](https://github.com/saxon-s/gourmet/wiki/topic-branch) in which to make code changes
+1. [Create](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#branch) a new local [topic branch](https://github.com/saxon-s/gourmet/wiki/topic-branch) in which to make code changes
 1. Make your changes on the topic branch
 1. [Commit](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#commit) the changes to the topic branch
 1. [Push](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#push) the topic branch to your forked repo
