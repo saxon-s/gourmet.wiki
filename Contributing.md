@@ -8,9 +8,9 @@ If you would like to contribute, the Gourment project is following the establish
 1. Create a new local [topic branch](https://github.com/saxon-s/gourmet/wiki/topic-branch) in which to make code changes
 1. Make your changes on the topic branch
 1. [Commit](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#commit) the changes to the topic branch
-1. [Push](https://github.com/saxon-s/gourmet/wiki/push) the topic branch to your forked repo
-1. Open a [pull request](https://github.com/saxon-s/gourmet/wiki/pull-request) from the new topic branch on your forked repo to the Gourmet repo
-1. [Clean-up](https://github.com/saxon-s/gourmet/wiki/clean-up) after your pull request is merged into Gourmet repo
+1. [Push](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#push) the topic branch to your forked repo
+1. Open a [pull request](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#pull-request) from the new topic branch on your forked repo to the Gourmet repo
+1. [Clean-up](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#clean-up) after your pull request is merged into Gourmet repo
 
 
 You are also welcome to join our [Gourmet team on Launchpad](https://launchpad.net/~gourmet) and particularly to subscribe to our mailing list there. 
