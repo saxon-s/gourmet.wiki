@@ -25,8 +25,8 @@ Our introductory material to the source code is currently rather sparse, but you
 To get started, why not check out our [list of bugs tagged 'easy'](https://github.com/thinkle/gourmet/issues?labels=easy&page=1&state=open)?
 
 Currently, our most pressing issues are:
-* [Windows Printing](https://github.com/thinkle/gourmet/issues/708).
 * [Ubuntu Printing](https://github.com/thinkle/gourmet/issues/909).
+* [Windows Printing](https://github.com/thinkle/gourmet/issues/708).
 * [Release a mac version](https://github.com/thinkle/gourmet/issues/704).
 * Code cleanup.
  * This includes using [SQLAlchemy's ORM](https://github.com/thinkle/gourmet/issues/712), which is an ongoing effort in the `develop` branch, and scheduled for release with version 0.18.0.
