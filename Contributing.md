@@ -16,9 +16,9 @@ You are also welcome to join our [Gourmet team on Launchpad](https://launchpad.n
 
 We kindly ask you to stick to a *one issue = one commit = one pull request* policy whenever possible.
  
-The subject line of a Git commit message and pull request description should be written in the present tense, imperative mood and should be expressive and specific of what the fix is. Refer to [How to write a Git commit message](https://chris.beams.io/posts/git-commit/) on the importance of good commit messages.
+The subject line of a Git commit message and pull request should be written in the present tense, imperative mood and should be expressive and specific of what the fix is. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/).
 
-An issue can be [automatically closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your pull request description or Git commit message. Once the branch is merged into the default branch, the issue will automatically be closed.
+An issue can be [automatically closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message pull request description. Once the branch is merged into the default branch, the issue will automatically be closed.
 
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) wiki article and [CODING.md](CODING.md) file for starters.
 
