@@ -1,6 +1,6 @@
 # Fork-and-Branch Workflow
 
-### <a name="clone"></a>Forking a Repository
+### <a name="fork"></a>Forking a Repository
 
 
 ### <a name="clone"></a>Making a Local Clone
