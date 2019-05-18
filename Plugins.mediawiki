@@ -23,7 +23,27 @@ Plugins that ship with Gourmet are all in the gourmet/plugins/ directory. If you
 Inevitably the best way to learn about plugins will be to find a plugin that does something similar to what you want to do, and read the code. However, it's also a good idea to read the below to get an overview of how it all works.
 
 ===The .gourmet-plugin file===
-Each plugin is described in a file that ends in a .gourmet-plugin suffix. Gourmet will search the default plugin directories for files with the .gourmet-plugin suffix to learn about plugins. The .gourmet-plugin file provides the info that will be provided to the user about the plugin and provides the name of the module that will be imported to initialize the plugin. Below are the contents of key_editor.gourmet-plugin (note -- actually we create a .in file with fields marked for translation which are then fed to intltool to generate the .gourmet-plugin file with proper translations).<br />
+Each plugin is described in a file that ends in a .gourmet-plugin suffix. Gourmet will search the default plugin directories for files with the .gourmet-plugin suffix to learn about plugins. The .gourmet-plugin file provides the info that will be provided to the user about the plugin and provides the name of the module that will be imported to initialize the plugin. Below are the contents of '''key_editor.gourmet-plugin'''
+<pre>
+[Gourmet Plugin]
+Module=key_editor
+Version=1.0
+API_Version=1.0
+Name=Key Editor
+Comment=Assign and edit ingredient keys (unique identifiers for ingredients, used for consolidating items on shopping lists).
+Category=Tools
+Authors=Thomas M. Hinkle <thomas_hinkle@sf.net>
+</pre>
+
+'''Module''' - The name of the python module to be imported,<br />
+'''Version''' - The plugin version number,<br />
+'''API_Version''' - The API_Version field is there as a precaution -- if the Gourmet plugin API develops in ways that aren't backward-compatible, we'll update that number and it will let us warn users about plugins that are no longer compatible. At present, we don't do anything with it,<br />
+'''Name''' - The name of the plugin displayed under Setting -> Plugins,<br />
+'''Comment''' - A brief description of the plugin shown under Setting -> Plugins,<br />
+'''Category''' - The name of the tab where the plugin is located under Setting -> Plugins (i.e. Main, Tools, Importer/Exporter),<br />
+'''Authors''' - The plugin's author's name and contact information.<br />
+
+Note -- actually we create a .in file and fields marked with a proceeding "_" are for translation which are then fed to intltool to generate the .gourmet-plugin file with proper translations).<br />
 '''email.gourmet-plugin.in'''
 <pre>[Gourmet Plugin]
 Module=email_plugin
@@ -34,22 +54,6 @@ _Comment=Email recipes from Gourmet
 _Category=Main
 Authors=Thomas M. Hinkle <thomas_hinkle@sf.net></pre>
 
-'''key_editor.gourmet-plugin.in'''
-<pre>[Gourmet Plugin]
-Module=key_editor
-Version=1.0
-API_Version=1.0
-_Name=Key Editor
-_Comment=Assign and edit ingredient keys (unique identifiers for ingredients, used for consolidating items on shopping lists).
-_Category=Tools
-Authors=Thomas M. Hinkle <thomas_hinkle@sf.net></pre>
-'''Module''' - The name of the python module to be imported,<br />
-'''Version''' - The plugin version number,<br />
-'''API_Version''' - The API_Version field is there as a precaution -- if the Gourmet plugin API develops in ways that aren't backward-compatible, we'll update that number and it will let us warn users about plugins that are no longer compatible. At present, we don't do anything with it,<br />
-'''_Name''' - The name of the plugin displayed under Setting -> Plugins,<br />
-'''_Comment''' - A brief description of the plugin shown under Setting -> Plugins,<br />
-'''_Category''' - The name of the tab where the plugin is located under Setting -> Plugins (i.e. Main, Tools, Importer/Exporter),<br />
-'''Authors''' - The plugin's author's name and contact information.<br />
 
 ===The module===
 
