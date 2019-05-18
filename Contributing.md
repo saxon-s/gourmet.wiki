@@ -3,8 +3,6 @@ If you would like to contribute, the Gourment project is following the establish
 1. [Fork](https://github.com/saxon-s/gourmet/fork) the Gourmet GitHub repository
 1. [Clone](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#clone) the forked repo to your local system
 1. Add a [Git remote](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#remote) path for Gourmet repo to the local repo
-1. Pick an [issue](https://github.com/saxon-s/gourmet/issues) or topic to work on
-1. Post a comment to the issue expressing your intent and to make sure nobody else is already working on it
 1. [Create](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#branch) a new local [topic branch](https://github.com/saxon-s/gourmet/wiki/topic-branch) in which to make code changes
 1. Make your changes and [stage](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#stage) your changes on the topic branch
 1. [Commit](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#commit) the changes to the topic branch
@@ -12,13 +10,15 @@ If you would like to contribute, the Gourment project is following the establish
 1. Open a [pull request](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#pull-request) from the new topic branch on your forked repo to the Gourmet repo
 1. [Clean-up](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#clean-up) after your pull request is merged into Gourmet repo
 
-You are also welcome to join our [Gourmet team on Launchpad](https://launchpad.net/~gourmet) and particularly to subscribe to our mailing list there. 
+You are also welcome to join our [Gourmet team on Launchpad](https://launchpad.net/~gourmet) and particularly to subscribe to our mailing list there.
+
+Review the reported Gourmet [issues](https://github.com/saxon-s/gourmet/issues) on Github. Pick an issue or topic to work on. Post a comment on the issue expressing your intent to work on the issue and to make sure that nobody else is already working on it.
 
 We kindly ask you to stick to a *one issue = one commit = one pull request* policy whenever possible.
  
-The subject line of a Git commit message and pull request should be written in the present tense, imperative mood and should be expressive and specific of what the fix is. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/).
+When you are ready to commit, the subject line of a Git commit message and pull request should be written in the present tense, imperative mood and should be expressive and specific of what the fix is. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/).
 
-An issue can be [automatically closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message pull request description. Once the branch is merged into the default branch, the issue will automatically be closed.
+Issues can [automatically closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message pull request description. Once the branch is merged into the default branch, the issue will automatically be closed.
 
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) wiki article and [CODING.md](CODING.md) file for starters.
 
