@@ -12,12 +12,14 @@ If you would like to contribute, the Gourment project is following the establish
 1. Open a [pull request](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#pull-request) from the new topic branch on your forked repo to the Gourmet repo
 1. [Clean-up](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#clean-up) after your pull request is merged into Gourmet repo
 
-
 You are also welcome to join our [Gourmet team on Launchpad](https://launchpad.net/~gourmet) and particularly to subscribe to our mailing list there. 
 
 We kindly ask you to stick to a *one issue = one commit = one pull request* policy whenever possible.
  
-with an expressive commit message mentioning the issue it's supposed to fix on the last line (like so: "Fixes #123."). (That way, the corresponding issue gets closed automatically when merging the commit.)
+A Git [commit message](https://chris.beams.io/posts/git-commit/) and pull request message should be written in the present tense, imperative mood and should be expressive of the resolution. The issue can be [automatically closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your pull request description or Git commit message. Once the branch is merged into the default branch, the issue will automatically be closed.
+
+
+(e.g. "Fixes #123."). (In that way, the corresponding issue gets closed automatically when merging the commit.)
 
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) wiki article and [CODING.md](CODING.md) file for starters.
 
