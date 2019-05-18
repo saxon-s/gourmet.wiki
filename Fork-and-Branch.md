@@ -9,7 +9,10 @@
 ### <a name="remote"></a>Adding a Remote Repository
 
 
-### <a name="banch"></a>Creating a Topic Branch
+### <a name="branch"></a>Creating a Topic Branch
+
+
+### <a name="stage"></a>Staging your changes
 
 
 ### <a name="commit"></a>Committing Changes 
