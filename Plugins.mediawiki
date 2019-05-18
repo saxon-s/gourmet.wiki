@@ -57,18 +57,6 @@ _Category=Tools
 Authors=Thomas M. Hinkle <thomas_hinkle@sf.net>
 </pre>
 
-<pre>
-[Gourmet Plugin]
-Module=email_plugin
-Version=1.0
-API_Version=1.0
-_Name=Send to Email
-_Comment=Email recipes from Gourmet
-_Category=Main
-Authors=Thomas M. Hinkle <thomas_hinkle@sf.net>
-</pre>
-
-
 ===The module===
 
 Gourmet will import the module named in the .gourmet-plugin file (the module should be in the same directory). The module needs to define one variable -- the plugins variable, which is a list of plugin classes that make up this plugin. As mentioned above, what the user experiences as a plugin may actually be more than one plugin. Let me give some examples.<br>
