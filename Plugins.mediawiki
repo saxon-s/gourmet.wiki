@@ -44,7 +44,7 @@ Authors=Thomas M. Hinkle <thomas_hinkle@sf.net>
 '''Category''' - The name of the tab where the plugin is located under Setting -> Plugins (i.e. Main, Tools, Importer/Exporter),<br />
 '''Authors''' - The plugin's author's name and contact information.<br />
 
-'''Note:''' Actually we need to create a .gourmet-plugin.in file and mark fields that are are for translation with a proceeding "_". The .gourmet-plugin.in files are then fed to intltool to generate the .gourmet-plugin file with proper translations.<br />
+'''Note:''' Actually we need to create a .gourmet-plugin.in file and mark fields that are for translation with a proceeding "_". The .gourmet-plugin.in files are then fed to intltool to generate the .gourmet-plugin file with proper translations.<br />
 Below are the contents of '''email.gourmet-plugin.in'''
 <pre>
 [Gourmet Plugin]
