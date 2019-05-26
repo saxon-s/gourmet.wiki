@@ -10,11 +10,17 @@ If you would like to contribute, the Gourment project is following the establish
 1. Open a [pull request](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#pull-request) from the new topic branch on your forked repo to the Gourmet repo
 1. [Clean-up](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#clean-up) after your pull request is merged into Gourmet repo
 
-You are also welcome to join our [Gourmet Recipe Manager team on Launchpad](https://launchpad.net/~gourmet) and particularly to subscribe to our mailing list there.
+You are also welcome to join our [Gourmet Recipe Manager team](https://launchpad.net/~gourmet) on Launchpad and in particular to subscribe to our mailing list there.
 
-Review the reported Gourmet [issues](https://github.com/saxon-s/gourmet/issues) on Github. Pick an issue or topic to work on. Post a comment on the issue expressing your intent to work on the issue and to make sure that nobody else is already working on it.
+It’s usually best to start by fixing a bug that is either annoying you or you’ve found on the Gourmet project’s issue tracker. Review the reported Gourmet [issues](https://github.com/saxon-s/gourmet/issues) on Github. Pick an issue or topic to work on. Post a comment on the issue expressing your intent to work on the issue and to make sure that nobody else is already working on it.
+
+If you’re looking for a place to start, some Gourmet issues are labelled with "help wanted" or “good fist issue” to indicate that these issues can be addressed by someone new to the project.
+
+Now that you have picked an issue, reproduce it on your version. Once you have reproduced it, read the code to work out where the problem is. Once you’ve found the code problem, you can move on to fixing it.
 
 We kindly ask you to stick to a *one issue = one commit = one pull request* policy whenever possible.
+
+Ensure that you only fix the thing you’re working on. Do not be tempted to fix some other things that you see along the way, including formatting issues, as your PR will probably be rejected.
  
 When you are ready to commit, the subject line of a Git commit message and pull request should be written in the present tense, imperative mood and should be expressive and specific of what the fix is. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/).
 
