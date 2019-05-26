@@ -23,16 +23,17 @@ It’s usually best to start by fixing a bug that is either annoying you or you�
 
 If you’re looking for a place to start, why not check out our list of issues tagged as ['easy'](https://github.com/thinkle/gourmet/issues?labels=easy&page=1&state=open)? These indicate that the issue can be addressed by someone new to the project.
 
-Now that you have picked an issue, reproduce the issue on your system. Once you have reproduced it, take the time to understand the code and the cause of the problem. Once you’ve found the code problem, you can move on to fixing it.
+Now that you have picked an issue, reproduce the issue on your system. Take the time to understand the code and the cause of the problem. Fix the issue so that it will work for all cases and not specific to the issue you are experiencing. Test the issue for all cases and if possible update the test cases.
 
 We kindly ask you to stick to a ***one issue = one commit = one pull request*** policy whenever possible.
 
 Ensure that you only fix the thing you’re working on. Do not be tempted to fix some other things that you see along the way, including formatting issues, as your PR may be rejected.
 
 ### Ready to Commit
-When you are ready to commit, the subject line of a Git commit message and pull request should be written in the present tense, imperative mood and should be expressive and specific of what the fix is. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/).
-
-Issues can [automatically be closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message pull request description. Once the branch is merged into the default branch, the issue will automatically be closed.
+When you are ready to commit:
+1. Update the issue with the fix and provide test evidence  
+1. Write a commit message that is expressive and specific of what the fix is. The subject line of a Git commit message and pull request should be written in the present tense, imperative mood. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/) and How to create a [Git Commit Template](https://github.com/thinkle/gourmet/wiki/git-commit-template).
+1. Add the issue number at the end of the commit message. Issues can [automatically be closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message pull request description. Once the branch is merged into the default branch, the issue will automatically be closed.
 
 ### Current Issues
 Currently, our most pressing issues are:
