@@ -25,7 +25,7 @@ If you’re looking for a place to start, why not check out our list of issues t
 
 Now that you have picked an issue:
 1. Reproduce the issue on your system.
-1. Take time to understand the project structure, code operation and the cause of the problem. Post questions regarding the code or the issue to the [Gourmet mailing list](mailto:gourmet@lists.launchpad.net) or to the issue itself.
+1. Take time to understand the [project structure](), code operation and the cause of the problem. Post questions regarding the code or the issue to the [Gourmet mailing list](mailto:gourmet@lists.launchpad.net) or to the issue itself.
 1. Fix the issue so that it will work for all cases and not specifically for the issue you have encountered.
 1. Stick to [PEP 8](http://www.python.org/dev/peps/pep-0008/) conventions for your code changes. Resist the temptation to change the formatting of the code you did not touch.
 1. Test the issue for all cases and as needed update the unit tests.
