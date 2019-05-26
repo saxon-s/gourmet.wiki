@@ -1,4 +1,4 @@
-
+The Gourmet directory layout is structured to comply more to http://as.ynchrono.us/2007/12/filesystem-structure-of-python-project_21.html
 [Filesystem structure of a Python project](http://as.ynchrono.us/2007/12/filesystem-structure-of-python-project_21.html)
 
 ```
