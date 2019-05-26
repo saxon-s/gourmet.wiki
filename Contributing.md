@@ -1,6 +1,6 @@
 If you would like to contribute, the Gourment project is following the established Git [forking and branching workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
 
-<a name="workflow"></a>The following is a step-by-step example of the workflow:
+<a name="workflow-steps"></a>The following is a step-by-step example of the workflow:
 
 [Create](#create)
 [Remote](#remote)
@@ -75,28 +75,36 @@ More nifty ideas can be found via the [gsoc-idea label](https://github.com/think
 ### <a name="fork"></a>Forking a Repository
 
 
-[Link to Header](#workflow)
+[Return to Workflow Steps](#workflow)
 
 ### <a name="clone"></a>Making a Local Clone
 
+[Return to Workflow Steps](#workflow)
 
 ### <a name="remote"></a>Adding a Remote Repository
 
+[Return to Workflow Steps](#workflow)
 
 ### <a name="branch"></a>Creating a Topic Branch
 
+[Return to Workflow Steps](#workflow)
 
 ### <a name="stage"></a>Staging your changes
 
+[Return to Workflow Steps](#workflow)
 
 ### <a name="commit"></a>Committing Changes 
 
+[Return to Workflow Steps](#workflow)
 
 ### <a name="push"></a>Pushing Changes
 
+[Return to Workflow Steps](#workflow)
 
 ### <a name="pull-request"></a>Opening a Pull Request
 
+[Return to Workflow Steps](#workflow)
 
 ### <a name="clean-up"></a>Cleaning-up After a Merged Pull Request
 
+[Return to Workflow Steps](#workflow)
