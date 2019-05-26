@@ -31,7 +31,7 @@ Ensure that you only fix the thing you’re working on. Do not be tempted to fix
 
 ### Ready to Commit
 When you are ready to commit:
-1. Update the issue with the fix and provide test evidence where possible.
+1. Update the issue with the details of the fix and provide test evidence where possible.
 1. Write a commit message that is expressive and specific of what the fix is. The subject line of a Git commit message and pull request should be written in the present tense, imperative mood. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/) and How to create a [Git Commit Template](https://github.com/thinkle/gourmet/wiki/git-commit-template).
 1. Add the issue number on the last line of the Git commit message or pull request description. By doing so, issues will [automatically be closed](https://help.github.com/en/articles/closing-issues-using-keywords) when the commit is accepted and merged. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message or pull request description.
 
