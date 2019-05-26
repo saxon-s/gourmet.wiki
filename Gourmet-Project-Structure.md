@@ -1,4 +1,4 @@
-The Gourmet directory layout is based on the [Filesystem structure of a Python project](http://as.ynchrono.us/2007/12/filesystem-structure-of-python-project_21.html)
+The Gourmet directory layout is based on the article [Filesystem structure of a Python project](http://as.ynchrono.us/2007/12/filesystem-structure-of-python-project_21.html) by Jean-Paul Calderone.
 
 ```
 gourmet
