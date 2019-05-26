@@ -23,7 +23,7 @@ It’s usually best to start by fixing a bug that is either annoying you or you�
 
 If you’re looking for a place to start, why not check out our list of issues tagged as ['easy'](https://github.com/thinkle/gourmet/issues?labels=easy&page=1&state=open)? These indicate that the issue can be addressed by someone new to the project.
 
-Now that you have picked an issue, reproduce the issue on your system. Once you have reproduced it, read the code to work out where the problem is. Once you’ve found the code problem, you can move on to fixing it.
+Now that you have picked an issue, reproduce the issue on your system. Once you have reproduced it, take the time to understand the code and the cause of the problem. Once you’ve found the code problem, you can move on to fixing it.
 
 We kindly ask you to stick to a ***one issue = one commit = one pull request*** policy whenever possible.
 
