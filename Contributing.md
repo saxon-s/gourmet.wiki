@@ -1,6 +1,6 @@
 If you would like to contribute, the Gourment project is following the established Git [forking and branching workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
 
-### <a name="workflow"></a>Workflow Steps
+### <a name="workflow"></a>Follow the Workflow Steps
 The following is a step-by-step example of the workflow:
 
 1. [Fork](https://github.com/saxon-s/gourmet/fork) the Gourmet GitHub repository
