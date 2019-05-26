@@ -46,15 +46,15 @@ Currently, our most pressing issues are:
 * [Windows Printing](https://github.com/thinkle/gourmet/issues/708).
 * [Release a mac version](https://github.com/thinkle/gourmet/issues/704).
 * Code cleanup.
- * This includes using [SQLAlchemy's ORM](https://github.com/thinkle/gourmet/issues/712), which is an ongoing effort in the `develop` branch, and scheduled for release with version 0.18.0.
- * Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk components as in [gourmet/gtk_extras/dialog_extras.py](../blob/master/gourmet/gtk_extras/dialog_extras.py), database backends, etc).
- * Also, there are still large portions of commented-out code where something already got replaced by something else,
- * or python modules that aren't actually imported anywhere else anymore (example: [3daaba2db](../commit/3daaba2dbb865272cb5b1b96d14eca3fe5deeaf7)).
- * Remove old logo images, file duplicates, obsolete plugins, etc.
- * Clean up files names which currently are a mixture of camelCaps and under\_scores, plus some rather obscure abbreviations.
- * Use pyflakes, pylint or pychecker etc. to detect unnecessary imports etc. I find it _very_ useful to use e.g. the Eclipse IDE with PyDev which features inline pylint checks!
- * Stick to [PEP 8](http://www.python.org/dev/peps/pep-0008/) conventions, e.g. by running [autopep8](https://pypi.python.org/pypi/autopep8/) on existing code.
- * Use [CloneDigger](http://clonedigger.sourceforge.net/) to find duplicate code and remove redundancies.
+  * This includes using [SQLAlchemy's ORM](https://github.com/thinkle/gourmet/issues/712), which is an ongoing effort in the `develop` branch, and scheduled for release with version 0.18.0.
+  * Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk components as in [gourmet/gtk_extras/dialog_extras.py](../blob/master/gourmet/gtk_extras/dialog_extras.py), database backends, etc).
+  * Also, there are still large portions of commented-out code where something already got replaced by something else,
+  * or python modules that aren't actually imported anywhere else anymore (example: [3daaba2db](../commit/3daaba2dbb865272cb5b1b96d14eca3fe5deeaf7)).
+  * Remove old logo images, file duplicates, obsolete plugins, etc.
+  * Clean up files names which currently are a mixture of camelCaps and under\_scores, plus some rather obscure abbreviations.
+  * Use pyflakes, pylint or pychecker etc. to detect unnecessary imports etc. I find it _very_ useful to use e.g. the Eclipse IDE with PyDev which features inline pylint checks!
+  * Stick to [PEP 8](http://www.python.org/dev/peps/pep-0008/) conventions, e.g. by running [autopep8](https://pypi.python.org/pypi/autopep8/) on existing code.
+  * Use [CloneDigger](http://clonedigger.sourceforge.net/) to find duplicate code and remove redundancies.
 * Write tests. Being the recognized cure for regressions, we could really use some automated testing. There seem to be have been some related efforts spread across the code, but the goal should really be tests that cover pretty much all functionality, and that are run regularly (particularly before releasing) to check if anything is broken (see the [TESTS](../blob/master/TESTS) file). We should use some standard Python (and PyGTK) unit test framework to implement this.
   * One of the main issues with the current code is that a lot of it is very intertwined (circular imports, lots of classes constructed with the entired recipe database as an argument, etc). I've tried to implement a couple of unit tests to test single features (which, as the name says, are supposed to act on "units of work") -- e.g. some website importers. That's currently not easy at all, as I need to initialize and pass either a dummy database, or replace some classes they would normally depend on with dummy classes. So we need more "atomic" classes before being able to write proper tests.
 * We could also use some more documentation, both for users and for developers (i.e. by adding comments to the source code).
