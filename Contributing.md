@@ -14,7 +14,7 @@ The following is a step-by-step example of the workflow:
 1. [Clean-up](#clean-up) after your pull request is merged into Gourmet repo
 
 ### Getting started
-You are also welcome to join our [Gourmet Recipe Manager team](https://launchpad.net/~gourmet) on Launchpad and in particular to subscribe to our mailing list there.
+You are also welcome to join our [Gourmet Recipe Manager team](https://launchpad.net/~gourmet) on Launchpad and in particular to subscribe to our [mailing list]() there.
 
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) wiki article and [CODING.md](CODING.md) file for starters.
 
@@ -23,7 +23,11 @@ It’s usually best to start by fixing a bug that is either annoying you or you�
 
 If you’re looking for a place to start, why not check out our list of issues tagged as ['easy'](https://github.com/thinkle/gourmet/issues?labels=easy&page=1&state=open)? These indicate that the issue can be addressed by someone new to the project.
 
-Now that you have picked an issue, reproduce the issue on your system. Take the time to understand the code and the cause of the problem. Fix the issue so that it will work for all cases and not specific to the issue you are experiencing. Test the issue for all cases and if possible update the test cases.
+Now that you have picked an issue:
+1. Reproduce the issue on your system.
+1. Take the time to understand the code and the cause of the problem. Post any question regarding the code to the [Gourmet mailing list]().
+1. Fix the issue so that it will work for all cases and not specifically for the issue you have encountered. 
+1. Test the issue for all cases and where possible update the test cases.
 
 We kindly ask you to stick to a ***one issue = one commit = one pull request*** policy whenever possible.
 
@@ -32,7 +36,7 @@ Ensure that you only fix the thing you’re working on. Do not be tempted to fix
 ### Ready to Commit
 When you are ready to commit:
 1. Update the issue with the details of the fix and provide test evidence where possible.
-1. Write a commit message that is expressive and specific of what the fix is. The subject line of a Git commit message and pull request should be written in the present tense, imperative mood. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/) and How to create a [Git Commit Template](https://github.com/thinkle/gourmet/wiki/git-commit-template).
+1. Write a commit message that is expressive and specific of what the fix is. The subject line of a Git commit message and pull request should be written in the present tense, imperative mood. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/) and the sample [Git Commit Template](https://github.com/thinkle/gourmet/wiki/git-commit-template).
 1. Add the issue number on the last line of the Git commit message or pull request description. By doing so, issues will [automatically be closed](https://help.github.com/en/articles/closing-issues-using-keywords) when the commit is accepted and merged. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message or pull request description.
 
 ### Current Issues
