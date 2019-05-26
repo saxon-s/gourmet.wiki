@@ -1,8 +1,10 @@
 If you would like to contribute, the Gourment project is following the established Git [forking and branching workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
 
 <a name="workflow"></a>The following is a step-by-step example of the workflow:
-[Clone](#clone)
+
 [Create](#create)
+[Remote](#remote)
+[Stage](#stage)
 [Commit](#commit)
 [Push](#push)
 [Pull Request](#pull-request)
@@ -10,7 +12,7 @@ If you would like to contribute, the Gourment project is following the establish
 
 
 1. [Fork](https://github.com/saxon-s/gourmet/fork) the Gourmet GitHub repository
-1. [Clone](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#clone) the forked repo to your local system
+1. [Clone](#clone) the forked repo to your local system
 1. Add a [Git remote](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#remote) path for Gourmet repo to the local repo
 1. [Create](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#branch) a new local [topic branch](https://github.com/saxon-s/gourmet/wiki/topic-branch) in which to make code changes
 1. Make your changes and [stage](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#stage) your changes on the topic branch
