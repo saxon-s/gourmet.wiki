@@ -26,7 +26,7 @@ You are also welcome to join our [Gourmet Recipe Manager team](https://launchpad
 
 It’s usually best to start by fixing a bug that is either annoying you or you’ve found on the Gourmet project’s issue tracker. Review the reported Gourmet [issues](https://github.com/saxon-s/gourmet/issues) on Github. Pick an issue or topic to work on. Post a comment on the issue expressing your intent to work on the issue and to make sure that nobody else is already working on it.
 
-If you’re looking for a place to start, some Gourmet issues are labelled with [help wanted](https://github.com/thinkle/gourmet/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) or [good fist issue](https://github.com/thinkle/gourmet/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to indicate that these issues can be addressed by someone new to the project.
+If you’re looking for a place to start, some Gourmet issues are labelled with [help wanted](https://github.com/thinkle/gourmet/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) or [good first issue](https://github.com/thinkle/gourmet/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to indicate that these issues can be addressed by someone new to the project.
 
 Now that you have picked an issue, reproduce it on your version. Once you have reproduced it, read the code to work out where the problem is. Once you’ve found the code problem, you can move on to fixing it.
 
