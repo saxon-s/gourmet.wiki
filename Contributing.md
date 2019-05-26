@@ -13,7 +13,7 @@ The following is a step-by-step example of the workflow:
 1. Open a [Pull Request](#pull-request) from the new topic branch on your forked repo to the Gourmet repo
 1. [Clean-up](#clean-up) after your pull request is merged into Gourmet repo
 
-### Getting started
+### Get Involved
 You are also welcome to join our [Gourmet Recipe Manager team](https://launchpad.net/~gourmet) on Launchpad and in particular to subscribe to our [mailing list]() there.
 
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) wiki article and [CODING.md](CODING.md) file for starters.
@@ -25,7 +25,7 @@ If you’re looking for a place to start, why not check out our list of issues t
 
 Now that you have picked an issue:
 1. Reproduce the issue on your system.
-1. Take the time to understand the code and the cause of the problem. Post any question regarding the code to the [Gourmet mailing list](mailto:gourmet@lists.launchpad.net).
+1. Take the time to understand the code and the cause of the problem. Post questions regarding the code or the issue to the [Gourmet mailing list](mailto:gourmet@lists.launchpad.net) or the issue itself.
 1. Fix the issue so that it will work for all cases and not specifically for the issue you have encountered. 
 1. Test the issue for all cases and where possible update the test cases.
 
