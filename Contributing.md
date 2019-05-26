@@ -1,4 +1,6 @@
-If you would like to contribute, the Gourment project is following the established Git [forking and branching workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). The following is a step-by-step example of the workflow:
+If you would like to contribute, the Gourment project is following the established Git [forking and branching workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
+
+<a name="workflow"></a>The following is a step-by-step example of the workflow:
 
 1. [Fork](https://github.com/saxon-s/gourmet/fork) the Gourmet GitHub repository
 1. [Clone](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#clone) the forked repo to your local system
@@ -58,3 +60,34 @@ Currently, our most pressing issues are:
 Make sure to also check out our upcoming [milestones](https://github.com/thinkle/gourmet/milestones)
 
 More nifty ideas can be found via the [gsoc-idea label](https://github.com/thinkle/gourmet/issues?labels=gsoc-idea&page=1&state=open).
+
+# Fork-and-Branch Workflow
+
+### <a name="fork"></a>Forking a Repository
+
+
+[Link to Header](#workflow)
+
+### <a name="clone"></a>Making a Local Clone
+
+
+### <a name="remote"></a>Adding a Remote Repository
+
+
+### <a name="branch"></a>Creating a Topic Branch
+
+
+### <a name="stage"></a>Staging your changes
+
+
+### <a name="commit"></a>Committing Changes 
+
+
+### <a name="push"></a>Pushing Changes
+
+
+### <a name="pull-request"></a>Opening a Pull Request
+
+
+### <a name="clean-up"></a>Cleaning-up After a Merged Pull Request
+
