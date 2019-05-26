@@ -1,6 +1,13 @@
 If you would like to contribute, the Gourment project is following the established Git [forking and branching workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
 
 <a name="workflow"></a>The following is a step-by-step example of the workflow:
+[Clone](#clone)
+[Create](#create)
+[Commit](#commit)
+[Push](#push)
+[Pull Request](#pull-request)
+[Clean-up](#clean-up)
+
 
 1. [Fork](https://github.com/saxon-s/gourmet/fork) the Gourmet GitHub repository
 1. [Clone](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#clone) the forked repo to your local system
@@ -9,7 +16,7 @@ If you would like to contribute, the Gourment project is following the establish
 1. Make your changes and [stage](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#stage) your changes on the topic branch
 1. [Commit](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#commit) the changes to the topic branch
 1. [Push](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#push) the topic branch to your forked repo
-1. Open a [pull request](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#pull-request) from the new topic branch on your forked repo to the Gourmet repo
+1. Open a [Pull Request](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#pull-request) from the new topic branch on your forked repo to the Gourmet repo
 1. [Clean-up](https://github.com/saxon-s/gourmet/wiki/Fork-and-Branch#clean-up) after your pull request is merged into Gourmet repo
 
 You are also welcome to join our [Gourmet Recipe Manager team](https://launchpad.net/~gourmet) on Launchpad and in particular to subscribe to our mailing list there.
