@@ -19,7 +19,7 @@ You are also welcome to join our [Gourmet Recipe Manager team](https://launchpad
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) wiki article and [CODING.md](CODING.md) file for starters.
 
 ### Pick an Issue to Work On
-It’s usually best to start by fixing a bug that is either annoying you or you’ve found reported Gourmet [issues](https://github.com/saxon-s/gourmet/issues) on Github. Raise a new issue or post a comment on an existing issue expressing your intent to work on the issue. This is to make sure that nobody else is already working on it.
+It’s usually best to start by fixing a bug that is either annoying you or you’ve found reported on Gourmet's GitHub [issues](https://github.com/saxon-s/gourmet/issues) site. Raise a new issue or post a comment on an existing issue expressing your intent to work on the issue. This is to make sure that nobody else is already working on it.
 
 If you’re looking for a place to start, why not check out our list of issues tagged as ['easy'](https://github.com/thinkle/gourmet/issues?labels=easy&page=1&state=open)? These indicate that the issue can be addressed by someone new to the project.
 
