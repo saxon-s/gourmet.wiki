@@ -33,7 +33,7 @@ Ensure that you only fix the thing you’re working on. Do not be tempted to fix
 When you are ready to commit:
 1. Update the issue with the fix and provide test evidence  
 1. Write a commit message that is expressive and specific of what the fix is. The subject line of a Git commit message and pull request should be written in the present tense, imperative mood. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/) and How to create a [Git Commit Template](https://github.com/thinkle/gourmet/wiki/git-commit-template).
-1. Add the issue number at the end of the commit message. Issues can [automatically be closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message pull request description. Once the branch is merged into the default branch, the issue will automatically be closed.
+1. Add the issue number on the last line of the commit message. Issues can [automatically be closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message pull request description. Once the branch is merged into the default branch, the issue will automatically be closed.
 
 ### Current Issues
 Currently, our most pressing issues are:
