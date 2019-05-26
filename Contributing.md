@@ -1,6 +1,6 @@
 If you would like to contribute, the Gourment project is following the established Git [forking and branching workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
 
-<a name="workflow-steps"></a>The following is a step-by-step example of the workflow:
+<a name="workflow"></a>The following is a step-by-step example of the workflow:
 
 [Create](#create)
 [Remote](#remote)
