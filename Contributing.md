@@ -25,7 +25,7 @@ If you’re looking for a place to start, why not check out our list of issues t
 
 Now that you have picked an issue:
 1. Reproduce the issue on your system.
-1. Take the time to understand the code and the cause of the problem. Post any question regarding the code to the [Gourmet mailing list]().
+1. Take the time to understand the code and the cause of the problem. Post any question regarding the code to the [Gourmet mailing list](mailto:gourmet@lists.launchpad.net).
 1. Fix the issue so that it will work for all cases and not specifically for the issue you have encountered. 
 1. Test the issue for all cases and where possible update the test cases.
 
