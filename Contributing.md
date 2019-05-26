@@ -1,6 +1,6 @@
 If you would like to contribute, the Gourment project is following the established Git [forking and branching workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
 
-### <a name="workflow"></a>Workflow Step
+### <a name="workflow"></a>Workflow Steps
 The following is a step-by-step example of the workflow:
 
 1. [Fork](https://github.com/saxon-s/gourmet/fork) the Gourmet GitHub repository
@@ -13,26 +13,28 @@ The following is a step-by-step example of the workflow:
 1. Open a [Pull Request](#pull-request) from the new topic branch on your forked repo to the Gourmet repo
 1. [Clean-up](#clean-up) after your pull request is merged into Gourmet repo
 
+### Getting started
 You are also welcome to join our [Gourmet Recipe Manager team](https://launchpad.net/~gourmet) on Launchpad and in particular to subscribe to our mailing list there.
-
-It’s usually best to start by fixing a bug that is either annoying you or you’ve found on the Gourmet project’s issue tracker. Review the reported Gourmet [issues](https://github.com/saxon-s/gourmet/issues) on Github. Pick an issue or topic to work on. Post a comment on the issue expressing your intent to work on the issue and to make sure that nobody else is already working on it.
-
-If you’re looking for a place to start, some Gourmet issues are labelled with [help wanted](https://github.com/thinkle/gourmet/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) or [good first issue](https://github.com/thinkle/gourmet/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) to indicate that these issues can be addressed by someone new to the project.
-
-Now that you have picked an issue, reproduce it on your version. Once you have reproduced it, read the code to work out where the problem is. Once you’ve found the code problem, you can move on to fixing it.
-
-We kindly ask you to stick to a *one issue = one commit = one pull request* policy whenever possible.
-
-Ensure that you only fix the thing you’re working on. Do not be tempted to fix some other things that you see along the way, including formatting issues, as your PR will probably be rejected.
- 
-When you are ready to commit, the subject line of a Git commit message and pull request should be written in the present tense, imperative mood and should be expressive and specific of what the fix is. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/).
-
-Issues can [automatically closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message pull request description. Once the branch is merged into the default branch, the issue will automatically be closed.
 
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) wiki article and [CODING.md](CODING.md) file for starters.
 
-To get started, why not check out our [list of bugs tagged 'easy'](https://github.com/thinkle/gourmet/issues?labels=easy&page=1&state=open)?
+### Pick an Issue to Work On
+It’s usually best to start by fixing a bug that is either annoying you or you’ve found reported Gourmet [issues](https://github.com/saxon-s/gourmet/issues) on Github. Raise a new issue or post a comment on an existing issue expressing your intent to work on the issue. This is to make sure that nobody else is already working on it.
 
+If you’re looking for a place to start, why not check out our list of issues tagged as ['easy'](https://github.com/thinkle/gourmet/issues?labels=easy&page=1&state=open)? These indicate that the issue can be addressed by someone new to the project.
+
+Now that you have picked an issue, reproduce the issue on your system. Once you have reproduced it, read the code to work out where the problem is. Once you’ve found the code problem, you can move on to fixing it.
+
+We kindly ask you to stick to a ***one issue = one commit = one pull request*** policy whenever possible.
+
+Ensure that you only fix the thing you’re working on. Do not be tempted to fix some other things that you see along the way, including formatting issues, as your PR may be rejected.
+
+### Ready to Commit
+When you are ready to commit, the subject line of a Git commit message and pull request should be written in the present tense, imperative mood and should be expressive and specific of what the fix is. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/).
+
+Issues can [automatically be closed](https://help.github.com/en/articles/closing-issues-using-keywords) by including the issue number on the last line of your Git commit message or pull request description. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message pull request description. Once the branch is merged into the default branch, the issue will automatically be closed.
+
+### Current Issues
 Currently, our most pressing issues are:
 * [Ubuntu Printing](https://github.com/thinkle/gourmet/issues/909).
 * [Windows Printing](https://github.com/thinkle/gourmet/issues/708).
