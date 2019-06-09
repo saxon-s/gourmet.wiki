@@ -82,8 +82,7 @@ More nifty ideas can be found via the [gsoc-idea label](https://github.com/think
 # Fork-and-Branch Workflow
 
 ### <a name="fork"></a>Forking a Repository
-
-Create a [fork](https://github.com/saxon-s/gourmet/fork) of the Gourmet GitHub repository.
+A [fork](https://help.github.com/en/articles/fork-a-repo) is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. To fork the Gourmet project click on the *Fork* button in the header of the Gourmet repository or click this [fork](https://github.com/saxon-s/gourmet/fork) of the Gourmet GitHub repository link.
 
 [Return to Workflow Steps](#workflow)
 
