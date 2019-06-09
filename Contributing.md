@@ -88,12 +88,24 @@ A [fork](https://help.github.com/en/articles/fork-a-repo) is a copy of a reposit
 
 ### <a name="clone"></a>Making a Local Clone
 
-You can clone the Gourmet repository by opening a terminal/shell and typing the following:
+Open a terminal/shell and clone your forked copy of the Gourmet repository by typing the following:
 ```
-$ cd project_location
-$ git clone https://github.com/thinkle/gourmet.git
+$ cd <project_location>
+$ git clone git@github.com:username/gourmet.git
 ```
-You will now have a local copy of the Gourmet repository in a directory named ```gourment```.
+where: ```<project_location>``` is the path to the directory where the repository will be located, and ```username``` is *your* GitHub username.
+
+You will now have a local copy of your forked version in a directory named ```gourment```.
+
+If you want to clone your repository into a different directory, you can specify the new directory name as an additional argument::
+```
+$ git clone git@github.com:username/gourmet.git <repo_name>
+```
+
+```
+$ cd <project_location>
+$ git clone git@github.com:username/gourmet.git
+```
 
 Change into that project directory (the_repo):
 ```
