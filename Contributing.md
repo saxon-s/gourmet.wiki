@@ -46,6 +46,7 @@ When you are ready to commit:
 1. Add the issue number on the last line of the Git commit message or pull request description. Thereby, the issue will [automatically be closed](https://help.github.com/en/articles/closing-issues-using-keywords) when the commit is accepted and merged. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message or pull request description.
 
 ### Contribution Suggestions
+The following are a list of topics that currently need attention:
 * Pressing Issues:
   * [Ubuntu Printing](https://github.com/thinkle/gourmet/issues/909).
   * [Windows Printing](https://github.com/thinkle/gourmet/issues/708).
