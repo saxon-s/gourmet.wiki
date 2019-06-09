@@ -18,6 +18,11 @@ You are also welcome to join our [Gourmet Recipe Manager team](https://launchpad
 
 Our introductory material to the source code is currently rather sparse, but you still might want to check out the [Development](Development) wiki article and [CODING.md](CODING.md) file for starters.
 
+### Get to know GitHub and Git
+The Gourmet project is hosted on GitHub. In order to contribute you will need a GitHub account. You can contribute to Gourmet by [submitting a issue](https://help.github.com/en/articles/creating-an-issue) and contributing code. Submitting an issue means reporting a new bug and ways to fix them or suggesting an improvement. Contributing code involves [submitting a pull request](https://help.github.com/en/articles/creating-a-pull-request-from-a-fork) with your corrections and improvements.
+
+When working with GitHub, you should know how to use [Git](https://git-scm.com/) and GitHub. If you don't have any previous experience with GitHub, you might want to take a look at the [Introduction to GitHub](https://lab.github.com/githubtraining/introduction-to-github) and the workshop/tutorial (Don't be Afraid to Commit)[https://dont-be-afraid-to-commit.readthedocs.io/en/latest/#].
+
 ### Pick an Issue
 It’s usually best to start by fixing a bug that is either annoying you or you’ve found reported on Gourmet's GitHub [issues](https://github.com/saxon-s/gourmet/issues) site. Raise a new issue or post a comment on an existing issue expressing your intent to work on the issue. This is to make sure that nobody else is already working on it.
 
