@@ -82,12 +82,23 @@ More nifty ideas can be found via the [gsoc-idea label](https://github.com/think
 # Fork-and-Branch Workflow
 
 ### <a name="fork"></a>Forking a Repository
-A [fork](https://help.github.com/en/articles/fork-a-repo) is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. To fork the Gourmet project click on the *Fork* button in the header of the Gourmet repository or click this [fork](https://github.com/saxon-s/gourmet/fork) of the Gourmet GitHub repository link.
+A [fork](https://help.github.com/en/articles/fork-a-repo) is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. To fork the Gourmet project, go to the [Gourmet repository](https://github.com/thinkle/gourmet) on GitHub. Click on the **Fork** button in the header (top right) of the Gourmet repository or click this [fork link](https://github.com/saxon-s/gourmet/fork).
 
 [Return to Workflow Steps](#workflow)
 
 ### <a name="clone"></a>Making a Local Clone
 
+You can clone the Gourmet repository by opening a terminal/shell and typing the following:
+```
+$ cd project_location
+$ git clone https://github.com/thinkle/gourmet.git
+```
+You will now have a local copy of the Gourmet repository in a directory named ```gourment```.
+
+Change into that project directory (the_repo):
+```
+$ cd gourmet
+```
 [Return to Workflow Steps](#workflow)
 
 ### <a name="remote"></a>Adding a Remote Repository
