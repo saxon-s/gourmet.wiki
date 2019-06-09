@@ -1,6 +1,6 @@
 Welcome to the Gourmet Recipe Manager project! If you would like to contribute, the Gourment project is following the established Git [forking and branching workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow).
 
-### <a name="workflow"></a>Follow the Workflow Steps
+### <a name="workflow"></a>Workflow Steps
 The following is a step-by-step example of the workflow:
 
 1. [Fork](https://github.com/saxon-s/gourmet/fork) the Gourmet GitHub repository
@@ -34,18 +34,20 @@ We kindly ask you to stick to a ***one issue = one commit = one pull request*** 
 
 Ensure that you only fix the thing you’re working on. Do not be tempted to fix some other things or add new functionality that you see along the way, including formatting issues, as your PR may be rejected.
 
-### Ready to Commit
+### Commit a change
 When you are ready to commit:
 1. Update the issue with the details of the fix and provide test evidence where possible.
 1. Write a commit message that is expressive and specific of what the fix is. The subject line of a Git commit message and pull request should be written in the present tense, imperative mood. Refer to: [How to write a Git commit message](https://chris.beams.io/posts/git-commit/) and the sample [Git Commit Template](https://github.com/thinkle/gourmet/wiki/git-commit-template).
 1. Add the issue number on the last line of the Git commit message or pull request description. Thereby, the issue will [automatically be closed](https://help.github.com/en/articles/closing-issues-using-keywords) when the commit is accepted and merged. For example, to close an issue numbered 123, you should use the phrase "Fixes: #123" on the last line in your Git commit message or pull request description.
 
 ### Contribution Suggestions
-* Currently, our most pressing issues are:
+* Pressing Issues:
   * [Ubuntu Printing](https://github.com/thinkle/gourmet/issues/909).
   * [Windows Printing](https://github.com/thinkle/gourmet/issues/708).
   * [Release a mac version](https://github.com/thinkle/gourmet/issues/704).
-  * [ Migrating to Python 3 and PyGObject]()
+* Migration:
+  * [Migrating to Python 3](https://github.com/thinkle/gourmet/issues/697)
+  * [Migrate from PyGTK to PyGObject and GTK+3](https://github.com/thinkle/gourmet/issues/696)
 * Code Cleanup:
   * Using [SQLAlchemy's ORM](https://github.com/thinkle/gourmet/issues/712) - Bernhard Reiter started refactoring the code into a cleaner ORM/MVC based architecture on the `develop` branch, however this development has unfortunately stalled. It reqires a really big effort to untangle the existing logic while still keeping Gourmet functional. Basically a refactor of pretty much the entire codebase.
   * Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk components as in [gourmet/gtk_extras/dialog_extras.py](../blob/master/gourmet/gtk_extras/dialog_extras.py), database backends, etc).
@@ -64,8 +66,8 @@ When you are ready to commit:
   * What about a download with e.g. a [Download for Ubuntu](https://wiki.ubuntu.com/SoftwareCenter/AppPromotion) button?
   * A "Star on GitHub" button (like http://docs.python-requests.org/en/latest/ has) would be nice.
   * Some way to donate would be also nice (PayPal, gittip.com, Flattr,...?)
-* Bug triaging:
-  * We have about [200 open issues](https://github.com/thinkle/gourmet/issues), and some of them are a couple of years old and have already been fixed. Some help in tagging, commenting, and ideally closing bugs is very welcome! (Note that to close a bug, you should really be sure it's okay to do so because you have tested Gourmet to work under the same conditions the bug reporter did.)
+* Bug Triaging:
+  * We have over [200 open issues](https://github.com/thinkle/gourmet/issues), and some of them are a couple of years old and have already been fixed. Some help in tagging, commenting, and ideally closing bugs is very welcome! (Note that to close a bug, you should really be sure it's okay to do so because you have tested Gourmet to work under the same conditions the bug reporter did.)
 
 Make sure to also check out our upcoming [milestones](https://github.com/thinkle/gourmet/milestones)
 
