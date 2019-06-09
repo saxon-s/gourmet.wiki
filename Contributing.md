@@ -3,7 +3,7 @@ Welcome to the Gourmet Recipe Manager project! If you would like to contribute, 
 ### <a name="workflow"></a>Workflow Steps
 The following is a step-by-step example of the workflow:
 
-1. [Fork](https://github.com/saxon-s/gourmet/fork) the Gourmet GitHub repository
+1. [Fork](#fork) the Gourmet GitHub repository
 1. [Clone](#clone) the forked repo to your local system
 1. Add a [Git remote](#remote) path for Gourmet repo to the local repo
 1. Create a new local [branch](#branch) in which to make code changes
@@ -82,6 +82,7 @@ More nifty ideas can be found via the [gsoc-idea label](https://github.com/think
 
 ### <a name="fork"></a>Forking a Repository
 
+Create a [fork](https://github.com/saxon-s/gourmet/fork) of the Gourmet GitHub repository.
 
 [Return to Workflow Steps](#workflow)
 
