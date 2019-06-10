@@ -82,34 +82,36 @@ More nifty ideas can be found via the [gsoc-idea label](https://github.com/think
 # Fork-and-Branch Workflow
 
 ### <a name="fork"></a>Forking a Repository
-A [fork](https://help.github.com/en/articles/fork-a-repo) is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. To fork the Gourmet project, go to the [Gourmet repository](https://github.com/thinkle/gourmet) on GitHub. Click on the **Fork** button in the header (top right) of the Gourmet repository or click this [fork link](https://github.com/saxon-s/gourmet/fork).
+A [fork](https://help.github.com/en/articles/fork-a-repo) is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. To fork the Gourmet project, sign into your GitHub account (you will need to [create a GitHub account](https://help.github.com/en/articles/signing-up-for-a-new-github-account) if you don’t already have one), go to the [Gourmet GitHub repository](https://github.com/thinkle/gourmet). Click on the **Fork** button in the header (top right) of the Gourmet repository or click this [link](https://github.com/thinkle/gourmet/fork).
+
+Your copy is at ```https://github.com/<username>/gourmet/```
+
+Where: ```<username>``` is *your* GitHub username.
 
 [Return to Workflow Steps](#workflow)
 
 ### <a name="clone"></a>Making a Local Clone
 
-Open a terminal/shell and clone your forked copy of the Gourmet repository by typing the following:
+The following steps assume you have [installed Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and [setup Git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) on your local computer and are using Git from the commandline. 
+
+On your local computer, open a terminal/shell and clone your forked copy of the Gourmet repository by typing the following:
 ```
 $ cd <project_location>
-$ git clone git@github.com:username/gourmet.git
+$ git clone git@github.com:<username>/gourmet.git
 ```
-where: ```<project_location>``` is the path to the directory where the repository will be located, and ```username``` is *your* GitHub username.
+Where: ```<project_location>``` is the path to the directory where the repository will be located.
 
 You will now have a local copy of your forked version in a directory named ```gourment```.
 
-If you want to clone your repository into a different directory, you can specify the new directory name as an additional argument::
+If you want to clone your repository into a different directory, you can specify the new directory name as an additional argument:
 ```
-$ git clone git@github.com:username/gourmet.git <repo_name>
+$ git clone git@github.com:<username>/gourmet.git <repo_name>
 ```
+Where: ```<repo_name>``` is the name of the taget directory.
 
+Change into that project directory:
 ```
-$ cd <project_location>
-$ git clone git@github.com:username/gourmet.git
-```
-
-Change into that project directory (the_repo):
-```
-$ cd gourmet
+$ cd <repo_name>
 ```
 [Return to Workflow Steps](#workflow)
 
