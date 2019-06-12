@@ -50,10 +50,11 @@ The following are a list of topics that currently need attention:
 * Pressing Issues:
   * [Ubuntu Printing](https://github.com/thinkle/gourmet/issues/909).
   * [Windows Printing](https://github.com/thinkle/gourmet/issues/708).
-  * [Release a mac version](https://github.com/thinkle/gourmet/issues/704).
+  * [Release a Mac version](https://github.com/thinkle/gourmet/issues/704).
 * Migration:
   * [Migrating to Python 3](https://github.com/thinkle/gourmet/issues/697)
   * [Migrate from PyGTK to PyGObject and GTK+3](https://github.com/thinkle/gourmet/issues/696)
+  * [Upgrade BeautifulSoup tp version 4](#707)
 * Code Cleanup:
   * Using [SQLAlchemy's ORM](https://github.com/thinkle/gourmet/issues/712) - Bernhard Reiter started refactoring the code into a cleaner ORM/MVC based architecture on the `develop` branch, however this development has unfortunately stalled. It reqires a really big effort to untangle the existing logic while still keeping Gourmet functional. Basically a refactor of pretty much the entire codebase.
   * Parts of Gourmet's source code are about ten years old, and technologies have evolved since development started. Hence, there are some things that were implemented differently back then and could be greatly simplified by using modern technologies available in the present-day versions of the toolkits used by Gourmet (such as Gtk components as in [gourmet/gtk_extras/dialog_extras.py](../blob/master/gourmet/gtk_extras/dialog_extras.py), database backends, etc).
