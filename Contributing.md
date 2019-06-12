@@ -93,7 +93,7 @@ Where: ```<username>``` is *your* GitHub username.
 
 ### <a name="clone"></a>Making a Local Clone
 
-The following steps assume you have [installed Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and [setup Git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) on your local computer and are using Git from the commandline. 
+The following steps assume you have [installed Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and [setup Git](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup) on your local computer and are using Git from the command-line. 
 
 On your local computer, open a terminal/shell and clone your forked copy of the Gourmet repository by typing the following:
 ```
