@@ -85,7 +85,7 @@ More nifty ideas can be found via the [gsoc-idea label](https://github.com/think
 ### <a name="fork"></a>Forking a Repository
 A [fork](https://help.github.com/en/articles/fork-a-repo) is a copy of a repository. Forking a repository allows you to freely experiment with changes without affecting the original project. To fork the Gourmet project, sign into your GitHub account (you will need to [create a GitHub account](https://help.github.com/en/articles/signing-up-for-a-new-github-account) if you don’t already have one), go to the [Gourmet GitHub repository](https://github.com/thinkle/gourmet). Click on the **Fork** button in the header (top-right corner) of the Gourmet repository or click this [link](https://github.com/thinkle/gourmet/fork).
 
-Your repository is at ```https://github.com/<username>/gourmet/```
+Your own copy of the Gourmet repository is now in your GitHub account: ```https://github.com/<username>/gourmet/```
 
 Where: ```<username>``` is *your* GitHub username.
 
