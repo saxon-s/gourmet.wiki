@@ -1,4 +1,4 @@
-### Contribution Suggestions
+### Contribution Ideas
 The following are a list of topics that currently need attention:
 * Pressing Issues:
   * [Ubuntu Printing](https://github.com/thinkle/gourmet/issues/909).
