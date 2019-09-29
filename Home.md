@@ -52,7 +52,6 @@ python2.7 -m pylint --py3k file.py
 ```print 'text'``` --> 
 ```
 from __future__ import print_function
-```
 
 print('text')
 ```
