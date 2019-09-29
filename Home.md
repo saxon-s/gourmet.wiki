@@ -41,7 +41,7 @@ python2.7 -m pylint --py3k file.py
 ```
 #!/usr/bin/python2.7
 # -*- coding: ASCII -*-
-
+```
 * octal literals: ```043``` --> ```0o43```
 * print: ```print 'text'``` --> print('text')
 * exec:
