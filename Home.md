@@ -47,7 +47,7 @@ python2.7 -m pylint --py3k file.py
 * exec:
 * except clause: ```except StntaxError, s``` --> ```except SyntaxError as s:```
 * Backtick (`): ````text```` --> ```repr(text)```
-* raise: ```raise Error, s``` --> raise Error(s)```
+* raise: ```raise Error, s``` --> ```raise Error(s)```
 * ord() function:
 * os.system() function
 
