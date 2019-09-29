@@ -33,17 +33,28 @@ Automated Python 2 to 3 code translation - [2to3](https://docs.python.org/2/libr
 
 Supporting Python 3 - [2to3](http://python3porting.com/2to3.html)
 
-Use [Pylint](https://pypi.org/project/pylint/) to find Python 3 incompatibilities
+
+# Finding things to change
+*Use [Pylint](https://pypi.org/project/pylint/) to find Python 3 incompatibilities
 ```
 python2.7 -m pylint --py3k file.py
 ```
+* ```futurize -- stage1```
+* ```2to3 --nobackup```
+
 ### Some Python 2 Syntax Changes
 ```
 #!/usr/bin/python2.7
 # -*- coding: ASCII -*-
 ```
 * octal literals: ```043``` --> ```0o43```
-* print: ```print 'text'``` --> ```print('text')```
+* print:
+```print 'text'``` --> 
+```
+from __future__ import print_function```
+
+print('text')
+```
 * exec:
 * except clause: ```except StntaxError, s``` --> ```except SyntaxError as s:```
 * Backtick (`): ````text```` --> ```repr(text)```
