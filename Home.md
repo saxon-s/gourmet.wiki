@@ -43,7 +43,7 @@ python2.7 -m pylint --py3k file.py
 # -*- coding: ASCII -*-
 ```
 * octal literals: ```043``` --> ```0o43```
-* print: ```print 'text'``` --> print('text')
+* print: ```print 'text'``` --> ```print('text')```
 * exec:
 * except clause: ```except StntaxError, s``` --> ```except SyntaxError as s:```
 * Backtick (`): ````text```` --> ```repr(text)```
