@@ -21,16 +21,35 @@ PyGObject provides a wrapper for use in Python programs when accessing GObject l
 ## Python 3 Migration
 Migrate to Python 3 [(#697)](https://github.com/thinkle/gourmet/issues/697)
 
+[The Conservative Python 3 Porting Guide](https://portingguide.readthedocs.io/en/latest/index.html)
+
 Py2 to Py2/3 [(futurize)](http://python-future.org/futurize.html)
 
 [Online Python 2 to 3 Converter](http://www.pythonconverter.com/)
 
-[Cheat Sheet: Writing Python 2-3 compatible
-code](http://python-future.org/compatible_idioms.html?highlight=unicode)
+[Cheat Sheet: Writing Python 2-3 compatible code](http://python-future.org/compatible_idioms.html?highlight=unicode)
 
 Automated Python 2 to 3 code translation - [2to3](https://docs.python.org/2/library/2to3.html)
 
 Supporting Python 3 - [2to3](http://python3porting.com/2to3.html)
+
+Use [Pylint](https://pypi.org/project/pylint/) to find Python 3 incompatibilities
+```
+python2.7 -m pylint --py3k file.py
+```
+### Some Python 2 Syntax Changes
+```
+#!/usr/bin/python2.7
+# -*- coding: ASCII -*-
+
+* octal literals: ```043``` --> ```0o43```
+* print: ```print 'text'``` --> print('text')
+* exec:
+* except clause: ```except StntaxError, s``` --> ```except SyntaxError as s:```
+* Backtick (`): ````text```` --> ```repr(text)```
+* raise: ```raise Error, s``` --> raise Error(s)```
+* ord() function:
+* os.system() function
 
 ## Unicode
 Use Unicode everywhere [(#736)](https://github.com/thinkle/gourmet/issues/736)
