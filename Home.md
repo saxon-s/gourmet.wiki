@@ -35,7 +35,7 @@ Supporting Python 3 - [2to3](http://python3porting.com/2to3.html)
 
 
 # Finding things to change
-*Use [Pylint](https://pypi.org/project/pylint/) to find Python 3 incompatibilities
+* Use [Pylint](https://pypi.org/project/pylint/) to find Python 3 incompatibilities
 ```
 python2.7 -m pylint --py3k file.py
 ```
