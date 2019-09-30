@@ -75,6 +75,7 @@ print('text')
 * os.system() function
 * range
 * str
+* map
 
 
 ## Unicode
