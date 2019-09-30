@@ -33,32 +33,37 @@ Automated Python 2 to 3 code translation - [2to3](https://docs.python.org/2/libr
 
 Supporting Python 3 - [2to3](http://python3porting.com/2to3.html)
 
+# Migration Steps
+1. Clean up obscure or confusing code
+1. Expand unit test coverage
+1. Use pylint to locate confusing code
+1. Use '2to3' or 'futurize' to identify detailed changes  
 
 # Finding things to change
-* Use [Pylint](https://pypi.org/project/pylint/) to find Python 3 incompatibilities
+* Use [Pylint](https://pypi.org/project/pylint/) to find Python 3 syntax incompatibilities
 ```
 python2.7 -m pylint --py3k file.py
 ```
-* Futurize - migrate Python 2 to Python 3
+* Use futurize or 2to3 to prepare the code for Python 3 syntax
 
 Stage 1: basic syntax revisions for Python 3
 
-`futurize -- stage1 --nonbackups --write --output-dir futurize_1 ex*_py2.py`
+`futurize --stage1 --nonbackups --write --output-dir futurize_1 ex*_py2.py`
+
+or
+
+`2to3 -f print -f exec -f exception - raise`
+
+Code will still work in Python 2.7 and simple code will work in Pyton 3
 
 stage 2: final syntax revisions to coexist
 
 `futurize --stage2 --nobackups --write --output-dir futurize_2 futurize_1/ex*_py2.py`
 
-
-
 * 2to3
 `2to3 --nobackup`
 
 ### Some Python 2 Syntax Changes
-```
-#!/usr/bin/python2.7
-# -*- coding: ASCII -*-
-```
 * octal literals: `043` --> `0o43`
 * print:
 `print 'text'` --> 
