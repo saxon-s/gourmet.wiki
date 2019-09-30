@@ -39,28 +39,43 @@ Supporting Python 3 - [2to3](http://python3porting.com/2to3.html)
 ```
 python2.7 -m pylint --py3k file.py
 ```
-* ```futurize -- stage1```
-* ```2to3 --nobackup```
+* Futurize - migrate Pthon 2 to Python 3
+
+Stage 1: basic syntax revisions for Python 3
+
+`futurize -- stage1 --nonbackups --write --output-dir futurize_1 ex*_py2.py`
+
+stage 2: final syntax revisions to coexist
+
+`futurize --stage2 --nobackups --write --output-dir futurize_2 futurize_1/ex*_py2.py`
+
+
+
+* 2to3
+`2to3 --nobackup`
 
 ### Some Python 2 Syntax Changes
 ```
 #!/usr/bin/python2.7
 # -*- coding: ASCII -*-
 ```
-* octal literals: ```043``` --> ```0o43```
+* octal literals: `043` --> `0o43`
 * print:
-```print 'text'``` --> 
+`print 'text'` --> 
 ```
 from __future__ import print_function
 
 print('text')
 ```
 * exec:
-* except clause: ```except StntaxError, s``` --> ```except SyntaxError as s:```
-* Backtick (`): ````text```` --> ```repr(text)```
-* raise: ```raise Error, s``` --> ```raise Error(s)```
+* except clause: `except StntaxError, s` --> `except SyntaxError as s:`
+* Backtick (`): \`text\` --> `repr(text)`
+* raise: `raise Error, s` --> `raise Error(s)`
 * ord() function:
 * os.system() function
+* range
+* str
+
 
 ## Unicode
 Use Unicode everywhere [(#736)](https://github.com/thinkle/gourmet/issues/736)
