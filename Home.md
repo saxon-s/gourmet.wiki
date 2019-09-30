@@ -39,7 +39,7 @@ Supporting Python 3 - [2to3](http://python3porting.com/2to3.html)
 ```
 python2.7 -m pylint --py3k file.py
 ```
-* Futurize - migrate Pthon 2 to Python 3
+* Futurize - migrate Python 2 to Python 3
 
 Stage 1: basic syntax revisions for Python 3
 
