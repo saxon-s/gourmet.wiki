@@ -33,7 +33,7 @@ Automated Python 2 to 3 code translation - [2to3](https://docs.python.org/2/libr
 
 Supporting Python 3 - [2to3](http://python3porting.com/2to3.html)
 
-# Migration Steps
+## Migration Steps
 1. Clean up obscure or confusing code
 1. Expand unit test coverage
 1. Use pylint to locate confusing code
