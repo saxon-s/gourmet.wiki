@@ -33,13 +33,13 @@ Automated Python 2 to 3 code translation - [2to3](https://docs.python.org/2/libr
 
 Supporting Python 3 - [2to3](http://python3porting.com/2to3.html)
 
-## Migration Steps
+### Migration Steps
 1. Clean up obscure or confusing code
 1. Expand unit test coverage
 1. Use pylint to locate confusing code
 1. Use '2to3' or 'futurize' to identify detailed changes  
 
-# Finding things to change
+### Finding things to change
 * Use [Pylint](https://pypi.org/project/pylint/) to find Python 3 syntax incompatibilities
 ```
 python2.7 -m pylint --py3k file.py
