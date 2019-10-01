@@ -83,7 +83,7 @@ print('text')
 * map
 
 
-## Unicode
+### Unicode
 Use Unicode everywhere [(#736)](https://github.com/thinkle/gourmet/issues/736)
 
 [Handle unicode file names](https://github.com/jdunmire/gourmet/commit/77d5165fe7df1f791f2582c82c9544878167fa78)
