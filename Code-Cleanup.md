@@ -5,7 +5,7 @@
 * `vulture`
 * `pyflakes`
 * `autoflake`
-* `isort`
+* [isort](https://pypi.org/project/isort/)
 * `importchecker`
 * `pep8radius`
 * `pygi-convert.sh`
