@@ -25,3 +25,4 @@ if __name__ == '__main__':
 * [Python unittest framework documentation](https://docs.python.org/2/library/unittest.html)
 * [Introductory Tutorial on Python Unit Testing (including a detailed list of all of the assert statements available)](https://cgoldberg.github.io/python-unittest-tutorial/)
 * [Python Unittest Framework Quick Guide](https://www.tutorialspoint.com/unittest_framework/unittest_framework_quick_guide.htm)
+* [Python Unit Testing – Structuring Your Project](https://www.patricksoftwareblog.com/python-unit-testing-structuring-your-project/)
