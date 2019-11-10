@@ -1,6 +1,6 @@
 # Unit Test Framework
 
-## Unit Test Template
+## Unit Test Template:
 ```
 import unittest
 
@@ -20,4 +20,8 @@ if __name__ == '__main__':
     unittest.main()
 
 ```
-[Python unittest framework quick guide](https://www.tutorialspoint.com/unittest_framework/unittest_framework_quick_guide.htm)
+## References:
+[Introduction to Unit Test in Python](http://pythontesting.net/framework/unittest/unittest-introduction/)
+[Python unittest framework documentation](https://docs.python.org/2/library/unittest.html)
+[Introductory Tutorial on Python Unit Testing (including a detailed list of all of the assert statements available)](https://cgoldberg.github.io/python-unittest-tutorial/)
+[Python Unittest Framework Quick Guide](https://www.tutorialspoint.com/unittest_framework/unittest_framework_quick_guide.htm)
