@@ -65,7 +65,7 @@ On your local computer, open a terminal/shell and clone your forked copy of the 
 $ cd <project_location>
 $ git clone git@github.com:<username>/gourmet.git
 ```
-Where: ```<project_location>``` is the path to the directory where the repository will be located.
+Where: ```<project_location>``` is the path to the directory where the repository will be located and <username> is your GitHub username.
 
 You will now have a local copy of your forked version in a directory named ```gourment```.
 
