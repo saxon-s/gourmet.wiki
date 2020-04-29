@@ -36,6 +36,10 @@ The commit type is one of the following four active verbs that describe the comm
 * Chg - a change that does not affect functionality, e.g. reformat, refactor, update, optimize
 * Fix - functionality fixed e.g. issue, typo
 * Del - functionality deleted, e.g. feature, test, dependency
+* Revert - revert a previous commit
+
+### Revert
+If the commit reverts a previous commit, it should begin with revert: , followed by the header of the reverted commit. In the body it should say: This reverts commit <hash>., where the hash is the SHA of the commit being reverted.
 
 #### Subject
 A properly formed Git commit subject line should always be able to complete the following sentence:
@@ -48,7 +52,7 @@ The commit message is written in present tense.
 
 #### Example Subject Lines
 
-* Add: 
+* Add: create Python 3 CI workflow 
 * Chg: replace tabs with spaces
 * Del: remove deprecated methods in recipeManager
 * Fix: resolve Windows 10 import webpage issue (#915) 
