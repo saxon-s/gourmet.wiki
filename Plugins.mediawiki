@@ -17,7 +17,7 @@ Each Pluggable class accepts a certain subset of Plugin base classes as plugins.
 
 Note that each Plugin class provides a plugin to '''one''' aspect of Gourmet. However, what a '''user''' thinks of as a plugin will often comprise many different Plugin classes -- the nutrition plugin, for example, must provide different classes to plug in to the database, (<code>DatabasePlugin</code>), the recipe card (<code>RecipeCardPlugin</code>), the base exporters (<code>BaseExporterPlugin</code>), etc.
 
-==What Goes Into a Plugin==
+==What goes into a Plugin==
 Plugins that ship with Gourmet are located in the <code>gourmet/plugins/</code> directory. If you want to experiment with a plugin, you can add the plugin to your local gourmet directory in the <code>plugins</code> subdirectory  (e.g. <code>~/.gourmet/plugins</code> on Linux and <code>%APPDATA%\gourmet</code> on Windows). 
 
 Inevitably the best way to learn about plugins will be to find a plugin that does something similar to what you want to do, and read the code. However, it's also a good idea to read the below to get an overview of how it all works.
