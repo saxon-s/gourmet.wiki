@@ -60,12 +60,13 @@ Authors=Thomas M. Hinkle <thomas_hinkle@sf.net>
 </pre>
 
 ===The module===
-Gourmet will import the module named in the <code>.gourmet-plugin</code> file (the module should be in the same directory). The module needs to define one variable -- the plugins variable, which is a list of plugin classes that make up this plugin. As mentioned above, what the user experiences as a plugin may actually be more than one plugin. Here are some examples.
+Gourmet will import the module named in the <code>.gourmet-plugin</code> file (the module should be in the same directory). The module needs to define one variable -- the <code>plugins</code> variable, which is a list of plugin classes that make up this plugin. As mentioned above, what the user experiences as a plugin may actually be more than one plugin. Here are some examples.
 ====email_plugin====
 <code>plugins = [emailer_plugin.EmailRecipePlugin]</code>
 
-The email_plugin module defines a plugins list with just one item -- <code>emailer_plugin</code>. The <code>emailer_plugin</code> class is a subclass of the <code>MainPlugin</code> and <code>UIPlugin</code> -- 
-
+The email_plugin package (<code>gourmet/plugins/email_plugin/__init.py__</code>) defines a plugin list with a single item:
+*<code>emailer_plugin</code>
+The <code>emailer_plugin</code> class is a subclass of the <code>MainPlugin</code> and <code>UIPlugin</code> 
 
 ====key_editor====
 <pre>plugins = [keyEditorPlugin.KeyEditorPlugin,
@@ -73,7 +74,10 @@ The email_plugin module defines a plugins list with just one item -- <code>email
            recipeEditorPlugin.KeyEditorIngredientControllerPlugin,
            ]</pre>
 
-The key_editor module defines a plugins list with just one item -- <code>KeyEditorPlugin</code>. The <code>KeyEditorPlugin</code> class is a subclass of the <code>ToolPlugin</code> -- a plugin that is added to the Tools menu of the recipe card and recipe index views. In this case, the plugin simply provides a dialog that allows the user to edit ingredient keys en masse.
+The key_editor package defines a plugin list with multiple items:
+*<code>KeyEditorPlugin</code>
+*<code>recipeEditorPlugin</code>
+The <code>KeyEditorPlugin</code> class is a subclass of the <code>ToolPlugin</code> -- a plugin that is added to the Tools menu of the recipe card and recipe index views. In this case, the plugin simply provides a dialog that allows the user to edit ingredient keys en masse.
 
 ====nutritional_information====
 <pre>plugins = [data_plugin.NutritionDataPlugin,
@@ -83,7 +87,10 @@ The key_editor module defines a plugins list with just one item -- <code>KeyEdit
            shopping_plugin.ShoppingNutritionalInfoPlugin,
            nutPrefsPlugin.NutritionPrefs,
            ]</pre>
-Adding nutritional information to Gourmet is a much more complicated matter. The <code>data_plugin</code> adds tables to the Gourmet database to handle nutritional information. The recipe card plugin adds nutritional information to the recipe card display. The export plugin writes nutritional information into all exports (so that nutritional information shows up in printouts, PDFs, etc), and so on.
+Adding nutritional information to Gourmet is a much more complicated matter:
+*<code>data_plugin</code> adds tables to the Gourmet database to handle nutritional information
+*<code>reccard_plugin</code> adds nutritional information to the recipe card display. 
+*<code>export_plugin</code> writes nutritional information into all exports (so that nutritional information shows up in printouts, PDFs, etc), and so on.
 
 ===The plugin classes===
 The classes listed in the modules actually do all the work of being a plugin. In each case, you're subclassing one of the classes in <code>gourmet/plugin.py</code>, so you start by importing that base class and then creating the subclass.
@@ -107,16 +114,16 @@ Different plugin base classes provide convenience methods to make simple plugins
 ===Example plugins===
 Plugin base classes allow plugin writers to access virtually every aspect of the code, including:
 
-# The database (adding tables, accessing and storing data, etc)
-# The menus
-# The base interfaces (it's easy to add a tab with new functionality to the main interface or the recipe card)
-# import/export & print functionality
+*The database (adding tables, accessing and storing data, etc)
+*The menus
+*The base interfaces (it's easy to add a tab with new functionality to the main interface or the recipe card)
+*import/export & print functionality
 
 If you are looking for examples, here are some pointers:
 
-# A simple plugin that provides a "tool" -- see "unit_converter" plugin.
-# A plugin that modifies every textbox in a recipe card -- see "spellcheck" plugin
-# A plugin that provides print support -- see "import_export/pdf_plugin" plugin
-# A plugin that adds a tab to the main interface -- see "browse_recipes" plugin
-# A complex plugin that modifies nearly everything -- see "nutritional_information" plugin.
+*A simple plugin that provides a "tool" -- see <code>unit_converter</code> plugin.
+*A plugin that modifies every textbox in a recipe card -- see <code>spellcheck</code> plugin
+*A plugin that provides print support -- see <code>import_export/pdf_plugin</code> plugin
+*A plugin that adds a tab to the main interface -- see <code>browse_recipes</code> plugin
+*A complex plugin that modifies nearly everything -- see <code>nutritional_information</code> plugin.
 
