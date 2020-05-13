@@ -1,4 +1,4 @@
-==This page describes the Gourmet Recipe Manager plugin architecture==
+==Gourmet Recipe Manager plugin architecture==
 
 Gourmet's plugin architecture was developed to allow development to focus on simplifying and streamlining the main interface without losing any power and without closing down the development of future functionality.
 
