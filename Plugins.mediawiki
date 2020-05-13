@@ -7,7 +7,7 @@ At this point, a great number of features are plugins, and therefore can be turn
 The assumption is that the plugin architecture will develop and mature as more plugins are written. As that happens, and as new contributors join the project, the hope is that this wiki can serve as the home of documentation for future developers.
 
 
-==The Plugin Architecture - the base classes==
+==The base classes==
 The basic Gourmet plugin architecture is based in two main sets of classes:
 
 # The base Plugin classes, defined in <code>plugin.py</code>. All plugins must subclass the base plugins.<br>
