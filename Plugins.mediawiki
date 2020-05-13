@@ -1,21 +1,21 @@
-This page describes the plugin architecture of Gourmet. 
+==This page describes the Gourmet Recipe Manager plugin architecture==
 
 Gourmet's plugin architecture was developed to allow development to focus on simplifying and streamlining the main interface without losing any power and without closing down the development of future functionality.
 
 At this point, a great number of features are plugins, and therefore can be turned off -- most notably, all functionality exposing the concept of the "ingredient key" to users is a plugin, as is all import and export code, as is nutritional information. Another advantage of the plugin system is that if a component fails for whatever reason -- for example, if there is a missing dependency for one of the export plugins -- Gourmet as a whole can still run successfully.
 
-It is my assumption that the plugin architecture will develop and mature as more plugins are written. As that happens, and as new contributors join the project, my hope is that this wiki can serve as the home of documentation for future developers.
+The assumption is that the plugin architecture will develop and mature as more plugins are written. As that happens, and as new contributors join the project, the hope is that this wiki can serve as the home of documentation for future developers.
 
 
 ==The Plugin Architecture - the base classes==
-The basic plugin architecture of Gourmet is based in two main sets of classes:
+The basic Gourmet plugin architecture is based in two main sets of classes:
 
-# The base Plugin classes, defined in plugin.py. All plugins must subclass the base plugins.<br>
-# The base Pluggable class, defined in plugin_loader.py.
+# The base Plugin classes, defined in <code>plugin.py</code>. All plugins must subclass the base plugins.<br>
+# The base Pluggable class, defined in <code>plugin_loader.py</code>.
 
-Each Pluggable class accepts a certain subset of Plugin base classes as plugins. Any plugin registered with Gourmet of that class will be registered with the base class. Every feature of Gourmet that a plugin writer could want access will need to subclass Pluggable. For example, the recipe card view is a pluggable, the database masterclass is a plugin, and so on. The Pluggable classes all access plugins through the singleton MasterLoader class (plugin_gui.PluginChooser provides a dialog that users use to enable and disable plugins).
+Each Pluggable class accepts a certain subset of Plugin base classes as plugins. Any plugin registered with Gourmet of that class will be registered with the base class. Every feature of Gourmet that a plugin writer could want access will need to subclass <code>Pluggable</code>. For example, the recipe card view is a pluggable, the database masterclass is a plugin, and so on. The Pluggable classes all access plugins through the singleton <code>MasterLoader</code> class (<code>plugin_gui.PluginChooser</code> provides a dialog that users use to enable and disable plugins). <br /> <br />
 
-Note that each Plugin class provides a plugin to '''one''' aspect of Gourmet. However, what a '''user''' thinks of as a plugin will often comprise many different Plugin classes -- the nutrition plugin, for example, must provide different classes to plug in to the database, (DatabasePlugin), the recipe card (RecipeCardPlugin), the base exporters (BaseExporterPlugin), etc.
+Note that each Plugin class provides a plugin to '''one''' aspect of Gourmet. However, what a '''user''' thinks of as a plugin will often comprise many different Plugin classes -- the nutrition plugin, for example, must provide different classes to plug in to the database, (<code>DatabasePlugin</code>), the recipe card (<code>RecipeCardPlugin</code>), the base exporters (<code>BaseExporterPlugin</code>), etc.
 
 ==What Goes Into a Plugin==
 Plugins that ship with Gourmet are located in the <code>gourmet/plugins/</code> directory. If you want to experiment with a plugin, you can add the plugin to your local gourmet directory in the <code>plugins</code> subdirectory  (e.g. <code>~/.gourmet/plugins</code> on Linux and <code>%APPDATA%\gourmet</code> on Windows). 
@@ -23,8 +23,8 @@ Plugins that ship with Gourmet are located in the <code>gourmet/plugins/</code> 
 Inevitably the best way to learn about plugins will be to find a plugin that does something similar to what you want to do, and read the code. However, it's also a good idea to read the below to get an overview of how it all works.
 
 ===The .gourmet-plugin file===
-Each plugin is described in a file that ends in a .gourmet-plugin suffix. Gourmet will search the default plugin directories for files with the .gourmet-plugin suffix to learn about plugins. The .gourmet-plugin file provides the info that will be provided to the user about the plugin and provides the name of the module that will be imported to initialize the plugin. <br />
-Below are the contents of '''key_editor.gourmet-plugin'''
+Each plugin is described in a generated file that ends in a <code>.gourmet-plugin</code> suffix. Gourmet will search the default plugin directories for files with the <code>.gourmet-plugin</code> suffix to learn about plugins. The  <code>.gourmet-plugin</code> file provides the info that will be provided to the user about the plugin and provides the name of the module that will be imported to initialize the plugin. <br /> <br />
+Below is the content of '''key_editor.gourmet-plugin'''<br />
 <pre>
 [Gourmet Plugin]
 Module=key_editor
@@ -42,10 +42,12 @@ Authors=Thomas M. Hinkle <thomas_hinkle@sf.net>
 '''Name''' - The name of the plugin displayed under Setting -> Plugins,<br />
 '''Comment''' - A brief description of the plugin shown under Setting -> Plugins,<br />
 '''Category''' - The name of the tab where the plugin is located under Setting -> Plugins (i.e. Main, Tools, Importer/Exporter),<br />
-'''Authors''' - The plugin's author's name and contact information.<br />
+'''Authors''' - The plugin's authors' name and contact information.
 
-'''Note:''' Actually we need to create a .gourmet-plugin.in file and mark fields that are for translation with a proceeding "_". The .gourmet-plugin.in files are then fed to intltool to generate the .gourmet-plugin file with proper translations.<br />
-Below are the contents of '''email.gourmet-plugin.in'''
+===Create a Gourmet Plugin===
+Create a file with a <code>.gourmet-plugin.in</code> extension that includes the above content. Mark the fields that are to be translated with a proceeding "_". The translated <code>.gourmet-plugin</code> files are generated from <code>.gourmet-plugin.in</code> files by <code>intltool</code> when localized files are built by executing the following command from the root of the Gourmet source tree: <br /><br />
+<code>$ python setup.py build_i18n -m</code> <br /><br />
+Below is the content of '''email.gourmet-plugin.in'''
 <pre>
 [Gourmet Plugin]
 Module=key_editor
@@ -58,23 +60,22 @@ Authors=Thomas M. Hinkle <thomas_hinkle@sf.net>
 </pre>
 
 ===The module===
+Gourmet will import the module named in the <code>.gourmet-plugin</code> file (the module should be in the same directory). The module needs to define one variable -- the plugins variable, which is a list of plugin classes that make up this plugin. As mentioned above, what the user experiences as a plugin may actually be more than one plugin. Here are some examples.
+====email_plugin====
+<code>plugins = [emailer_plugin.EmailRecipePlugin]</code>
 
-Gourmet will import the module named in the .gourmet-plugin file (the module should be in the same directory). The module needs to define one variable -- the plugins variable, which is a list of plugin classes that make up this plugin. As mentioned above, what the user experiences as a plugin may actually be more than one plugin. Let me give some examples.<br>
-'''email_plugin'''
-<pre>plugins = [emailer_plugin.EmailRecipePlugin]</pre>
-
-The email_plugin module defines a plugins list with just one item -- emailer_plugin. The emailer_plugin class is a subclass of the MainPlugin and UIPlugin -- 
+The email_plugin module defines a plugins list with just one item -- <code>emailer_plugin</code>. The <code>emailer_plugin</code> class is a subclass of the <code>MainPlugin</code> and <code>UIPlugin</code> -- 
 
 
-'''key_editor'''
+====key_editor====
 <pre>plugins = [keyEditorPlugin.KeyEditorPlugin,
            recipeEditorPlugin.IngredientKeyEditorPlugin,
            recipeEditorPlugin.KeyEditorIngredientControllerPlugin,
            ]</pre>
 
-The key_editor module defines a plugins list with just one item -- KeyEditorPlugin. The KeyEditorPlugin class is a subclass of the ToolPlugin -- a plugin that is added to the Tools menu of the recipe card and recipe index views. In this case, the plugin simply provides a dialog that allows the user to edit ingredient keys en masse.
+The key_editor module defines a plugins list with just one item -- <code>KeyEditorPlugin</code>. The <code>KeyEditorPlugin</code> class is a subclass of the <code>ToolPlugin</code> -- a plugin that is added to the Tools menu of the recipe card and recipe index views. In this case, the plugin simply provides a dialog that allows the user to edit ingredient keys en masse.
 
-'''nutritional_information'''
+====nutritional_information====
 <pre>plugins = [data_plugin.NutritionDataPlugin,
            main_plugin.NutritionMainPlugin,
            reccard_plugin.NutritionDisplayPlugin,
@@ -82,14 +83,14 @@ The key_editor module defines a plugins list with just one item -- KeyEditorPlug
            shopping_plugin.ShoppingNutritionalInfoPlugin,
            nutPrefsPlugin.NutritionPrefs,
            ]</pre>
-Adding nutritional information to Gourmet is a much more complicated matter. The data_plugin adds tables to the Gourmet database to handle nutritional information. The recipe card plugin adds nutritional information to the recipe card display. The export plugin writes nutritional information into all exports (so that nutritional information shows up in printouts, pdfs, etc), and so on.
+Adding nutritional information to Gourmet is a much more complicated matter. The <code>data_plugin</code> adds tables to the Gourmet database to handle nutritional information. The recipe card plugin adds nutritional information to the recipe card display. The export plugin writes nutritional information into all exports (so that nutritional information shows up in printouts, PDFs, etc), and so on.
 
 ===The plugin classes===
-The classes listed in the modules actually do all the work of being a plugin. In each case, you're subclassing one of the classes in gourmet/plugin.py, so you start by importing that base class and then creating the subclass.
+The classes listed in the modules actually do all the work of being a plugin. In each case, you're subclassing one of the classes in <code>gourmet/plugin.py</code>, so you start by importing that base class and then creating the subclass.
 
 The basics are as follows:<br>
 The plugin class is instantiated when the plugin is first activated.<br>
-For each pluggable the plugin plugs into, the activate() method is called with the pluggable as its argument -- this allows the plugin to access the pluggable and do things to it. This is called once per pluggable instance either when the plugin is activated by the user or when the pluggable is instantiated (if the pluggable is already turned on).
+For each pluggable the plugin plugs into, the <code>activate()</code> method is called with the pluggable as its argument -- this allows the plugin to access the pluggable and do things to it. This is called once per pluggable instance either when the plugin is activated by the user or when the pluggable is instantiated (if the pluggable is already turned on).
 
 ====my_plugin.py====
 <pre>
