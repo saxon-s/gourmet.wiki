@@ -64,7 +64,7 @@ Gourmet will import the module named in the <code>.gourmet-plugin</code> file (t
 ====email_plugin====
 <code>plugins = [emailer_plugin.EmailRecipePlugin]</code>
 
-The email_plugin package (<code>gourmet/plugins/email_plugin/__init.py__</code>) defines a plugin list with a single item:
+The <code>email_plugin</code> package (<code>gourmet/plugins/email_plugin/__init.py__</code>) defines a plugin list with a single item:
 *<code>emailer_plugin</code>
 The <code>emailer_plugin</code> class is a subclass of the <code>MainPlugin</code> and <code>UIPlugin</code> 
 
@@ -74,8 +74,8 @@ The <code>emailer_plugin</code> class is a subclass of the <code>MainPlugin</cod
            recipeEditorPlugin.KeyEditorIngredientControllerPlugin,
            ]</pre>
 
-The key_editor package defines a plugin list with multiple items:
-*<code>KeyEditorPlugin</code>
+The <code>key_editor</code> package defines a plugin list with multiple items:
+*<code>keyEditorPlugin</code>
 *<code>recipeEditorPlugin</code>
 The <code>KeyEditorPlugin</code> class is a subclass of the <code>ToolPlugin</code> -- a plugin that is added to the Tools menu of the recipe card and recipe index views. In this case, the plugin simply provides a dialog that allows the user to edit ingredient keys en masse.
 
