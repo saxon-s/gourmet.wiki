@@ -23,7 +23,7 @@ Plugins that ship with Gourmet are located in the <code>gourmet/plugins/</code> 
 Inevitably the best way to learn about plugins will be to find a plugin that does something similar to what you want to do, and read the code. However, it's also a good idea to read the below to get an overview of how it all works.
 
 ===The .gourmet-plugin file===
-Each plugin is described in a generated file that ends in a <code>.gourmet-plugin</code> suffix. Gourmet will search the default plugin directories for files with the <code>.gourmet-plugin</code> suffix to learn about plugins. The  <code>.gourmet-plugin</code> file provides the info that will be provided to the user about the plugin and provides the name of the module that will be imported to initialize the plugin. <br /> <br />
+Each plugin is described in a file that ends in a <code>.gourmet-plugin</code> suffix and are loacted in <code>build/share/gourmet/plugins/</code>. Gourmet will search the default plugin directories for files with the <code>.gourmet-plugin</code> suffix to learn about plugins. The  <code>.gourmet-plugin</code> file provides the info that will be provided to the user about the plugin and provides the name of the module that will be imported to initialize the plugin. <br /> <br />
 Below is the content of '''key_editor.gourmet-plugin'''<br />
 <pre>
 [Gourmet Plugin]
